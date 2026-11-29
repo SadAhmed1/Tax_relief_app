@@ -1,0 +1,218 @@
+﻿[
+    {
+        "id":  "2059:11956",
+        "name":  "User aPP",
+        "page":  "APP Design",
+        "type":  "SECTION",
+        "w":  7501.0,
+        "h":  22233.0
+    },
+    {
+        "id":  "2480:1853",
+        "name":  "Archive – superseded old versions (not for development)",
+        "page":  "APP Design",
+        "type":  "SECTION",
+        "w":  4180.0,
+        "h":  1400.0
+    },
+    {
+        "id":  "2250:1351",
+        "name":  "Dashboard",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1529.0
+    },
+    {
+        "id":  "2250:1876",
+        "name":  "Login",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:1909",
+        "name":  "Forgot Password",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:1949",
+        "name":  "Verification Code",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:2005",
+        "name":  "Reset Password",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:2020",
+        "name":  "User Management",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:2490",
+        "name":  "User Profile (drawer)",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:3083",
+        "name":  "Payments",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:3494",
+        "name":  "Transaction Details (modal)",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:3937",
+        "name":  "Subscriptions",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:4175",
+        "name":  "Edit Plan (modal)",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:4477",
+        "name":  "Articles",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:5005",
+        "name":  "Upload Article (modal)",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:5589",
+        "name":  "FAQs",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:5871",
+        "name":  "Notifications",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1288.0
+    },
+    {
+        "id":  "2250:6157",
+        "name":  "Settings – Profile",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:6319",
+        "name":  "Settings – Change Password",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:6510",
+        "name":  "Settings – Privacy Policy",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2250:6648",
+        "name":  "Style Guide",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1179.0
+    },
+    {
+        "id":  "2487:3172",
+        "name":  "NEW · Support Tickets",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2487:3614",
+        "name":  "NEW · Fax Logs",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2487:4056",
+        "name":  "NEW · Support Ticket (drawer)",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2487:4549",
+        "name":  "NEW · IRS Forms",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2487:5108",
+        "name":  "NEW · AI Settings",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    },
+    {
+        "id":  "2487:5386",
+        "name":  "NEW · Add / Edit FAQ (modal)",
+        "page":  "Admin Dashboard",
+        "type":  "FRAME",
+        "w":  1440.0,
+        "h":  1024.0
+    }
+]

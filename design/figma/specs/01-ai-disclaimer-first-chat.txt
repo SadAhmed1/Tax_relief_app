@@ -1,0 +1,107 @@
+﻿# AI Disclaimer (first chat)  (2250:7356)
+AI Disclaimer (first chat) <FRAME>  440x956  fill=IMAGE | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Content <FRAME>  384x652  VERTICAL gap18 pad0/0/0/0
+    Frame 2147243413 <FRAME>  384x32  VERTICAL gap22 pad0/0/0/0
+      Frame 2147243389 <FRAME>  384x32  HORIZONTAL gap32 pad0/0/0/0
+        Frame 2147230959 <FRAME>  32x32
+          Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+          Frame <FRAME>  14x14
+            Group <GROUP>  14x14
+              Vector <VECTOR>  14x14  fill=#000000
+        Frame 2147243381 <FRAME>  319x28  HORIZONTAL gap108 pad0/0/0/0
+          App Title & Presence Indicator <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+            Frame 2147243395 <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+              AI Tax Assistant <TEXT>  134x28  fill=#111827  "AI Tax Assistant"  Inter 18.0px w600 lh28 ls-0.44999998807907104  color=#111827
+    spacer <FRAME>  1x6  VERTICAL gap0 pad0/0/0/0
+    center <FRAME>  384x168  VERTICAL gap12 pad0/0/0/0
+      Big icon <FRAME>  80x80  r999  HORIZONTAL gap0 pad0/0/0/0  fill=#E6F8FC
+        icon/bot <FRAME>  34x34
+          Vector <VECTOR>  6x6  stroke=#168DB3 2.7999999523162842
+          Vector <VECTOR>  22x17  stroke=#168DB3 2.7999999523162842
+          Vector <VECTOR>  3x0  stroke=#168DB3 2.7999999523162842
+          Vector <VECTOR>  3x0  stroke=#168DB3 2.7999999523162842
+          Vector <VECTOR>  0x3  stroke=#168DB3 2.7999999523162842
+          Vector <VECTOR>  0x3  stroke=#168DB3 2.7999999523162842
+      Before you start <TEXT>  174x28  fill=#111827  "Before you start"  Plus Jakarta Sans 22.0px w800 lh28 ls0.0  color=#111827
+      TaxRelief gpt. uses AI to give <TEXT>  320x36  fill=#475569  "TaxRelief gpt. uses AI to give general tax information."  Plus Jakarta Sans 14.0px w400 lh18 ls0.0  color=#475569
+    Card <FRAME>  384x250  r18  VERTICAL gap16 pad16/16/16/16  fill=#FFFFFFF2  shadow=#0F172A0D blur24 y8
+      pt <FRAME>  352x56  HORIZONTAL gap12 pad0/0/0/0
+        i <FRAME>  36x36  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#E6F8FC
+          icon/help <FRAME>  18x18
+            Vector <VECTOR>  15x15  stroke=#168DB3 1.50
+            Vector <VECTOR>  4x5  stroke=#168DB3 1.50
+            Vector <VECTOR>  0x0  stroke=#168DB3 1.50
+        t <FRAME>  304x56  VERTICAL gap2 pad0/0/0/0
+          Not professional advice <TEXT>  161x18  fill=#0F172A  "Not professional advice"  Plus Jakarta Sans 14.0px w700 lh18 ls0.0  color=#0F172A
+          Answers are general guidance,  <TEXT>  304x36  fill=#475569  "Answers are general guidance, not legal, financial or tax advice."  Plus Jakarta Sans 12.50px w400 lh18 ls0.0  color=#475569
+      pt <FRAME>  352x38  HORIZONTAL gap12 pad0/0/0/0
+        i <FRAME>  36x36  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#E6F8FC
+          icon/check <FRAME>  18x18
+            Vector <VECTOR>  12x8  stroke=#168DB3 1.50
+        t <FRAME>  304x38  VERTICAL gap2 pad0/0/0/0
+          Double-check important decisio <TEXT>  239x18  fill=#0F172A  "Double-check important decisions"  Plus Jakarta Sans 14.0px w700 lh18 ls0.0  color=#0F172A
+          Confirm with a licensed tax pr <TEXT>  304x18  fill=#475569  "Confirm with a licensed tax professional or the IRS."  Plus Jakarta Sans 12.50px w400 lh18 ls0.0  color=#475569
+      pt <FRAME>  352x38  HORIZONTAL gap12 pad0/0/0/0
+        i <FRAME>  36x36  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#E6F8FC
+          icon/shield <FRAME>  18x18
+            Vector <VECTOR>  12x15  stroke=#168DB3 1.50
+        t <FRAME>  304x38  VERTICAL gap2 pad0/0/0/0
+          Keep sensitive info private <TEXT>  179x18  fill=#0F172A  "Keep sensitive info private"  Plus Jakarta Sans 14.0px w700 lh18 ls0.0  color=#0F172A
+          Never share your SSN, bank or  <TEXT>  304x18  fill=#475569  "Never share your SSN, bank or card numbers in chat."  Plus Jakarta Sans 12.50px w400 lh18 ls0.0  color=#475569
+      pt <FRAME>  352x38  HORIZONTAL gap12 pad0/0/0/0
+        i <FRAME>  36x36  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#E6F8FC
+          icon/clock <FRAME>  18x18
+            Vector <VECTOR>  15x15  stroke=#168DB3 1.50
+            Vector <VECTOR>  3x6  stroke=#168DB3 1.50
+        t <FRAME>  304x38  VERTICAL gap2 pad0/0/0/0
+          Rules change <TEXT>  91x18  fill=#0F172A  "Rules change"  Plus Jakarta Sans 14.0px w700 lh18 ls0.0  color=#0F172A
+          Tax laws change and your situa <TEXT>  304x18  fill=#475569  "Tax laws change and your situation may differ."  Plus Jakarta Sans 12.50px w400 lh18 ls0.0  color=#475569
+    agree <FRAME>  384x20  HORIZONTAL gap10 pad0/0/0/0
+      cb <FRAME>  20x20  r6  HORIZONTAL gap0 pad0/0/0/0  fill=#168DB3
+        icon/check <FRAME>  13x13
+          Vector <VECTOR>  9x6  stroke=#FFFFFF 1.6250
+      I understand and agree to the  <TEXT>  354x16  fill=#364153  "I understand and agree to the AI Disclaimer"  Plus Jakarta Sans 13.0px w500 lh16 ls0.0  color=#364153
+    Button/Start Chatting <FRAME>  384x52  r999  HORIZONTAL gap8 pad0/20/0/20  fill=#18191E
+      Start Chatting <TEXT>  96x18  fill=#FFFFFF  "Start Chatting"  Plus Jakarta Sans 14.0px w600 lh18 ls0.0  color=#FFFFFF
+      icon/arrowR <FRAME>  16x16
+        Vector <VECTOR>  9x0  stroke=#FFFFFF 1.3333333730697632
+        Vector <VECTOR>  5x9  stroke=#FFFFFF 1.3333333730697632
+    l <FRAME>  384x16  VERTICAL gap0 pad0/0/0/0
+      Read full disclaimer <TEXT>  121x16  fill=#168DB3  "Read full disclaimer"  Plus Jakarta Sans 13.0px w600 lh16 ls0.0  color=#168DB3
+
