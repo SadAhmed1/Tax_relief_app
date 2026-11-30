@@ -1,29 +1,47 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 import '../../../core/app_colors.dart';
 import '../../../core/app_text_styles.dart';
+import '../../../routes.dart';
+import '../home_screen_controller.dart';
 
 class RecentActivitiesSection extends StatelessWidget {
   const RecentActivitiesSection({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final c = Get.isRegistered<HomeScreenController>()
+        ? Get.find<HomeScreenController>()
+        : null;
+    final items = c?.recentChats ?? const [];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
-      children: const [
-        _SectionHeader(title: 'Recent activities'),
-        SizedBox(height: 12),
-        _ActivityItem(
-          title: 'Income Tax Calculation',
-          subtitle: "Here's how to calculate your income tax..",
-          time: '26 minutes',
-        ),
-        SizedBox(height: 10),
-        _ActivityItem(
-          title: 'Income Tax Calculation',
-          subtitle: "Here's how to calculate your income tax..",
-          time: '26 minutes',
-        ),
+      children: [
+        const _SectionHeader(title: 'Recent activities'),
+        const SizedBox(height: 12),
+        if (items.isEmpty) ...[
+          const _ActivityItem(
+            title: 'Income Tax Calculation',
+            subtitle: "Here's how to calculate your income tax..",
+            time: '26 minutes',
+          ),
+          const SizedBox(height: 10),
+          const _ActivityItem(
+            title: 'Income Tax Calculation',
+            subtitle: "Here's how to calculate your income tax..",
+            time: '26 minutes',
+          ),
+        ] else
+          for (int i = 0; i < items.take(2).length; i++) ...[
+            if (i > 0) const SizedBox(height: 10),
+            _ActivityItem(
+              chatId: items[i].id,
+              title: items[i].title,
+              subtitle: items[i].preview,
+              time: items[i].timeLabel,
+            ),
+          ],
       ],
     );
   }
@@ -49,7 +67,8 @@ class _SectionHeader extends StatelessWidget {
         ),
         const SizedBox(width: 8),
         GestureDetector(
-          onTap: () {},
+          onTap: () =>
+              Get.toNamed(AppRoutes.chatHistory),
           child: Text(
             'See All',
             style: AppTextStyles.bodySmall.copyWith(
@@ -65,18 +84,25 @@ class _SectionHeader extends StatelessWidget {
 
 class _ActivityItem extends StatelessWidget {
   const _ActivityItem({
+    this.chatId,
     required this.title,
     required this.subtitle,
     required this.time,
   });
 
+  final String? chatId;
   final String title;
   final String subtitle;
   final String time;
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return GestureDetector(
+      onTap: () => Get.toNamed(
+        AppRoutes.chat,
+        arguments: chatId != null ? {'chatId': chatId, 'title': title} : null,
+      ),
+      child: Container(
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
         color: AppColors.backgroundWhite,
@@ -136,6 +162,7 @@ class _ActivityItem extends StatelessWidget {
             ),
           ),
         ],
+      ),
       ),
     );
   }

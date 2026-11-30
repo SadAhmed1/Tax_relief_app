@@ -1,31 +1,21 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import '../../core/app_colors.dart';
 import '../../core/app_text_styles.dart';
 import '../../routes.dart';
 import '../../widgets/common_widgets.dart';
+import 'login_screen_controller.dart';
 
-class LoginScreen extends StatefulWidget {
+class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
 
-  @override
-  State<LoginScreen> createState() => _LoginScreenState();
-}
-
-class _LoginScreenState extends State<LoginScreen> {
-  final _emailController = TextEditingController();
-  final _passwordController = TextEditingController();
-  bool _obscurePassword = true;
-
-  @override
-  void dispose() {
-    _emailController.dispose();
-    _passwordController.dispose();
-    super.dispose();
-  }
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return GetBuilder<LoginScreenController>(
+      init: LoginScreenController(),
+      builder: (c) {
+        return Scaffold(
       body: SkyGradientBackground(
         child: SafeArea(
           child: SingleChildScrollView(
@@ -34,8 +24,8 @@ class _LoginScreenState extends State<LoginScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const SizedBox(height: 12),
-                const Center(child: AppLogo(width: 197, height: 66)),
-                const SizedBox(height: 40),
+                const AppLogo(width: 165, height: 55),
+                const SizedBox(height: 38),
                 const Text(
                   'WELCOME BACK',
                   style: AppTextStyles.eyebrow,
@@ -49,25 +39,25 @@ class _LoginScreenState extends State<LoginScreen> {
                 AppTextField(
                   label: 'Email Address',
                   hintText: 'Enter Your Email',
-                  controller: _emailController,
+                  controller: c.emailController,
                   keyboardType: TextInputType.emailAddress,
                 ),
                 const SizedBox(height: 20),
                 AppTextField(
                   label: 'Password',
                   hintText: '*******',
-                  controller: _passwordController,
-                  obscureText: _obscurePassword,
+                  controller: c.passwordController,
+                  obscureText: c.obscurePassword,
                   suffixIcon: IconButton(
                     icon: Icon(
-                      _obscurePassword
+                      c.obscurePassword
                           ? Icons.visibility_off_outlined
                           : Icons.visibility_outlined,
                       color: AppColors.textTertiary,
                     ),
                     onPressed: () {
-                      setState(() {
-                        _obscurePassword = !_obscurePassword;
+                      c.run(() {
+                        c.obscurePassword = !c.obscurePassword;
                       });
                     },
                   ),
@@ -76,21 +66,20 @@ class _LoginScreenState extends State<LoginScreen> {
                 Align(
                   alignment: Alignment.centerRight,
                   child: GestureDetector(
-                    onTap: () {
-                      Navigator.of(context).pushNamed(AppRoutes.forgotPassword);
-                    },
+                    onTap: () => Get.toNamed(AppRoutes.forgotPassword),
                     child: Text(
                       'Forgot password?',
-                      style: AppTextStyles.link,
+                      style: AppTextStyles.link.copyWith(
+                        color: const Color(0xFF0B57CF),
+                      ),
                     ),
                   ),
                 ),
                 const SizedBox(height: 32),
                 PrimaryButton(
                   text: 'Log In',
-                  onPressed: () {
-                    Navigator.of(context).pushReplacementNamed(AppRoutes.home);
-                  },
+                  isLoading: c.isLoading,
+                  onPressed: () => c.login(context),
                 ),
                 const SizedBox(height: 24),
                 Row(
@@ -102,8 +91,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                     GestureDetector(
                       onTap: () {
-                        Navigator.of(context)
-                            .pushReplacementNamed(AppRoutes.createAccount);
+                        Get.offNamed(AppRoutes.createAccount);
                       },
                       child: Text(
                         'Register',
@@ -120,6 +108,8 @@ class _LoginScreenState extends State<LoginScreen> {
           ),
         ),
       ),
+    );
+      },
     );
   }
 }

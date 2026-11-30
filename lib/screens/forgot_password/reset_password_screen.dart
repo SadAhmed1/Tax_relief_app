@@ -1,32 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import '../../core/app_colors.dart';
 import '../../core/app_text_styles.dart';
-import '../../routes.dart';
 import '../../widgets/common_widgets.dart';
+import 'reset_password_screen_controller.dart';
 
-class ResetPasswordScreen extends StatefulWidget {
+class ResetPasswordScreen extends StatelessWidget {
   const ResetPasswordScreen({super.key});
 
-  @override
-  State<ResetPasswordScreen> createState() => _ResetPasswordScreenState();
-}
-
-class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
-  final _passwordController = TextEditingController();
-  final _confirmPasswordController = TextEditingController();
-  bool _obscurePassword = true;
-  bool _obscureConfirmPassword = true;
-
-  @override
-  void dispose() {
-    _passwordController.dispose();
-    _confirmPasswordController.dispose();
-    super.dispose();
-  }
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return GetBuilder<ResetPasswordScreenController>(
+      init: ResetPasswordScreenController(),
+      builder: (c) {
+        return Scaffold(
       body: SkyGradientBackground(
         child: SafeArea(
           child: Padding(
@@ -57,18 +45,18 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                 AppTextField(
                   label: 'New Password',
                   hintText: '*******',
-                  controller: _passwordController,
-                  obscureText: _obscurePassword,
+                  controller: c.passwordController,
+                  obscureText: c.obscurePassword,
                   suffixIcon: IconButton(
                     icon: Icon(
-                      _obscurePassword
+                      c.obscurePassword
                           ? Icons.visibility_off_outlined
                           : Icons.visibility_outlined,
                       color: AppColors.textTertiary,
                     ),
                     onPressed: () {
-                      setState(() {
-                        _obscurePassword = !_obscurePassword;
+                      c.run(() {
+                        c.obscurePassword = !c.obscurePassword;
                       });
                     },
                   ),
@@ -77,18 +65,18 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                 AppTextField(
                   label: 'Confirm Password',
                   hintText: '*******',
-                  controller: _confirmPasswordController,
-                  obscureText: _obscureConfirmPassword,
+                  controller: c.confirmPasswordController,
+                  obscureText: c.obscureConfirmPassword,
                   suffixIcon: IconButton(
                     icon: Icon(
-                      _obscureConfirmPassword
+                      c.obscureConfirmPassword
                           ? Icons.visibility_off_outlined
                           : Icons.visibility_outlined,
                       color: AppColors.textTertiary,
                     ),
                     onPressed: () {
-                      setState(() {
-                        _obscureConfirmPassword = !_obscureConfirmPassword;
+                      c.run(() {
+                        c.obscureConfirmPassword = !c.obscureConfirmPassword;
                       });
                     },
                   ),
@@ -96,16 +84,16 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                 const SizedBox(height: 32),
                 PrimaryButton(
                   text: 'Save Changes',
-                  onPressed: () {
-                    Navigator.of(context)
-                        .pushReplacementNamed(AppRoutes.passwordChanged);
-                  },
+                  isLoading: c.isLoading,
+                  onPressed: () => c.saveChanges(context),
                 ),
               ],
             ),
           ),
         ),
       ),
+    );
+      },
     );
   }
 }

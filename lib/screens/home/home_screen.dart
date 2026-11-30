@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 import '../../routes.dart';
 import '../../widgets/app_bottom_nav_bar.dart';
@@ -8,32 +9,22 @@ import 'components/home_header.dart';
 import 'components/recent_activities_section.dart';
 import 'components/tax_resources_section.dart';
 import 'components/trial_banner.dart';
+import 'home_screen_controller.dart';
 
-class HomeScreen extends StatefulWidget {
+class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
-  @override
-  State<HomeScreen> createState() => _HomeScreenState();
-}
-
-class _HomeScreenState extends State<HomeScreen> {
-  int _navIndex = 0;
-  int _resourceFilterIndex = 0;
-  final ScrollController _scrollController = ScrollController();
-
-  @override
-  void dispose() {
-    _scrollController.dispose();
-    super.dispose();
-  }
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return GetBuilder<HomeScreenController>(
+      init: HomeScreenController(),
+      builder: (c) {
+        return Scaffold(
       body: SkyGradientBackground(
         child: SafeArea(
           child: ListView(
-            controller: _scrollController,
+            controller: c.scrollController,
             primary: false,
             padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
             children: [
@@ -46,9 +37,9 @@ class _HomeScreenState extends State<HomeScreen> {
               const RecentActivitiesSection(),
               const SizedBox(height: 24),
               TaxResourcesSection(
-                selectedFilterIndex: _resourceFilterIndex,
+                selectedFilterIndex: c.resourceFilterIndex,
                 onFilterSelected: (index) {
-                  setState(() => _resourceFilterIndex = index);
+                  c.run(() => c.resourceFilterIndex = index);
                 },
               ),
               const SizedBox(height: 20),
@@ -57,15 +48,29 @@ class _HomeScreenState extends State<HomeScreen> {
         ),
       ),
       bottomNavigationBar: AppBottomNavBar(
-        currentIndex: _navIndex,
+        currentIndex: c.navIndex,
         onTap: (index) {
-          if (index == 2) {
-            Navigator.of(context).pushNamed(AppRoutes.aiChat);
+          if (index == 1) {
+            Get.toNamed(AppRoutes.taxServices);
             return;
           }
-          setState(() => _navIndex = index);
+          if (index == 2) {
+            Get.toNamed(AppRoutes.aiChat);
+            return;
+          }
+          if (index == 3) {
+            Get.toNamed(AppRoutes.documents);
+            return;
+          }
+          if (index == 4) {
+            Get.toNamed(AppRoutes.profile);
+            return;
+          }
+          c.run(() => c.navIndex = index);
         },
       ),
+    );
+      },
     );
   }
 }

@@ -28,6 +28,7 @@ class AppColors {
   static const Color textPrimary = Color(0xFF111827);
   static const Color textSecondary = Color(0xFF6B7280);
   static const Color textTertiary = Color(0xFF9CA3AF);
+  static const Color textPlaceholder = Color(0xFF9CA3AF);
   static const Color textWhite = Color(0xFFFFFFFF);
   static const Color textCyan = Color(0xFF0891B2);
 

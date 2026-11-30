@@ -1,15 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'app_colors.dart';
 
 class AppFonts {
   AppFonts._();
 
-  static const String fontFamilyPlayfair = 'Playfair Display';
+  static const String fontFamilyPlayfair = 'PlayfairDisplay';
 
   // Welcome Screen Hero Title 1: "Take a breath."
   static TextStyle welcomeTitleNormal({Color? color}) {
-    return GoogleFonts.playfairDisplay(
+    return TextStyle(fontFamily: 'PlayfairDisplay', 
       fontSize: 40,
       fontWeight: FontWeight.w600,
       fontStyle: FontStyle.normal,
@@ -21,7 +20,7 @@ class AppFonts {
 
   // Welcome Screen Hero Title 2: "You're in a safe space."
   static TextStyle welcomeTitleItalic({Color? color}) {
-    return GoogleFonts.playfairDisplay(
+    return TextStyle(fontFamily: 'PlayfairDisplay', 
       fontSize: 40,
       fontWeight: FontWeight.w600,
       fontStyle: FontStyle.italic,
@@ -40,7 +39,7 @@ class AppFonts {
     double? letterSpacing,
     Color? color,
   }) {
-    return GoogleFonts.playfairDisplay(
+    return TextStyle(fontFamily: 'PlayfairDisplay', 
       fontSize: fontSize,
       fontWeight: fontWeight,
       fontStyle: fontStyle,

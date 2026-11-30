@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'app_colors.dart';
 
 class AppTheme {
@@ -9,6 +8,7 @@ class AppTheme {
   static ThemeData get lightTheme {
     final base = ThemeData(
       useMaterial3: true,
+      fontFamily: 'PlusJakartaSans',
       brightness: Brightness.light,
       primaryColor: AppColors.primary,
       scaffoldBackgroundColor: AppColors.backgroundWhite,
@@ -28,6 +28,7 @@ class AppTheme {
         systemOverlayStyle: SystemUiOverlayStyle.dark,
         iconTheme: IconThemeData(color: AppColors.textPrimary),
         titleTextStyle: TextStyle(
+          fontFamily: 'PlusJakartaSans',
           fontSize: 18,
           fontWeight: FontWeight.w600,
           color: AppColors.textPrimary,
@@ -42,6 +43,7 @@ class AppTheme {
             borderRadius: BorderRadius.circular(100),
           ),
           textStyle: const TextStyle(
+            fontFamily: 'PlusJakartaSans',
             fontSize: 16,
             fontWeight: FontWeight.w600,
           ),
@@ -57,6 +59,7 @@ class AppTheme {
           ),
           side: const BorderSide(color: AppColors.border),
           textStyle: const TextStyle(
+            fontFamily: 'PlusJakartaSans',
             fontSize: 16,
             fontWeight: FontWeight.w600,
           ),
@@ -86,10 +89,12 @@ class AppTheme {
           borderSide: const BorderSide(color: AppColors.error),
         ),
         hintStyle: const TextStyle(
+          fontFamily: 'PlusJakartaSans',
           fontSize: 14,
           color: AppColors.textTertiary,
         ),
         labelStyle: const TextStyle(
+          fontFamily: 'PlusJakartaSans',
           fontSize: 14,
           color: AppColors.textSecondary,
         ),
@@ -115,11 +120,8 @@ class AppTheme {
       ),
     );
 
-    // The Figma design uses Plus Jakarta Sans as the app-wide typeface.
-    return base.copyWith(
-      textTheme: GoogleFonts.plusJakartaSansTextTheme(base.textTheme),
-      primaryTextTheme:
-          GoogleFonts.plusJakartaSansTextTheme(base.primaryTextTheme),
-    );
+    // The Figma design uses Plus Jakarta Sans as the app-wide typeface,
+    // applied through ThemeData(fontFamily: ...) above.
+    return base;
   }
 }

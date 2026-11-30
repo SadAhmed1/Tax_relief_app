@@ -1,10 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:get/get.dart';
+
 import 'core/app_theme.dart';
+import 'data/session_controller.dart';
 import 'routes.dart';
 
-void main() {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await SessionController.to.initFromStorage();
   SystemChrome.setPreferredOrientations([
     DeviceOrientation.portraitUp,
     DeviceOrientation.portraitDown,
@@ -27,7 +31,7 @@ class TaxReliefApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final initialRoute = _initialRoute;
-    return MaterialApp(
+    return GetMaterialApp(
       title: 'TaxRelief GPT',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
@@ -40,6 +44,10 @@ class TaxReliefApp extends StatelessWidget {
           builder: AppRoutes.routes[initialRoute]!,
         ),
       ],
+      onUnknownRoute: (settings) => MaterialPageRoute<void>(
+        settings: settings,
+        builder: AppRoutes.routes[AppRoutes.splash]!,
+      ),
       routes: AppRoutes.routes,
     );
   }

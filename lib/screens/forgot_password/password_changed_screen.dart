@@ -1,4 +1,5 @@
 import 'dart:ui';
+import 'package:get/get.dart';
 import 'package:flutter/material.dart';
 import '../../core/app_assets.dart';
 import '../../core/app_colors.dart';
@@ -105,8 +106,7 @@ class PasswordChangedScreen extends StatelessWidget {
                       text: 'Back to Log In',
                       showArrow: false,
                       onPressed: () {
-                        Navigator.of(context)
-                            .pushNamedAndRemoveUntil(AppRoutes.login, (r) => false);
+                        Get.offAllNamed(AppRoutes.login);
                       },
                     ),
                   ],

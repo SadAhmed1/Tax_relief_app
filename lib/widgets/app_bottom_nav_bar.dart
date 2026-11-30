@@ -87,7 +87,7 @@ class AppBottomNavBar extends StatelessWidget {
               label,
               style: TextStyle(
                 fontSize: 12,
-                fontWeight: FontWeight.w400,
+                fontWeight: isSelected ? FontWeight.w600 : FontWeight.w400,
                 color: color,
                 height: 16 / 12,
               ),
@@ -107,7 +107,7 @@ class AppBottomNavBar extends StatelessWidget {
         width: _fabSize,
         height: _fabSize,
         decoration: BoxDecoration(
-          color: _active,
+          color: const Color(0xFF0D0E1A),
           shape: BoxShape.circle,
           boxShadow: [
             BoxShadow(

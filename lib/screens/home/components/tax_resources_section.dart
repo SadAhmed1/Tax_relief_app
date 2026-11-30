@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 import '../../../core/app_colors.dart';
 import '../../../core/app_text_styles.dart';
+import '../../../routes.dart';
 import '../../../widgets/filter_chip_row.dart';
+import '../home_screen_controller.dart';
 
 class TaxResourcesSection extends StatelessWidget {
   const TaxResourcesSection({
@@ -16,6 +19,10 @@ class TaxResourcesSection extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = Get.isRegistered<HomeScreenController>()
+        ? Get.find<HomeScreenController>()
+        : null;
+    final items = c?.articles ?? const [];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -32,7 +39,7 @@ class TaxResourcesSection extends StatelessWidget {
             ),
             const SizedBox(width: 8),
             GestureDetector(
-              onTap: () {},
+              onTap: () => Get.toNamed(AppRoutes.articles),
               child: Text(
                 'See All',
                 style: AppTextStyles.bodySmall.copyWith(
@@ -45,26 +52,44 @@ class TaxResourcesSection extends StatelessWidget {
         ),
         const SizedBox(height: 12),
         FilterChipRow(
-          labels: const ['All', 'Tax Basic', 'Tax Planning', 'Tax Deductions'],
+          labels: const [
+            'All',
+            'Tax Basic',
+            'Tax Planning',
+            'Tax Deductions',
+            'Tax Filing',
+          ],
           selectedIndex: selectedFilterIndex,
           onSelected: onFilterSelected,
         ),
         const SizedBox(height: 16),
-        const _ArticleCard(
-          category: 'Tax Basics',
-          title: 'Top Tax Deductions\nYou Should Know',
-          readTime: 'Tax Deductions · 7 min read',
-          imageUrl:
-              'https://images.unsplash.com/photo-1450133064473-71024230f91b?w=400',
-        ),
-        const SizedBox(height: 12),
-        const _ArticleCard(
-          category: 'Tax Basics',
-          title: 'Top Tax Deductions\nYou Should Know',
-          readTime: 'Tax Deductions · 7 min read',
-          imageUrl:
-              'https://images.unsplash.com/photo-1450133064473-71024230f91b?w=400',
-        ),
+        if (items.isEmpty) ...[
+          const _ArticleCard(
+            category: 'Tax Basics',
+            title: 'Top Tax Deductions\nYou Should Know',
+            readTime: 'Tax Deductions · 7 min read',
+            imageAsset:
+                'assets/images/figma/46de0492-person-reading-an-open-islamic-holy-book.jpg',
+          ),
+          const SizedBox(height: 12),
+          const _ArticleCard(
+            category: 'Tax Basics',
+            title: 'Top Tax Deductions\nYou Should Know',
+            readTime: 'Tax Deductions · 7 min read',
+            imageAsset:
+                'assets/images/figma/46de0492-person-reading-an-open-islamic-holy-book.jpg',
+          ),
+        ] else
+          for (int i = 0; i < items.take(2).length; i++) ...[
+            if (i > 0) const SizedBox(height: 12),
+            _ArticleCard(
+              category: items[i].category,
+              title: items[i].title,
+              readTime: items[i].readTime,
+              imageAsset:
+                  'assets/images/figma/46de0492-person-reading-an-open-islamic-holy-book.jpg',
+            ),
+          ],
       ],
     );
   }
@@ -75,17 +100,19 @@ class _ArticleCard extends StatelessWidget {
     required this.category,
     required this.title,
     required this.readTime,
-    required this.imageUrl,
+    required this.imageAsset,
   });
 
   final String category;
   final String title;
   final String readTime;
-  final String imageUrl;
+  final String imageAsset;
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return GestureDetector(
+      onTap: () => Get.toNamed(AppRoutes.articleDetails),
+      child: Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
         color: AppColors.backgroundWhite,
@@ -102,14 +129,14 @@ class _ArticleCard extends StatelessWidget {
         children: [
           ClipRRect(
             borderRadius: BorderRadius.circular(14),
-            child: Image.network(
-              imageUrl,
-              width: 80,
-              height: 80,
+            child: Image.asset(
+              imageAsset,
+              width: 66,
+              height: 66,
               fit: BoxFit.cover,
               errorBuilder: (_, _, _) => Container(
-                width: 80,
-                height: 80,
+                width: 66,
+                height: 66,
                 color: const Color(0xFFE0F7FA),
                 child: const Icon(Icons.article, color: AppColors.primary),
               ),
@@ -149,6 +176,7 @@ class _ArticleCard extends StatelessWidget {
             ),
           ),
         ],
+      ),
       ),
     );
   }

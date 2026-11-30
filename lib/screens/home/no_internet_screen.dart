@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import '../../core/app_colors.dart';
 import '../../core/app_text_styles.dart';
 import '../../widgets/common_widgets.dart';
@@ -49,7 +50,7 @@ class NoInternetScreen extends StatelessWidget {
                   text: 'Try Again',
                   showArrow: false,
                   onPressed: () {
-                    Navigator.of(context).pop();
+                    Get.back();
                   },
                 ),
                 const Spacer(flex: 2),

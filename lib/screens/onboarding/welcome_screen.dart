@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import '../../core/app_assets.dart';
 import '../../core/app_colors.dart';
 import '../../core/app_fonts.dart';
@@ -30,59 +31,57 @@ class WelcomeScreen extends StatelessWidget {
                       ),
                       child: Column(
                         children: [
-                          const SizedBox(height: 12),
-                          const AppLogo(width: 197, height: 66),
-                          const Spacer(),
                           const SizedBox(height: 16),
+                          const AppLogo(width: 197, height: 66),
+                          const SizedBox(height: 28),
                           // Tilted asset image cards collage
                           SizedBox(
-                            height: 220,
+                            height: 228,
                             width: double.infinity,
                             child: Stack(
                               alignment: Alignment.center,
                               children: [
                                 // Left card (tilted left)
                                 Positioned(
-                                  left: 12,
-                                  top: 24,
+                                  left: 16,
+                                  top: 16,
                                   child: Transform.rotate(
-                                    angle: -0.10,
+                                    angle: -0.11,
                                     child: _buildCollageCard(
-                                      width: 125,
-                                      height: 160,
-                                      assetPath: AppAssets.welcomeCard1,
+                                      width: 145,
+                                      height: 185,
+                                      assetPath: AppAssets.welcomeCard2,
                                     ),
                                   ),
                                 ),
                                 // Right card (tilted right)
                                 Positioned(
-                                  right: 12,
-                                  top: 24,
+                                  right: 16,
+                                  top: 16,
                                   child: Transform.rotate(
-                                    angle: 0.10,
+                                    angle: 0.11,
                                     child: _buildCollageCard(
-                                      width: 125,
-                                      height: 160,
+                                      width: 145,
+                                      height: 185,
                                       assetPath: AppAssets.welcomeCard3,
                                     ),
                                   ),
                                 ),
                                 // Center featured card
                                 Positioned(
-                                  top: 0,
+                                  top: 6,
                                   child: _buildCollageCard(
-                                    width: 155,
-                                    height: 195,
-                                    assetPath: AppAssets.welcomeCard2,
-                                    borderWidth: 4,
+                                    width: 174,
+                                    height: 208,
+                                    assetPath: AppAssets.welcomeCard1,
+                                    borderWidth: 3.5,
                                     elevation: 12,
                                   ),
                                 ),
                               ],
                             ),
                           ),
-                          const Spacer(),
-                          const SizedBox(height: 20),
+                          const SizedBox(height: 36),
                           // Hero Headings styled with Playfair Display (Size 40px, LineHeight 36.58px, LetterSpacing -0.77px)
                           Text(
                             'Take a breath.',
@@ -98,40 +97,40 @@ class WelcomeScreen extends StatelessWidget {
                             ),
                             textAlign: TextAlign.center,
                           ),
-                          const SizedBox(height: 16),
+                          const SizedBox(height: 12),
                           Text(
                             'TaxRelief AI guides your filing, discovers hidden deductions, and keeps every document organized and stress-free.',
                             style: AppTextStyles.bodyMedium.copyWith(
-                              color: AppColors.textSecondary,
-                              height: 1.5,
+                              fontSize: 15.5,
+                              color: const Color(0xFF475569),
+                              height: 1.6,
                             ),
                             textAlign: TextAlign.center,
                           ),
-                          const Spacer(),
-                          const SizedBox(height: 24),
+                          const SizedBox(height: 28),
                           PrimaryButton(
                             text: 'Get Started',
                             onPressed: () {
-                              Navigator.of(context)
-                                  .pushNamed(AppRoutes.createAccount);
+                              Get.toNamed(AppRoutes.createAccount);
                             },
                           ),
-                          const SizedBox(height: 16),
+                          const SizedBox(height: 12),
                           GestureDetector(
                             onTap: () {
-                              Navigator.of(context).pushNamed(AppRoutes.login);
+                              Get.toNamed(AppRoutes.login);
                             },
                             child: Padding(
                               padding: const EdgeInsets.symmetric(vertical: 8),
                               child: Text(
                                 'I already have an account',
-                                style: AppTextStyles.labelMedium.copyWith(
-                                  color: AppColors.textSecondary,
+                                style: AppTextStyles.labelSmall.copyWith(
+                                  color: const Color(0xFF94A3B8),
+                                  fontWeight: FontWeight.w600,
                                 ),
                               ),
                             ),
                           ),
-                          const SizedBox(height: 12),
+                          const Spacer(),
                         ],
                       ),
                     ),

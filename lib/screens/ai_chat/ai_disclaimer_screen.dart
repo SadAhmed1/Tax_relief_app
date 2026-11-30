@@ -1,19 +1,15 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 import '../../core/app_colors.dart';
+import '../../routes.dart';
 import '../../widgets/common_widgets.dart';
 import 'ai_chat_widgets.dart';
-import 'new_chat_screen.dart';
+import 'ai_disclaimer_screen_controller.dart';
+import 'components/disclaimer_content.dart';
 
-class AiDisclaimerScreen extends StatefulWidget {
+class AiDisclaimerScreen extends StatelessWidget {
   const AiDisclaimerScreen({super.key});
-
-  @override
-  State<AiDisclaimerScreen> createState() => _AiDisclaimerScreenState();
-}
-
-class _AiDisclaimerScreenState extends State<AiDisclaimerScreen> {
-  bool _agreed = true;
 
   static const _points = [
     (
@@ -40,7 +36,10 @@ class _AiDisclaimerScreenState extends State<AiDisclaimerScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return GetBuilder<AiDisclaimerScreenController>(
+      init: AiDisclaimerScreenController(),
+      builder: (c) {
+        return Scaffold(
       body: SkyGradientBackground(
         child: SafeArea(
           child: Column(
@@ -53,7 +52,7 @@ class _AiDisclaimerScreenState extends State<AiDisclaimerScreen> {
                     CircularBackButton(
                       backgroundColor: Colors.white.withValues(alpha: 0.75),
                       iconColor: const Color(0xFF111827),
-                      onPressed: () => Navigator.of(context).maybePop(),
+                      onPressed: () => Get.back(),
                     ),
                     const SizedBox(width: 16),
                     Text(
@@ -71,69 +70,12 @@ class _AiDisclaimerScreenState extends State<AiDisclaimerScreen> {
                 child: ListView(
                   padding: const EdgeInsets.fromLTRB(26, 24, 26, 24),
                   children: [
-                    Center(
-                      child: Container(
-                        width: 96,
-                        height: 96,
-                        decoration: BoxDecoration(
-                          color: Colors.white.withValues(alpha: 0.55),
-                          shape: BoxShape.circle,
-                        ),
-                        child: const Icon(Icons.smart_toy_outlined,
-                            size: 44, color: AppColors.primary),
-                      ),
-                    ),
+                    const DisclaimerHero(),
                     const SizedBox(height: 22),
-                    Text(
-                      'Before you start',
-                      textAlign: TextAlign.center,
-                      style: pjs(
-                        size: 26,
-                        weight: FontWeight.w700,
-                        color: const Color(0xFF111827),
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      'TaxRelief gpt. uses AI to give general tax\ninformation.',
-                      textAlign: TextAlign.center,
-                      style: pjs(
-                        size: 13,
-                        weight: FontWeight.w400,
-                        color: const Color(0xFF6B7280),
-                        height: 20 / 13,
-                      ),
-                    ),
-                    const SizedBox(height: 22),
-                    Container(
-                      padding: const EdgeInsets.all(16),
-                      decoration: BoxDecoration(
-                        color: Colors.white.withValues(alpha: 0.95),
-                        borderRadius: BorderRadius.circular(20),
-                        boxShadow: [
-                          BoxShadow(
-                            color: Colors.black.withValues(alpha: 0.04),
-                            blurRadius: 16,
-                            offset: const Offset(0, 4),
-                          ),
-                        ],
-                      ),
-                      child: Column(
-                        children: [
-                          for (var i = 0; i < _points.length; i++) ...[
-                            if (i > 0) const SizedBox(height: 16),
-                            _DisclaimerRow(
-                              icon: _points[i].$1,
-                              title: _points[i].$2,
-                              body: _points[i].$3,
-                            ),
-                          ],
-                        ],
-                      ),
-                    ),
+                    const DisclaimerPointsCard(points: _points),
                     const SizedBox(height: 18),
                     GestureDetector(
-                      onTap: () => setState(() => _agreed = !_agreed),
+                      onTap: () => c.run(() => c.agreed = !c.agreed),
                       behavior: HitTestBehavior.opaque,
                       child: Row(
                         children: [
@@ -142,17 +84,17 @@ class _AiDisclaimerScreenState extends State<AiDisclaimerScreen> {
                             width: 22,
                             height: 22,
                             decoration: BoxDecoration(
-                              color: _agreed
+                              color: c.agreed
                                   ? AppColors.primary
                                   : Colors.white,
                               borderRadius: BorderRadius.circular(6),
                               border: Border.all(
-                                color: _agreed
+                                color: c.agreed
                                     ? AppColors.primary
                                     : const Color(0xFFD1D5DB),
                               ),
                             ),
-                            child: _agreed
+                            child: c.agreed
                                 ? const Icon(Icons.check_rounded,
                                     size: 15, color: Colors.white)
                                 : null,
@@ -175,12 +117,8 @@ class _AiDisclaimerScreenState extends State<AiDisclaimerScreen> {
                     SizedBox(
                       height: 56,
                       child: ElevatedButton(
-                        onPressed: _agreed
-                            ? () => Navigator.of(context).pushReplacement(
-                                  MaterialPageRoute<void>(
-                                    builder: (_) => const NewChatScreen(),
-                                  ),
-                                )
+                        onPressed: c.agreed && !c.isLoading
+                            ? c.acceptAndContinue
                             : null,
                         style: ElevatedButton.styleFrom(
                           backgroundColor: const Color(0xFF1E1F24),
@@ -210,15 +148,18 @@ class _AiDisclaimerScreenState extends State<AiDisclaimerScreen> {
                     ),
                     const SizedBox(height: 16),
                     Center(
-                      child: Text(
-                        'Read full disclaimer',
-                        style: pjs(
-                          size: 13.5,
-                          weight: FontWeight.w600,
-                          color: AppColors.primary,
-                        ).copyWith(
-                          decoration: TextDecoration.underline,
-                          decorationColor: AppColors.primary,
+                      child: GestureDetector(
+                        onTap: () => Get.toNamed(AppRoutes.terms),
+                        child: Text(
+                          'Read full disclaimer',
+                          style: pjs(
+                            size: 13.5,
+                            weight: FontWeight.w600,
+                            color: AppColors.primary,
+                          ).copyWith(
+                            decoration: TextDecoration.underline,
+                            decorationColor: AppColors.primary,
+                          ),
                         ),
                       ),
                     ),
@@ -230,62 +171,7 @@ class _AiDisclaimerScreenState extends State<AiDisclaimerScreen> {
         ),
       ),
     );
-  }
-}
-
-class _DisclaimerRow extends StatelessWidget {
-  final IconData icon;
-  final String title;
-  final String body;
-
-  const _DisclaimerRow({
-    required this.icon,
-    required this.title,
-    required this.body,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Container(
-          width: 44,
-          height: 44,
-          decoration: BoxDecoration(
-            color: AppColors.backgroundMint,
-            borderRadius: BorderRadius.circular(12),
-          ),
-          child: Icon(icon, size: 22, color: AppColors.primary),
-        ),
-        const SizedBox(width: 14),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                title,
-                style: pjs(
-                  size: 15,
-                  weight: FontWeight.w700,
-                  color: const Color(0xFF111827),
-                  height: 21 / 15,
-                ),
-              ),
-              const SizedBox(height: 2),
-              Text(
-                body,
-                style: pjs(
-                  size: 12,
-                  weight: FontWeight.w400,
-                  color: const Color(0xFF6B7280),
-                  height: 18 / 12,
-                ),
-              ),
-            ],
-          ),
-        ),
-      ],
+      },
     );
   }
 }

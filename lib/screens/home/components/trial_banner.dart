@@ -1,13 +1,26 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+
 import '../../../core/app_assets.dart';
 import '../../../core/app_colors.dart';
+import '../../../data/session_controller.dart';
+import '../../../routes.dart';
 
 class TrialBanner extends StatelessWidget {
   const TrialBanner({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return GetBuilder<SessionController>(
+      init: SessionController.to,
+      builder: (s) {
+        final sub = s.subscription;
+        final title = sub.planName.isNotEmpty ? sub.planName : 'Free Trial Active';
+        final subtitle = sub.isActivePremium
+            ? (sub.renewsAt != null ? 'Renews ${sub.renewsAt}' : 'Enjoy Premium features')
+            : 'Enjoy Premium features';
+        final timeLabel = sub.timeLeftLabel ?? '23h 45m left';
+        return Container(
       width: double.infinity,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(24),
@@ -65,9 +78,9 @@ class TrialBanner extends StatelessWidget {
                           fit: BoxFit.contain,
                         ),
                         const SizedBox(height: 4),
-                        const Text(
-                          'Free Trial Active',
-                          style: TextStyle(
+                        Text(
+                          title,
+                          style: const TextStyle(
                             color: Colors.white,
                             fontSize: 16,
                             fontWeight: FontWeight.w700,
@@ -75,24 +88,24 @@ class TrialBanner extends StatelessWidget {
                         ),
                         const SizedBox(height: 2),
                         Text(
-                          'Enjoy Premium features',
+                          subtitle,
                           style: TextStyle(
                             color: Colors.white.withValues(alpha: 0.7),
                             fontSize: 12,
                           ),
                         ),
                         const SizedBox(height: 8),
-                        const Row(
+                        Row(
                           children: [
-                            Icon(Icons.access_time_rounded,
+                            const Icon(Icons.access_time_rounded,
                                 size: 14, color: Colors.white),
-                            SizedBox(width: 4),
+                            const SizedBox(width: 4),
                             Flexible(
                               child: Text(
-                                '23h 45m left',
+                                timeLabel,
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
-                                style: TextStyle(
+                                style: const TextStyle(
                                   color: Colors.white,
                                   fontSize: 13,
                                   fontWeight: FontWeight.w600,
@@ -106,7 +119,8 @@ class TrialBanner extends StatelessWidget {
                   ),
                   const SizedBox(width: 12),
                   ElevatedButton(
-                    onPressed: () {},
+                    onPressed: () =>
+                        Get.toNamed(AppRoutes.subscription),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: Colors.white,
                       foregroundColor: AppColors.darkNavy,
@@ -134,6 +148,8 @@ class TrialBanner extends StatelessWidget {
           ],
         ),
       ),
+    );
+      },
     );
   }
 }

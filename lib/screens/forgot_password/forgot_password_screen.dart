@@ -1,29 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import '../../core/app_colors.dart';
 import '../../core/app_text_styles.dart';
-import '../../routes.dart';
 import '../../widgets/common_widgets.dart';
+import 'forgot_password_screen_controller.dart';
 
-class ForgotPasswordScreen extends StatefulWidget {
+class ForgotPasswordScreen extends StatelessWidget {
   const ForgotPasswordScreen({super.key});
 
-  @override
-  State<ForgotPasswordScreen> createState() => _ForgotPasswordScreenState();
-}
-
-class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
-  final _emailController =
-      TextEditingController(text: 'tanzidaqwe@gmail.com');
-
-  @override
-  void dispose() {
-    _emailController.dispose();
-    super.dispose();
-  }
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return GetBuilder<ForgotPasswordScreenController>(
+      init: ForgotPasswordScreenController(),
+      builder: (c) {
+        return Scaffold(
       body: SkyGradientBackground(
         child: SafeArea(
           child: Padding(
@@ -53,22 +44,22 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                 const SizedBox(height: 32),
                 AppTextField(
                   label: 'EMAIL ADDRESS',
-                  controller: _emailController,
+                  controller: c.emailController,
                   keyboardType: TextInputType.emailAddress,
                 ),
                 const SizedBox(height: 32),
                 PrimaryButton(
                   text: 'Send Code',
-                  onPressed: () {
-                    Navigator.of(context)
-                        .pushNamed(AppRoutes.forgotPasswordCode);
-                  },
+                  isLoading: c.isLoading,
+                  onPressed: () => c.sendCode(context),
                 ),
               ],
             ),
           ),
         ),
       ),
+    );
+      },
     );
   }
 }
