@@ -9,7 +9,9 @@ class DocumentFaxService {
     final res = await _api.get('/documents/categories');
     final list = res.data is List ? res.data as List : const [];
     return list.map((e) {
-      if (e is Map<String, dynamic>) return (e['name'] ?? e['key'] ?? '').toString();
+      if (e is Map<String, dynamic>) {
+        return (e['label'] ?? e['name'] ?? e['key'] ?? '').toString();
+      }
       return e.toString();
     }).where((e) => e.isNotEmpty).toList();
   }

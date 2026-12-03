@@ -158,8 +158,12 @@ class StateAgencyDetailsScreen extends StatelessWidget {
                     child: SizedBox(
                       height: 50,
                       child: OutlinedButton.icon(
-                        onPressed: () =>
-                            openExternalUrl(context, 'https://${info.website}'),
+                        onPressed: () => openExternalUrl(
+                          context,
+                          info.website.startsWith('http')
+                              ? info.website
+                              : 'https://${info.website}',
+                        ),
                         style: OutlinedButton.styleFrom(
                           backgroundColor: Colors.white,
                           foregroundColor: const Color(0xFF111827),

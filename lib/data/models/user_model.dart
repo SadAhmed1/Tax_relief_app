@@ -73,9 +73,9 @@ class SubscriptionInfo {
   bool get isActivePremium => status == 'active' || status == 'premium';
 
   factory SubscriptionInfo.fromJson(Map<String, dynamic> j) => SubscriptionInfo(
-        status: (j['status'] ?? 'trial').toString(),
-        planName: (j['planName'] ?? j['name'] ?? 'Free Trial Active').toString(),
-        planKey: j['planKey'] as String? ?? j['key'] as String?,
+        status: (j['status'] ?? (j['tier'] == 'premium' ? 'active' : 'trial')).toString(),
+        planName: (j['planName'] ?? j['title'] ?? j['name'] ?? 'Free Trial Active').toString(),
+        planKey: j['planKey'] as String? ?? j['key'] as String? ?? j['tier'] as String?,
         priceLabel: j['priceLabel'] as String? ?? j['price']?.toString(),
         renewsAt: j['renewsAt'] as String? ?? j['nextBillingAt'] as String?,
         startedAt: j['startedAt'] as String?,
@@ -88,13 +88,28 @@ class SubscriptionInfo {
 class UsageInfo {
   final int remainingCredits;
   final int totalCredits;
+  final bool unlimited;
 
-  const UsageInfo({this.remainingCredits = 5, this.totalCredits = 5});
+  const UsageInfo({
+    this.remainingCredits = 5,
+    this.totalCredits = 5,
+    this.unlimited = false,
+  });
 
-  factory UsageInfo.fromJson(Map<String, dynamic> j) => UsageInfo(
-        remainingCredits: _asInt(j['remainingCredits'] ?? j['remaining'], 5),
-        totalCredits: _asInt(j['totalCredits'] ?? j['limit'], 5),
-      );
+  factory UsageInfo.fromJson(Map<String, dynamic> j) {
+    final isUnlim = j['unlimited'] == true;
+    return UsageInfo(
+      remainingCredits: _asInt(
+        j['chatsLeft'] ?? j['remainingCredits'] ?? j['remaining'],
+        isUnlim ? 999 : 5,
+      ),
+      totalCredits: _asInt(
+        j['chatsLimit'] ?? j['totalCredits'] ?? j['limit'],
+        isUnlim ? 999 : 5,
+      ),
+      unlimited: isUnlim,
+    );
+  }
 
   static int _asInt(dynamic v, int fallback) =>
       v is int ? v : int.tryParse(v?.toString() ?? '') ?? fallback;

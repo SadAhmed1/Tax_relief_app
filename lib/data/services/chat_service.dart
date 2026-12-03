@@ -1,4 +1,5 @@
 import '../api_client.dart';
+import '../api_config.dart';
 import '../models/chat_model.dart';
 
 class ChatService {
@@ -7,7 +8,10 @@ class ChatService {
 
   static Future<List<String>> suggestions() async {
     final res = await _api.get('/chats/suggestions');
-    final list = res.data is List ? res.data as List : const [];
+    final raw = res.data;
+    final list = raw is Map<String, dynamic>
+        ? (raw['questions'] is List ? raw['questions'] as List : const [])
+        : (raw is List ? raw : const []);
     return list.map((e) {
       if (e is Map<String, dynamic>) {
         return (e['text'] ?? e['title'] ?? '').toString();
@@ -52,12 +56,13 @@ class ChatService {
         },
         fileField: 'attachment',
         filePath: attachmentPath,
+        timeout: ApiConfig.aiTimeout,
       );
       return res.data is Map<String, dynamic>
           ? res.data as Map<String, dynamic>
           : <String, dynamic>{};
     }
-    final res = await _api.post('/chats', body: {
+    final res = await _api.post('/chats', timeout: ApiConfig.aiTimeout, body: {
       if (message != null && message.isNotEmpty) 'message': message,
       if (tool != null && tool.isNotEmpty) 'tool': tool,
       if (documentId != null && documentId.isNotEmpty) 'documentId': documentId,
@@ -91,15 +96,19 @@ class ChatService {
         },
         fileField: 'attachment',
         filePath: attachmentPath,
+        timeout: ApiConfig.aiTimeout,
       );
       return res.data is Map<String, dynamic>
           ? res.data as Map<String, dynamic>
           : <String, dynamic>{};
     }
-    final res = await _api.post('/chats/$chatId/messages', body: {
-      'content': content,
-      if (documentId != null && documentId.isNotEmpty) 'documentId': documentId,
-    });
+    final res = await _api.post('/chats/$chatId/messages',
+        timeout: ApiConfig.aiTimeout,
+        body: {
+          'content': content,
+          if (documentId != null && documentId.isNotEmpty)
+            'documentId': documentId,
+        });
     return res.data is Map<String, dynamic>
         ? res.data as Map<String, dynamic>
         : <String, dynamic>{};
@@ -109,7 +118,8 @@ class ChatService {
     String chatId,
     String messageId,
   ) async {
-    final res = await _api.post('/chats/$chatId/messages/$messageId/retry');
+    final res = await _api.post('/chats/$chatId/messages/$messageId/retry',
+        timeout: ApiConfig.aiTimeout);
     return res.data is Map<String, dynamic>
         ? res.data as Map<String, dynamic>
         : <String, dynamic>{};

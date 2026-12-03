@@ -72,15 +72,21 @@ class StateAgencySelectScreenController extends GetxController {
       final list = await ContentService.listStates();
       if (list.isNotEmpty) {
         states = list
-            .map((m) => StateItem(
-                  code: (m['code'] ?? 'CA').toString(),
-                  name: (m['name'] ?? '').toString(),
-                  agency: (m['agencyName'] ?? m['agency'] ?? 'Department of Revenue').toString(),
-                  phone: (m['phone'] ?? '(800) 852-5711').toString(),
-                  website: (m['website'] ?? 'ftb.ca.gov').toString(),
-                  address: (m['address'] ?? '').toString(),
-                  hours: (m['hours'] ?? 'Mon–Fri, 8 AM – 5 PM').toString(),
-                ))
+            .map((m) {
+              final code = (m['code'] ?? 'CA').toString();
+              final name = (m['name'] ?? '').toString();
+              final def = lookup(name);
+              return StateItem(
+                code: code,
+                name: name,
+                agency: (m['agencyName'] ?? m['agency'] ?? def.agency).toString(),
+                subtitle: (m['subtitle'] ?? def.subtitle).toString(),
+                phone: (m['phone'] ?? def.phone).toString(),
+                website: (m['website'] ?? def.website).toString(),
+                address: (m['address'] ?? def.address).toString(),
+                hours: (m['hours'] ?? def.hours).toString(),
+              );
+            })
             .where((s) => s.name.isNotEmpty)
             .toList();
         update();

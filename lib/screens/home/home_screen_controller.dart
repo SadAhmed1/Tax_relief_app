@@ -64,10 +64,9 @@ class HomeScreenController extends GetxController {
     try {
       final data = await UserService.getHome();
       final s = SessionController.to;
-      if (data['subscription'] is Map<String, dynamic>) {
-        s.subscription = SubscriptionInfo.fromJson(
-          data['subscription'] as Map<String, dynamic>,
-        );
+      final subRaw = data['subscription'] ?? data['planBanner'];
+      if (subRaw is Map<String, dynamic>) {
+        s.subscription = SubscriptionInfo.fromJson(subRaw);
       }
       if (data['usage'] is Map<String, dynamic>) {
         s.usage = UsageInfo.fromJson(data['usage'] as Map<String, dynamic>);
@@ -87,8 +86,11 @@ class HomeScreenController extends GetxController {
             .map(ArticleModel.fromJson)
             .toList();
       }
-      if (data['suggestions'] is List && (data['suggestions'] as List).isNotEmpty) {
-        suggestions = (data['suggestions'] as List)
+      final rawSug = data['suggestions'] is Map<String, dynamic>
+          ? (data['suggestions'] as Map<String, dynamic>)['questions']
+          : data['suggestions'];
+      if (rawSug is List && rawSug.isNotEmpty) {
+        suggestions = rawSug
             .map((e) => e is Map<String, dynamic>
                 ? (e['text'] ?? e['title'] ?? '').toString()
                 : e.toString())

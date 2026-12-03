@@ -39,8 +39,8 @@ class ApiClient {
   Future<ApiResponse> get(String path, {Map<String, dynamic>? query, bool auth = true}) =>
       _send(() => _client.get(_uri(path, query), headers: _headers(auth: auth)), auth: auth);
 
-  Future<ApiResponse> post(String path, {Map<String, dynamic>? body, bool auth = true}) =>
-      _sendJson('POST', path, body: body, auth: auth);
+  Future<ApiResponse> post(String path, {Map<String, dynamic>? body, bool auth = true, Duration? timeout}) =>
+      _sendJson('POST', path, body: body, auth: auth, timeout: timeout);
 
   Future<ApiResponse> patch(String path, {Map<String, dynamic>? body, bool auth = true}) =>
       _sendJson('PATCH', path, body: body, auth: auth);
@@ -49,7 +49,7 @@ class ApiClient {
       _sendJson('DELETE', path, body: body, auth: auth);
 
   Future<ApiResponse> _sendJson(String method, String path,
-      {Map<String, dynamic>? body, bool auth = true}) {
+      {Map<String, dynamic>? body, bool auth = true, Duration? timeout}) {
     Future<http.Response> req() {
       final h = _headers(auth: auth, json: body != null || method != 'DELETE');
       final enc = body != null ? jsonEncode(body) : null;
@@ -57,7 +57,7 @@ class ApiClient {
       if (method == 'DELETE') return _client.delete(_uri(path), headers: h, body: enc);
       return _client.post(_uri(path), headers: h, body: enc);
     }
-    return _send(req, auth: auth);
+    return _send(req, auth: auth, timeout: timeout);
   }
 
   Future<ApiResponse> multipart(
@@ -68,6 +68,7 @@ class ApiClient {
     String? filePath,
     List<int>? fileBytes,
     String? fileName,
+    Duration? timeout,
   }) =>
       _send(() async {
         final req = http.MultipartRequest(method, _uri(path));
@@ -83,18 +84,19 @@ class ApiClient {
           ));
         }
         return http.Response.fromStream(await req.send());
-      });
+      }, timeout: timeout);
 
   Future<ApiResponse> _send(
     Future<http.Response> Function() request, {
     bool auth = true,
     bool retried = false,
+    Duration? timeout,
   }) async {
     try {
-      final res = await request().timeout(ApiConfig.timeout);
+      final res = await request().timeout(timeout ?? ApiConfig.timeout);
       if (res.statusCode == 401 && auth && !retried) {
         if (await _tryRefresh()) {
-          return await _send(request, auth: auth, retried: true);
+          return await _send(request, auth: auth, retried: true, timeout: timeout);
         }
         await TokenStorage.clear();
         onUnauthorized?.call();
