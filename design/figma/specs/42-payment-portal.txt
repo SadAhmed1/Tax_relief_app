@@ -1,0 +1,97 @@
+# payment portal  (2151:7553)  440x929
+payment portal <FRAME>  440x929  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Frame 2147243412 <FRAME>  388x648  VERTICAL gap30 pad0/0/0/0
+    Frame 2147243414 <FRAME>  388x648  VERTICAL gap21 pad0/0/0/0
+      Frame 2147243413 <FRAME>  388x32  VERTICAL gap22 pad0/0/0/0
+        Frame 2147243389 <FRAME>  388x32  HORIZONTAL gap32 pad0/0/0/0
+          Frame 2147230959 <FRAME>  32x32
+            Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+            Frame <FRAME>  14x14
+              Group <GROUP>  14x14
+                Vector <VECTOR>  14x14  fill=#000000
+          Heading 1 - Center Screen Title <FRAME>  149x26  VERTICAL gap0 pad0/0/0/0
+            Text <TEXT>  149x26  fill=#0C2340  "IRS Payment Portal"  Liberation Sans 17px w700 lh26 ls-0.42500001192092896  color=#0C2340
+      HeaderIdentitySection <FRAME>  388x174  VERTICAL gap10 pad47/0/0/0
+        logo 1 <FRAME>  117x41
+          Vector <VECTOR>  36x39  fill=#000000
+          Vector <VECTOR>  117x37  fill=#000000
+        Frame 2147243464 <FRAME>  270x76  VERTICAL gap0 pad0/0/0/0
+          Heading 2 - Main Heading <FRAME>  260x25  VERTICAL gap0 pad0/8/0/8
+            Text <TEXT>  244x25  fill=#0C2340  "Official IRS Payment Portal"  Liberation Sans 20px w700 lh25 ls-0.5  color=#0C2340
+          Subheading Description:margin <FRAME>  270x51  VERTICAL gap0 pad8/0/0/0
+            Subheading Description <FRAME>  270x43  VERTICAL gap0 pad0/7/0/7
+              Text <TEXT>  256x43  fill=#3D5C7A  "Make a tax payment, set up a payment plan, / or check your payment status."  Liberation Sans 13px w400 lh21 ls0.0  color=#3D5C7A
+      Frame 2147243453 <FRAME>  388x400  VERTICAL gap0 pad0/0/0/0
+        Section - PopularServicesCard <FRAME>  388x269  r24  VERTICAL gap12 pad15/16/16/16  fill=#F0F7FB  stroke=#DCECF7 1.0
+          Heading 3 - Card Header Title <FRAME>  354x23  VERTICAL gap0 pad0/4/0/4
+            Popular Services: <TEXT>  346x23  fill=#0C2340  "Popular Services:"  Liberation Sans 15px w700 lh22 ls0.0  color=#0C2340
+          Services List Container <FRAME>  354x201  r16  VERTICAL gap0 pad0/0/0/0  fill=#FFFFFF  stroke=#E4EDF5 1.0  shadow=#0000000D blur2 y1
+            Link - Service 1: Pay Taxes <FRAME>  352x49  HORIZONTAL gap197 pad14/16/14/16
+              Container <FRAME>  67x21  VERTICAL gap0 pad0/0/0/0
+                Text <TEXT>  67x21  fill=#0C2340  "Pay Taxes"  Liberation Sans 14px w600 lh21 ls0.0  color=#0C2340
+              SVG <FRAME>  16x16
+                Vector <VECTOR>  5x9  stroke=#008BA3 1.6666667461395264
+            Link - Service 2: Payment Plan <FRAME>  352x50  HORIZONTAL gap172 pad14/16/14/16  stroke=#F0F4F8 1.0
+              Container <FRAME>  92x21  VERTICAL gap0 pad0/0/0/0
+                Text <TEXT>  92x21  fill=#0C2340  "Payment Plan"  Liberation Sans 14px w600 lh21 ls0.0  color=#0C2340
+              SVG <FRAME>  16x16
+                Vector <VECTOR>  5x9  stroke=#008BA3 1.6666667461395264
+            Link - Service 3: Check Payment Status <FRAME>  352x50  HORIZONTAL gap113 pad14/16/14/16  stroke=#F0F4F8 1.0
+              Container <FRAME>  151x21  VERTICAL gap0 pad0/0/0/0
+                Text <TEXT>  151x21  fill=#0C2340  "Check Payment Status"  Liberation Sans 14px w600 lh21 ls0.0  color=#0C2340
+              SVG <FRAME>  16x16
+                Vector <VECTOR>  5x9  stroke=#008BA3 1.6666667461395264
+            Link - Service 4: View Payment Options <FRAME>  352x50  HORIZONTAL gap113 pad14/16/14/16  stroke=#F0F4F8 1.0
+              Container <FRAME>  151x21  VERTICAL gap0 pad0/0/0/0
+                Text <TEXT>  151x21  fill=#0C2340  "View Payment Options"  Liberation Sans 14px w600 lh21 ls0.0  color=#0C2340
+              SVG <FRAME>  16x16
+                Vector <VECTOR>  5x9  stroke=#008BA3 1.6666667461395264
+        Section - Contact Information List:margin <FRAME>  388x131  VERTICAL gap0 pad24/0/0/0
+          Frame 2147243465 <FRAME>  388x107  VERTICAL gap0 pad0/0/0/0
+            Link - Primary Action CTA Button <FRAME>  388x48  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#000000  shadow=#0000000D blur2 y1
+              Container <FRAME>  174x22
+                Text <TEXT>  174x23  fill=#FFFFFF  "Visit IRS Payment Portal"  Liberation Sans 15px w700 lh22 ls0.0  color=#FFFFFF
+              SVG - External Link Icon:margin <FRAME>  24x16  VERTICAL gap0 pad0/0/0/8
+                SVG - External Link Icon <FRAME>  16x16  VERTICAL gap0 pad0/0/0/0
+                  SVG <FRAME>  16x16
+                    Vector <VECTOR>  11x11  stroke=#FFFFFF 1.4666666984558105
+            Disclaimer Banner / Capsule:margin <FRAME>  388x59  VERTICAL gap0 pad14/0/0/0
+              Disclaimer Banner / Capsule <FRAME>  388x45  r16  VERTICAL gap0 pad8/16/8/16  fill=#F0F7FB
+                Container <FRAME>  356x29  VERTICAL gap0 pad0/0/0/0
+                  Text <TEXT>  171x29  fill=#3D5C7A  "You'll be leaving TaxRelief GPT / to access the official IRS website."  Liberation Sans 12px w500 lh14 ls0.0  color=#3D5C7A

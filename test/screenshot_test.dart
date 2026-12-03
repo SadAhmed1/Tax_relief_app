@@ -1,0 +1,80 @@
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:get/get.dart';
+
+import 'package:tax_relief_gpt/core/app_theme.dart';
+import 'package:tax_relief_gpt/routes/app_routes.dart';
+
+const Map<String, List<String>> _fontAssets = {
+  'PlusJakartaSans': [
+    'assets/fonts/PlusJakartaSans-Regular.ttf',
+    'assets/fonts/PlusJakartaSans-Medium.ttf',
+    'assets/fonts/PlusJakartaSans-SemiBold.ttf',
+    'assets/fonts/PlusJakartaSans-Bold.ttf',
+    'assets/fonts/PlusJakartaSans-ExtraBold.ttf',
+  ],
+  'Manrope': [
+    'assets/fonts/Manrope-Regular.ttf',
+    'assets/fonts/Manrope-Medium.ttf',
+    'assets/fonts/Manrope-SemiBold.ttf',
+    'assets/fonts/Manrope-Bold.ttf',
+    'assets/fonts/Manrope-ExtraBold.ttf',
+  ],
+  'PlayfairDisplay': [
+    'assets/fonts/PlayfairDisplay-Regular.ttf',
+    'assets/fonts/PlayfairDisplay-SemiBold.ttf',
+    'assets/fonts/PlayfairDisplay-Bold.ttf',
+    'assets/fonts/PlayfairDisplay-Black.ttf',
+  ],
+  'Inter': [
+    'assets/fonts/Inter-Regular.ttf',
+    'assets/fonts/Inter-Medium.ttf',
+    'assets/fonts/Inter-SemiBold.ttf',
+    'assets/fonts/Inter-Bold.ttf',
+  ],
+};
+
+Future<void> _loadAppFonts() async {
+  for (final entry in _fontAssets.entries) {
+    final loader = FontLoader(entry.key);
+    for (final asset in entry.value) {
+      loader.addFont(rootBundle.load(asset));
+    }
+    await loader.load();
+  }
+}
+
+String _slugFor(String route) {
+  return route == '/'
+      ? 'splash'
+      : route.replaceFirst('/', '').replaceAll('/', '-');
+}
+
+void main() {
+  setUpAll(_loadAppFonts);
+  final routes = AppRoutes.routes;
+
+  for (final route in routes.keys) {
+    testWidgets('screenshot $route', (tester) async {
+      tester.view.physicalSize = const Size(880, 1912);
+      tester.view.devicePixelRatio = 2;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+
+      final builder = routes[route]!;
+      await tester.pumpWidget(
+        GetMaterialApp(
+          theme: AppTheme.lightTheme,
+          home: Builder(builder: (context) => builder(context)),
+        ),
+      );
+      await tester.pump(const Duration(milliseconds: 120));
+
+      await expectLater(
+        find.byType(Scaffold).first,
+        matchesGoldenFile('goldens/${_slugFor(route)}.png'),
+      );
+    });
+  }
+}

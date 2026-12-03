@@ -1,0 +1,11 @@
+# Sending Fax  (2151:11903)  440x929
+  @  92,70   103x28 #111827 w600 18px "Sending Fax"
+  @ 134,311  175x28 #0F172A w700 20px "Sending Your Fax..."
+  @ 115,343  215x39 #64748B w400 12px "Please wait while we securely send your / document."
+  @ 180,427  85x16 #334155 w600 12px "Sending... 65%"
+  @  71,492  55x16 #64748B w500 12px "Document"
+  @ 317,492  82x16 #1E293B w600 12px "Form 1040.pdf"
+  @  71,522  50x16 #64748B w500 12px "Recipient"
+  @ 270,522  129x16 #1E293B w600 12px "IRS Processing Center"
+  @  71,552  66x16 #64748B w500 12px "Fax Number"
+  @ 314,552  85x16 #1E293B w600 12px "1-855-123-4567"

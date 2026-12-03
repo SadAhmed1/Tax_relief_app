@@ -1,0 +1,11 @@
+# details  (2087:8630)  440x959
+  @  38,181  72x18 #FFFFFF w600 12px "Tax Basics"
+  @  24,214  160x58 #FFFFFF w700 23px "Understanding / Income Tax"
+  @  24,282  50x20 #CBD5E1 w500 13px "Sunday,"
+  @  78,285  6x15 #CBD5E1 w500 10px "•"
+  @  88,282  67x20 #CBD5E1 w500 13px "2 days ago"
+  @  24,308  392x63 #111827 w400 25px "Understanding / Income Tax"
+  @  24,382  392x377 #475569 w500 14px "Income tax is a crucial part of the financial system in / the United States. This guide will help you understand the / basics of income tax, who needs to pay it, and how it works.Income tax is a crucial part of the financial system in the United States. This guide will help you understand the / basics of income tax, who needs to pay it, and how it works. Income tax is a crucial part of the financial system in the United States. This guide will help you understand the / basics of income tax, who needs to pay it, and how it works.Income tax is a crucial part of the financial system in the United States. This guide will help you understand the / basics of income tax, who needs to pay it, and how it works."
+  @  24,774  392x26 #0F172A w700 17px "What is Income Tax?"
+  @  24,807  392x142 #475569 w500 14px "Income tax is a direct tax levied on the income of individuals, businesses, and organizations. In the United States, it helps fund public services and infrastructure. Income tax is a direct tax levied on the income of individuals, businesses, and organizations. In the United States, it helps fund public services and infrastructure."
+  @  24,956  392x26 #0F172A w700 14px "Read More"

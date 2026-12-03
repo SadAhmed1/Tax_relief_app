@@ -1,0 +1,13 @@
+# NEW · Subscription – Purchase Success  (2485:2750)  440x956
+  @ 122,304  196x30 #0F172A w800 24px "You’re Premium!"
+  @  36,346  368x42 #64748B w400 14px "Unlimited AI tax answers, premium articles and fax sending are now unlocked."
+  @  46,425  222x17 #64748B w400 14px "Plan"
+  @ 280,425  114x17 #0F172A w600 14px "Premium Monthly"
+  @  46,469  238x17 #64748B w400 14px "Price"
+  @ 296,469  98x17 #0F172A w600 14px "$14.99 / month"
+  @  46,513  253x17 #64748B w400 14px "Next billing"
+  @ 311,513  83x17 #0F172A w600 14px "Dec 16, 2026"
+  @  46,557  270x17 #64748B w400 14px "Billed through"
+  @ 328,557  66x17 #0F172A w600 14px "App Store"
+  @ 154,628  107x19 #FFFFFF w600 15px "Start Exploring"
+  @  28,681  384x16 #168DB3 w600 13px "Manage subscription"

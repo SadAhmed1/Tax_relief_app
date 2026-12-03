@@ -1,0 +1,226 @@
+# NEW · Log Out – Confirm  (2484:2273)  440x956
+NEW · Log Out – Confirm <FRAME>  440x956  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Content <FRAME>  384x706  VERTICAL gap14 pad0/0/0/0
+    Profile <TEXT>  71x28  fill=#111827  "Profile"  Plus Jakarta Sans 22px w800 lh28 ls0.0  color=#111827
+    Card <FRAME>  384x76  r18  HORIZONTAL gap12 pad16/16/16/16  fill=#FFFFFFF2  shadow=#0F172A0D blur24 y8
+      u <FRAME>  352x44  HORIZONTAL gap12 pad0/0/0/0
+        av <FRAME>  44x44  r999  HORIZONTAL gap0 pad0/0/0/0  fill=GRADIENT_LINEAR(3)[#FCD34D@0% #F59E0B@100%]
+          K <TEXT>  13x23  fill=#FFFFFF  "K"  Plus Jakarta Sans 18px w700 lh23 ls0.0  color=#FFFFFF
+        t <FRAME>  268x38  VERTICAL gap2 pad0/0/0/0
+          Keira <TEXT>  40x20  fill=#0F172A  "Keira"  Plus Jakarta Sans 16px w700 lh20 ls0.0  color=#0F172A
+          keira@example.com <TEXT>  122x16  fill=#8E94A0  "keira@example.com"  Plus Jakarta Sans 12px w400 lh16 ls0.0  color=#8E94A0
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+    Premium <FRAME>  384x66  r18  HORIZONTAL gap12 pad16/16/16/16  fill=#18191E
+      👑 <TEXT>  20x20  fill=#0F172A  "👑"  Plus Jakarta Sans 20px w400 lh25 ls0.0  color=#0F172A
+      t <FRAME>  238x34  VERTICAL gap2 pad0/0/0/0
+        Premium Monthly · Active <TEXT>  177x18  fill=#FFFFFF  "Premium Monthly · Active"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#FFFFFF
+        Renews Dec 16, 2026 <TEXT>  115x14  fill=#9396A0  "Renews Dec 16, 2026"  Plus Jakarta Sans 12px w400 lh14 ls0.0  color=#9396A0
+      b <FRAME>  70x27  r999  HORIZONTAL gap0 pad6/12/6/12  fill=#FFFFFF26
+        Manage <TEXT>  46x15  fill=#FFFFFF  "Manage"  Plus Jakarta Sans 12px w400 lh15 ls0.0  color=#FFFFFF
+    Card <FRAME>  384x430  r18  VERTICAL gap0 pad4/16/4/16  fill=#FFFFFFF2  shadow=#0F172A0D blur24 y8
+      Row/Change Password <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/lock <FRAME>  18x18
+          Vector <VECTOR>  14x8  stroke=#364153 1.5
+          Vector <VECTOR>  8x7  stroke=#364153 1.5
+        Change Password <TEXT>  286x18  fill=#364153  "Change Password"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#364153
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+      divider <FRAME>  352x1  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      Row/Saved Articles <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/file <FRAME>  18x18
+          Vector <VECTOR>  12x15  stroke=#364153 1.5
+          Vector <VECTOR>  4x4  stroke=#364153 1.5
+          Vector <VECTOR>  2x0  stroke=#364153 1.5
+          Vector <VECTOR>  6x0  stroke=#364153 1.5
+          Vector <VECTOR>  6x0  stroke=#364153 1.5
+        Saved Articles <TEXT>  286x18  fill=#364153  "Saved Articles"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#364153
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+      divider <FRAME>  352x1  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      Row/Fax History <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/printer <FRAME>  18x18
+          Vector <VECTOR>  9x5  stroke=#364153 1.5
+          Vector <VECTOR>  15x7  stroke=#364153 1.5
+          Vector <VECTOR>  9x6  stroke=#364153 1.5
+        Fax History <TEXT>  286x18  fill=#364153  "Fax History"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#364153
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+      divider <FRAME>  352x1  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      Row/Subscription <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/crown <FRAME>  18x18
+          Vector <VECTOR>  15x10  stroke=#364153 1.5
+          Vector <VECTOR>  10x0  stroke=#364153 1.5
+        Subscription <TEXT>  286x18  fill=#364153  "Subscription"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#364153
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+      divider <FRAME>  352x1  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      Row/Help & FAQs <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/help <FRAME>  18x18
+          Vector <VECTOR>  15x15  stroke=#364153 1.5
+          Vector <VECTOR>  4x5  stroke=#364153 1.5
+          Vector <VECTOR>  0x0  stroke=#364153 1.5
+        Help & FAQs <TEXT>  286x18  fill=#364153  "Help & FAQs"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#364153
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+      divider <FRAME>  352x1  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      Row/Contact Support <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/support <FRAME>  18x18
+          Vector <VECTOR>  15x15  stroke=#364153 1.5
+          Vector <VECTOR>  6x6  stroke=#364153 1.5
+          Vector <VECTOR>  3x3  stroke=#364153 1.5
+          Vector <VECTOR>  3x3  stroke=#364153 1.5
+          Vector <VECTOR>  3x3  stroke=#364153 1.5
+          Vector <VECTOR>  3x3  stroke=#364153 1.5
+        Contact Support <TEXT>  286x18  fill=#364153  "Contact Support"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#364153
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+      divider <FRAME>  352x1  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      Row/AI Disclaimer <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/bot <FRAME>  18x18
+          Vector <VECTOR>  3x3  stroke=#364153 1.5
+          Vector <VECTOR>  12x9  stroke=#364153 1.5
+          Vector <VECTOR>  2x0  stroke=#364153 1.5
+          Vector <VECTOR>  2x0  stroke=#364153 1.5
+          Vector <VECTOR>  0x2  stroke=#364153 1.5
+          Vector <VECTOR>  0x2  stroke=#364153 1.5
+        AI Disclaimer <TEXT>  286x18  fill=#364153  "AI Disclaimer"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#364153
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+      divider <FRAME>  352x1  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      Row/Data & Privacy <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/shield <FRAME>  18x18
+          Vector <VECTOR>  12x15  stroke=#364153 1.5
+        Data & Privacy <TEXT>  286x18  fill=#364153  "Data & Privacy"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#364153
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+      divider <FRAME>  352x1  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      Row/Terms & Conditions <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/file <FRAME>  18x18
+          Vector <VECTOR>  12x15  stroke=#364153 1.5
+          Vector <VECTOR>  4x4  stroke=#364153 1.5
+          Vector <VECTOR>  2x0  stroke=#364153 1.5
+          Vector <VECTOR>  6x0  stroke=#364153 1.5
+          Vector <VECTOR>  6x0  stroke=#364153 1.5
+        Terms & Conditions <TEXT>  286x18  fill=#364153  "Terms & Conditions"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#364153
+        icon/right <FRAME>  16x16
+          Vector <VECTOR>  4x8  stroke=#94A3B8 1.3333333730697632
+    Card <FRAME>  384x50  r18  VERTICAL gap0 pad2/16/2/16  fill=#FFFFFFF2  shadow=#0F172A0D blur24 y8
+      Row/Log Out <FRAME>  352x46  HORIZONTAL gap12 pad14/4/14/4
+        icon/logout <FRAME>  18x18
+          Vector <VECTOR>  4x14  stroke=#EF4444 1.5
+          Vector <VECTOR>  4x8  stroke=#EF4444 1.5
+          Vector <VECTOR>  9x0  stroke=#EF4444 1.5
+        Log Out <TEXT>  301x18  fill=#EF4444  "Log Out"  Plus Jakarta Sans 14px w500 lh18 ls0.0  color=#EF4444
+        e <FRAME>  1x1  VERTICAL gap0 pad0/0/0/0
+  Frame 2147243427 <FRAME>  440x100  VERTICAL gap-3 pad0/0/0/0
+    Footer - BottomNavigationBar <FRAME>  376x69  VERTICAL gap0 pad0/0/0/0
+      Curved Navigation Background Container <FRAME>  376x69  r28  fill=#FFFFFF  stroke=#FAF5FF 1.0  shadow=#0000000D blur20 y-4
+        Frame 2147243445 <FRAME>  344x40  HORIZONTAL gap84 pad0/0/0/0
+          Frame 2147243443 <FRAME>  130x40  HORIZONTAL gap18 pad0/0/0/0
+            Button - Left Tab: Transaction <FRAME>  56x40  VERTICAL gap0 pad0/0/0/0
+              vuesax/outline/home-2 <INSTANCE>  19x20
+                vuesax/outline/home-2 <GROUP>  19x20
+                  home-2 <GROUP>  19x20
+                    Vector <VECTOR>  17x18  fill=#A3A3A3
+                    Vector <VECTOR>  1x4  fill=#A3A3A3
+                    Vector <VECTOR>  19x20  op0%
+              Margin <FRAME>  41x20  VERTICAL gap0 pad4/0/0/0
+                Margin <FRAME>  41x16  VERTICAL gap0 pad0/0/0/6
+                  Container <FRAME>  35x16  VERTICAL gap0 pad0/0/0/0
+                    Home <TEXT>  35x16  fill=#A3A3A3  "Home"  Plus Jakarta Sans 12px w400 lh16 ls0.0  color=#A3A3A3
+            Button - Left Tab: Transaction <FRAME>  56x40  VERTICAL gap0 pad0/0/0/0
+              uix:property-tax-bill <FRAME>  20x20
+                Group <GROUP>  12x16
+                  Vector <VECTOR>  12x16  stroke=#A3A3A3 1.2000000476837158
+                  Vector <VECTOR>  8x10  stroke=#A3A3A3 1.2000000476837158
+              Margin <FRAME>  75x20  VERTICAL gap0 pad4/0/0/0
+                Margin <FRAME>  75x16  VERTICAL gap0 pad0/0/0/6
+                  Container <FRAME>  69x16  VERTICAL gap0 pad0/0/0/0
+                    Tax Services <TEXT>  69x16  fill=#A3A3A3  "Tax Services"  Plus Jakarta Sans 12px w400 lh16 ls0.0  color=#A3A3A3
+          Frame 2147243444 <FRAME>  130x40  HORIZONTAL gap18 pad0/0/0/0
+            Button - Left Tab: Transaction <FRAME>  56x40  VERTICAL gap0 pad0/0/0/0
+              Iconly/Light/Document <INSTANCE>  19x20
+                Document <GROUP>  13x15
+                  Stroke 1 <VECTOR>  6x1  stroke=#A3A3A3 1.5
+                  Stroke 2 <VECTOR>  6x1  stroke=#A3A3A3 1.5
+                  Stroke 3 <VECTOR>  2x1  stroke=#A3A3A3 1.5
+                  Stroke 4 <VECTOR>  13x15  stroke=#A3A3A3 1.5
+              Margin <FRAME>  73x20  VERTICAL gap0 pad4/0/0/0
+                Margin <FRAME>  73x16  VERTICAL gap0 pad0/0/0/6
+                  Container <FRAME>  67x16  VERTICAL gap0 pad0/0/0/0
+                    Documents <TEXT>  67x16  fill=#A3A3A3  "Documents"  Plus Jakarta Sans 12px w400 lh16 ls0.0  color=#A3A3A3
+            Button - Left Tab: Home (Active) <FRAME>  56x40  VERTICAL gap0 pad0/0/0/0
+              vuesax/bulk/profile <INSTANCE>  19x20
+                vuesax/bulk/profile <GROUP>  19x20
+                  profile <GROUP>  19x20
+                    Vector <VECTOR>  8x8  fill=#168DB3
+                    Vector <VECTOR>  11x8  fill=#168DB3
+                    Vector <VECTOR>  19x20  op0%
+              Margin <FRAME>  55x20  VERTICAL gap0 pad4/0/0/0
+                Margin <FRAME>  55x16  VERTICAL gap0 pad0/0/0/6
+                  Container <FRAME>  49x16  VERTICAL gap0 pad0/0/0/0
+                    Account <TEXT>  49x16  fill=#168DB3  "Account"  Plus Jakarta Sans 12px w500 lh16 ls0.0  color=#168DB3
+        Center Floating Action Button (FAB) <FRAME>  52x52  HORIZONTAL gap0 pad0/0/0/0
+          Button - Add transaction <FRAME>  52x52  r10826  HORIZONTAL gap0 pad0/0/0/0  fill=#0D0E1A
+            Button - Add transaction:shadow <RECTANGLE>  52x52  r10826  fill=#FFFFFF01  shadow=#0D0E1A59 blur22 y9
+            Iconly/Light/Chat <INSTANCE>  23x24
+              Chat <GROUP>  19x20
+                Stroke 4 <VECTOR>  19x20  stroke=#FFFFFF 1.7950239181518555
+                Stroke 11 <VECTOR>  1x1  stroke=#FFFFFF 2.3933651447296143
+                Stroke 13 <VECTOR>  1x1  stroke=#FFFFFF 2.3933651447296143
+                Stroke 15 <VECTOR>  1x1  stroke=#FFFFFF 2.3933651447296143
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Overlay <FRAME>  440x956  fill=#0F172A73
+  Dialog <FRAME>  340x267  r24  VERTICAL gap12 pad24/24/24/24  fill=#FFFFFF  shadow=#0F17291F blur40 y16
+    Icon badge <FRAME>  60x60  r999  HORIZONTAL gap0 pad0/0/0/0  fill=#F1F5F9
+      icon/logout <FRAME>  25x25
+        Vector <VECTOR>  6x19  stroke=#364153 1.7999999523162842
+        Vector <VECTOR>  5x10  stroke=#364153 1.7999999523162842
+        Vector <VECTOR>  12x0  stroke=#364153 1.7999999523162842
+    Log out? <TEXT>  78x23  fill=#0F172A  "Log out?"  Plus Jakarta Sans 18px w800 lh23 ls0.0  color=#0F172A
+    You’ll need your email and password to log in again. <TEXT>  292x38  fill=#475569  "You’ll need your email and password to log in again."  Plus Jakarta Sans 13px w400 lh19 ls0.0  color=#475569
+    Frame <FRAME>  1x4
+    btns <FRAME>  292x46  HORIZONTAL gap10 pad0/0/0/0
+      Button/Stay <FRAME>  142x46  r999  HORIZONTAL gap8 pad0/20/0/20  fill=#FFFFFF  stroke=#E2E8F0 1.0
+        Stay <TEXT>  31x18  fill=#0F172A  "Stay"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#0F172A
+      Button/Log Out <FRAME>  140x46  r999  HORIZONTAL gap8 pad0/20/0/20  fill=#18191E
+        Log Out <TEXT>  55x18  fill=#FFFFFF  "Log Out"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#FFFFFF

@@ -1,0 +1,5 @@
+# NEW · Chat History – Empty  (2483:2529)  440x956
+  @  92,70   105x28 #111827 w600 18px "Chat History"
+  @ 116,358  207x25 #0F172A w800 20px "No conversations yet"
+  @  52,397  336x21 #64748B w400 14px "Ask your first tax question and it will show up here."
+  @ 160,472  121x19 #FFFFFF w600 15px "Start a New Chat"

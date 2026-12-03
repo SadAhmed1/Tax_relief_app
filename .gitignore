@@ -46,3 +46,8 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Local raw Figma export dumps (kept locally, excluded from Git)
+/tax app full ui png/
+/design/figma/app-design.raw.json
+

@@ -1,0 +1,32 @@
+# splash screen  (2028:2110)  440x956
+splash screen <FRAME>  440x956  fill=#E1F6F6
+  image0-3 (1) 1 <RECTANGLE>  334x112  fill=IMAGE:STRETCH
+  iPhone X, 11 Pro / Light / Base <FRAME>  440x47
+    Rectangle 224 <RECTANGLE>  392x36  fill=#0D0D0D00
+    Notch <GROUP>  0x0  r[0,0,0,0]
+      BG <RECTANGLE>  423x47  fill=#FFFFFF
+      Exclude <BOOLEAN_OPERATION>  423x47  fill=#D4D6DB
+        BG <RECTANGLE>  423x47  fill=#2E3237
+      Notch <VECTOR>  219x30  r[0,0,0,0]  fill=#FFFFFF
+    Right Side <GROUP>  67x11  r[0,0,0,0]
+      Battery <GROUP>  24x11  r[0,0,0,0]
+        Rectangle <VECTOR>  22x11  r3  fill=#0D0D0D00  stroke=#404040 1.0
+        Combined Shape <VECTOR>  1x4  op40%  fill=#323232
+        Rectangle <VECTOR>  10x8  r1  fill=#323232
+      Wifi <BOOLEAN_OPERATION>  15x11  fill=#323232
+        Wifi-path <VECTOR>  15x5  fill=#323232
+        Wifi-path <VECTOR>  10x4  fill=#323232
+        Wifi-path <VECTOR>  5x3  fill=#323232
+      Mobile Signal <BOOLEAN_OPERATION>  17x11  fill=#323232
+        Cellular_Connection-path <VECTOR>  3x4  fill=#323232
+        Cellular_Connection-path <VECTOR>  3x6  fill=#323232
+        Cellular_Connection-path <VECTOR>  3x8  fill=#323232
+        Cellular_Connection-path <VECTOR>  3x11  fill=#323232
+      Recording Indicator <GROUP>  6x6
+        Indicator <ELLIPSE>  6x6  fill=#FF9F1A
+    Left Side <GROUP>  54x21
+      Time / Dark / Base <FRAME>  54x21
+        9:41 <VECTOR>  28x11  fill=#323232
+  MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+    Home Indicator <FRAME>  440x34
+      rectangle <VECTOR>  148x5  r100  fill=#242424

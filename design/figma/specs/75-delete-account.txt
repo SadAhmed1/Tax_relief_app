@@ -1,0 +1,107 @@
+# Delete Account  (2250:6875)  440x956
+Delete Account <FRAME>  440x956  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Content <FRAME>  384x689  VERTICAL gap18 pad0/0/0/0
+    Frame 2147243413 <FRAME>  384x32  VERTICAL gap22 pad0/0/0/0
+      Frame 2147243389 <FRAME>  384x32  HORIZONTAL gap32 pad0/0/0/0
+        Frame 2147230959 <FRAME>  32x32
+          Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+          Frame <FRAME>  14x14
+            Group <GROUP>  14x14
+              Vector <VECTOR>  14x14  fill=#000000
+        Frame 2147243381 <FRAME>  319x28  HORIZONTAL gap108 pad0/0/0/0
+          App Title & Presence Indicator <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+            Frame 2147243395 <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+              Delete Account <TEXT>  129x28  fill=#111827  "Delete Account"  Inter 18px w600 lh28 ls-0.44999998807907104  color=#111827
+    Card <FRAME>  384x227  r18  VERTICAL gap12 pad16/16/16/16  fill=#FFF7F7  stroke=#FECACA 1.0  shadow=#0F172A0D blur24 y8
+      warn <FRAME>  350x48  HORIZONTAL gap12 pad0/0/0/0
+        Big icon <FRAME>  48x48  r999  HORIZONTAL gap0 pad0/0/0/0  fill=#FEF2F2
+          icon/alert <FRAME>  20x20
+            Vector <VECTOR>  17x15  stroke=#EF4444 1.6800000667572021
+            Vector <VECTOR>  0x3  stroke=#EF4444 1.6800000667572021
+            Vector <VECTOR>  0x0  stroke=#EF4444 1.6800000667572021
+        This can’t be undone <TEXT>  290x20  fill=#B91C1C  "This can’t be undone"  Plus Jakarta Sans 16px w700 lh20 ls0.0  color=#B91C1C
+      Deleting your account permanen <TEXT>  350x17  fill=#475569  "Deleting your account permanently removes:"  Plus Jakarta Sans 14px w400 lh17 ls0.0  color=#475569
+      li <FRAME>  161x17  HORIZONTAL gap10 pad0/0/0/0
+        icon/xcircle <FRAME>  16x16
+          Vector <VECTOR>  13x13  stroke=#EF4444 1.3333333730697632
+          Vector <VECTOR>  4x4  stroke=#EF4444 1.3333333730697632
+          Vector <VECTOR>  4x4  stroke=#EF4444 1.3333333730697632
+        Your profile and login <TEXT>  135x17  fill=#364153  "Your profile and login"  Plus Jakarta Sans 14px w500 lh17 ls0.0  color=#364153
+      li <FRAME>  135x17  HORIZONTAL gap10 pad0/0/0/0
+        icon/xcircle <FRAME>  16x16
+          Vector <VECTOR>  13x13  stroke=#EF4444 1.3333333730697632
+          Vector <VECTOR>  4x4  stroke=#EF4444 1.3333333730697632
+          Vector <VECTOR>  4x4  stroke=#EF4444 1.3333333730697632
+        All AI chat history <TEXT>  109x17  fill=#364153  "All AI chat history"  Plus Jakarta Sans 14px w500 lh17 ls0.0  color=#364153
+      li <FRAME>  236x17  HORIZONTAL gap10 pad0/0/0/0
+        icon/xcircle <FRAME>  16x16
+          Vector <VECTOR>  13x13  stroke=#EF4444 1.3333333730697632
+          Vector <VECTOR>  4x4  stroke=#EF4444 1.3333333730697632
+          Vector <VECTOR>  4x4  stroke=#EF4444 1.3333333730697632
+        Saved and uploaded documents <TEXT>  210x17  fill=#364153  "Saved and uploaded documents"  Plus Jakarta Sans 14px w500 lh17 ls0.0  color=#364153
+      li <FRAME>  213x17  HORIZONTAL gap10 pad0/0/0/0
+        icon/xcircle <FRAME>  16x16
+          Vector <VECTOR>  13x13  stroke=#EF4444 1.3333333730697632
+          Vector <VECTOR>  4x4  stroke=#EF4444 1.3333333730697632
+          Vector <VECTOR>  4x4  stroke=#EF4444 1.3333333730697632
+        Fax history and saved articles <TEXT>  187x17  fill=#364153  "Fax history and saved articles"  Plus Jakarta Sans 14px w500 lh17 ls0.0  color=#364153
+    note <FRAME>  384x82  r16  HORIZONTAL gap10 pad14/14/14/14  fill=#FFFBEB
+      icon/crown <FRAME>  18x18
+        Vector <VECTOR>  15x10  stroke=#D97706 1.5
+        Vector <VECTOR>  10x0  stroke=#D97706 1.5
+      Deleting your account does not <TEXT>  328x54  fill=#92400E  "Deleting your account does not cancel an App Store or Google Play subscription. Cancel it in your store settings first."  Plus Jakarta Sans 12px w400 lh18 ls0.0  color=#92400E
+    Field/Why are you leaving? (optional) <FRAME>  384x74  VERTICAL gap8 pad0/0/0/0
+      Why are you leaving? (optional <TEXT>  192x16  fill=#334155  "Why are you leaving? (optional)"  Plus Jakarta Sans 13px w500 lh16 ls0.0  color=#334155
+      Input <FRAME>  384x50  r999  HORIZONTAL gap10 pad0/16/0/16  fill=#FFFFFF  stroke=#E2E8F0 1.0
+        Select a reason <TEXT>  324x18  fill=#94A3B8  "Select a reason"  Plus Jakarta Sans 14px w400 lh18 ls0.0  color=#94A3B8
+        icon/down <FRAME>  16x16
+          Vector <VECTOR>  8x4  stroke=#94A3B8 1.3333333730697632
+    Field/Type DELETE to confirm <FRAME>  384x74  VERTICAL gap8 pad0/0/0/0
+      Type DELETE to confirm <TEXT>  146x16  fill=#334155  "Type DELETE to confirm"  Plus Jakarta Sans 13px w500 lh16 ls0.0  color=#334155
+      Input <FRAME>  384x50  r999  HORIZONTAL gap10 pad0/16/0/16  fill=#FFFFFF  stroke=#168DB3 1.5
+        DELETE <TEXT>  349x18  fill=#0F172A  "DELETE"  Plus Jakarta Sans 14px w400 lh18 ls0.0  color=#0F172A
+    spacer <FRAME>  1x4  VERTICAL gap0 pad0/0/0/0
+    Button/Delete My Account <FRAME>  384x52  r999  HORIZONTAL gap8 pad0/20/0/20  fill=#EF4444
+      icon/trash <FRAME>  16x16
+        Vector <VECTOR>  12x0  stroke=#FFFFFF 1.3333333730697632
+        Vector <VECTOR>  9x11  stroke=#FFFFFF 1.3333333730697632
+        Vector <VECTOR>  5x3  stroke=#FFFFFF 1.3333333730697632
+      Delete My Account <TEXT>  128x18  fill=#FFFFFF  "Delete My Account"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#FFFFFF
+    c <FRAME>  384x18  VERTICAL gap0 pad0/0/0/0
+      Keep my account <TEXT>  118x18  fill=#334155  "Keep my account"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#334155

@@ -1,0 +1,13 @@
+# details  (2151:7402)  440x895
+  @  20,206  195x58 #FFFFFF w700 23px "IRS Taxpayer  / Assistance Center"
+  @  24,308  392x29 #1A2530 w600 21px "IRS Taxpayer Assistance Center"
+  @  58,357  175x42 #4B5563 w400 15px "1111 Constitution Ave NW, / Washington, DC 20224"
+  @  58,415  107x23 #4B5563 w400 15px "1-800-829-1040"
+  @  58,454  191x23 #4B5563 w400 15px "Mon – Fri, 8 AM – 5 PM (ET)"
+  @  24,505  392x24 #1A2530 w700 16px "Available Services"
+  @  50,541  137x22 #4B5563 w400 14px "Tax return assistance"
+  @  50,573  89x22 #4B5563 w400 14px "Payment help"
+  @  50,605  110x22 #4B5563 w400 14px "Account services"
+  @  50,637  75x22 #4B5563 w400 14px "And more..."
+  @ 192,707  81x23 #FFFFFF w500 15px "Contact IRS"
+  @ 153,766  136x23 #000000 w500 15px "Visit Official Website"

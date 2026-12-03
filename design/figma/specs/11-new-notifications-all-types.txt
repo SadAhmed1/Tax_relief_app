@@ -1,0 +1,129 @@
+# NEW · Notifications – All Types  (2483:1884)  440x956
+NEW · Notifications – All Types <FRAME>  440x956  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Content <FRAME>  384x796  VERTICAL gap18 pad0/0/0/0
+    Frame 2147243413 <FRAME>  384x32  VERTICAL gap22 pad0/0/0/0
+      Frame 2147243389 <FRAME>  384x32  HORIZONTAL gap32 pad0/0/0/0
+        Frame 2147230959 <FRAME>  32x32
+          Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+          Frame <FRAME>  14x14
+            Group <GROUP>  14x14
+              Vector <VECTOR>  14x14  fill=#000000
+        Frame 2147243381 <FRAME>  319x28  HORIZONTAL gap108 pad0/0/0/0
+          App Title & Presence Indicator <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+            Frame 2147243395 <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+              Notifications <TEXT>  106x28  fill=#111827  "Notifications"  Inter 18px w600 lh28 ls-0.44999998807907104  color=#111827
+    Filters <FRAME>  384x34  HORIZONTAL gap8 pad0/0/0/0
+      Chip/All <FRAME>  43x32  r999  HORIZONTAL gap0 pad8/14/8/14  fill=#18191E
+        All <TEXT>  15x16  fill=#FFFFFF  "All"  Plus Jakarta Sans 13px w500 lh16 ls0.0  color=#FFFFFF
+      Chip/Subscription <FRAME>  110x34  r999  HORIZONTAL gap0 pad8/14/8/14  fill=#FFFFFF  stroke=#E2E8F0 1.0
+        Subscription <TEXT>  80x16  fill=#364153  "Subscription"  Plus Jakarta Sans 13px w500 lh16 ls0.0  color=#364153
+      Chip/Fax <FRAME>  52x34  r999  HORIZONTAL gap0 pad8/14/8/14  fill=#FFFFFF  stroke=#E2E8F0 1.0
+        Fax <TEXT>  22x16  fill=#364153  "Fax"  Plus Jakarta Sans 13px w500 lh16 ls0.0  color=#364153
+      Chip/Updates <FRAME>  84x34  r999  HORIZONTAL gap0 pad8/14/8/14  fill=#FFFFFF  stroke=#E2E8F0 1.0
+        Updates <TEXT>  54x16  fill=#364153  "Updates"  Plus Jakarta Sans 13px w500 lh16 ls0.0  color=#364153
+    List <FRAME>  384x660  VERTICAL gap12 pad0/0/0/0
+      Notification <FRAME>  384x84  r18  HORIZONTAL gap12 pad14/14/14/14  fill=#FFFFFFF2  shadow=#0F17290D blur24 y8
+        Icon badge <FRAME>  40x40  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFBEB
+          icon/hour <FRAME>  17x17
+            Vector <VECTOR>  10x0  stroke=#D97706 1.7999999523162842
+            Vector <VECTOR>  10x0  stroke=#D97706 1.7999999523162842
+            Vector <VECTOR>  7x7  stroke=#D97706 1.7999999523162842
+            Vector <VECTOR>  7x7  stroke=#D97706 1.7999999523162842
+        t <FRAME>  284x56  VERTICAL gap3 pad0/0/0/0
+          Free trial ends in 2 hours <TEXT>  284x18  fill=#0F172A  "Free trial ends in 2 hours"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#0F172A
+          Upgrade to keep unlimited AI answers. <TEXT>  284x18  fill=#64748B  "Upgrade to keep unlimited AI answers."  Plus Jakarta Sans 12px w400 lh18 ls0.0  color=#64748B
+          2 min <TEXT>  28x14  fill=#94A3B8  "2 min"  Plus Jakarta Sans 11px w400 lh14 ls0.0  color=#94A3B8
+        unread <ELLIPSE>  8x8  fill=#168DB3
+      Notification <FRAME>  384x84  r18  HORIZONTAL gap12 pad14/14/14/14  fill=#FFFFFFF2  shadow=#0F17290D blur24 y8
+        Icon badge <FRAME>  40x40  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#FEF2F2
+          icon/printer <FRAME>  17x17
+            Vector <VECTOR>  14x6  stroke=#EF4444 1.7999999523162842
+            Vector <VECTOR>  8x4  stroke=#EF4444 1.7999999523162842
+            Vector <VECTOR>  8x6  stroke=#EF4444 1.7999999523162842
+        t <FRAME>  284x56  VERTICAL gap3 pad0/0/0/0
+          Fax failed: Form 4868 <TEXT>  284x18  fill=#0F172A  "Fax failed: Form 4868"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#0F172A
+          The line was busy. Tap to retry. <TEXT>  284x18  fill=#64748B  "The line was busy. Tap to retry."  Plus Jakarta Sans 12px w400 lh18 ls0.0  color=#64748B
+          1 h <TEXT>  13x14  fill=#94A3B8  "1 h"  Plus Jakarta Sans 11px w400 lh14 ls0.0  color=#94A3B8
+        unread <ELLIPSE>  8x8  fill=#168DB3
+      Notification <FRAME>  384x84  r18  HORIZONTAL gap12 pad14/14/14/14  fill=#FFFFFF99
+        Icon badge <FRAME>  40x40  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#ECFDF5
+          icon/check <FRAME>  17x17
+            Vector <VECTOR>  11x8  stroke=#16A34A 1.7999999523162842
+        t <FRAME>  304x56  VERTICAL gap3 pad0/0/0/0
+          Fax delivered: W-9 Request <TEXT>  304x18  fill=#0F172A  "Fax delivered: W-9 Request"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#0F172A
+          All 6 pages were delivered. <TEXT>  304x18  fill=#64748B  "All 6 pages were delivered."  Plus Jakarta Sans 12px w400 lh18 ls0.0  color=#64748B
+          Yesterday <TEXT>  53x14  fill=#94A3B8  "Yesterday"  Plus Jakarta Sans 11px w400 lh14 ls0.0  color=#94A3B8
+      Notification <FRAME>  384x84  r18  HORIZONTAL gap12 pad14/14/14/14  fill=#FFFFFF99
+        Icon badge <FRAME>  40x40  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#F3F0FF
+          icon/crown <FRAME>  17x17
+            Vector <VECTOR>  14x11  stroke=#7C3AED 1.7999999523162842
+        t <FRAME>  304x56  VERTICAL gap3 pad0/0/0/0
+          Subscription renews in 3 days <TEXT>  304x18  fill=#0F172A  "Subscription renews in 3 days"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#0F172A
+          Premium Monthly · $14.99 on Dec 16. <TEXT>  304x18  fill=#64748B  "Premium Monthly · $14.99 on Dec 16."  Plus Jakarta Sans 12px w400 lh18 ls0.0  color=#64748B
+          2 days <TEXT>  34x14  fill=#94A3B8  "2 days"  Plus Jakarta Sans 11px w400 lh14 ls0.0  color=#94A3B8
+      Notification <FRAME>  384x84  r18  HORIZONTAL gap12 pad14/14/14/14  fill=#FFFFFF99
+        Icon badge <FRAME>  40x40  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#E0F4FA
+          icon/card <FRAME>  17x17
+            Vector <VECTOR>  14x10  stroke=#168DB3 1.7999999523162842
+            Vector <VECTOR>  14x0  stroke=#168DB3 1.7999999523162842
+        t <FRAME>  304x56  VERTICAL gap3 pad0/0/0/0
+          Payment received <TEXT>  304x18  fill=#0F172A  "Payment received"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#0F172A
+          Thanks! Your Premium plan is active. <TEXT>  304x18  fill=#64748B  "Thanks! Your Premium plan is active."  Plus Jakarta Sans 12px w400 lh18 ls0.0  color=#64748B
+          Nov 16 <TEXT>  34x14  fill=#94A3B8  "Nov 16"  Plus Jakarta Sans 11px w400 lh14 ls0.0  color=#94A3B8
+      Notification <FRAME>  384x84  r18  HORIZONTAL gap12 pad14/14/14/14  fill=#FFFFFF99
+        Icon badge <FRAME>  40x40  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#E0F4FA
+          icon/file <FRAME>  17x17
+            Vector <VECTOR>  11x14  stroke=#168DB3 1.7999999523162842
+            Vector <VECTOR>  4x4  stroke=#168DB3 1.7999999523162842
+            Vector <VECTOR>  6x0  stroke=#168DB3 1.7999999523162842
+            Vector <VECTOR>  6x0  stroke=#168DB3 1.7999999523162842
+        t <FRAME>  304x56  VERTICAL gap3 pad0/0/0/0
+          New tax guide available <TEXT>  304x18  fill=#0F172A  "New tax guide available"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#0F172A
+          Check out our updated tax guide for 2026. <TEXT>  304x18  fill=#64748B  "Check out our updated tax guide for 2026."  Plus Jakarta Sans 12px w400 lh18 ls0.0  color=#64748B
+          Nov 14 <TEXT>  34x14  fill=#94A3B8  "Nov 14"  Plus Jakarta Sans 11px w400 lh14 ls0.0  color=#94A3B8
+      Notification <FRAME>  384x84  r18  HORIZONTAL gap12 pad14/14/14/14  fill=#FFFFFF99
+        Icon badge <FRAME>  40x40  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#F1F5F9
+          icon/bell <FRAME>  17x17
+            Vector <VECTOR>  13x11  stroke=#364153 1.7999999523162842
+            Vector <VECTOR>  2x1  stroke=#364153 1.7999999523162842
+        t <FRAME>  304x56  VERTICAL gap3 pad0/0/0/0
+          App update 1.2 <TEXT>  304x18  fill=#0F172A  "App update 1.2"  Plus Jakarta Sans 14px w600 lh18 ls0.0  color=#0F172A
+          Faster fax sending and a new documents screen. <TEXT>  304x18  fill=#64748B  "Faster fax sending and a new documents screen."  Plus Jakarta Sans 12px w400 lh18 ls0.0  color=#64748B
+          Nov 11 <TEXT>  31x14  fill=#94A3B8  "Nov 11"  Plus Jakarta Sans 11px w400 lh14 ls0.0  color=#94A3B8
+    Mark all as read <TEXT>  384x16  fill=#168DB3  "Mark all as read"  Plus Jakarta Sans 13px w600 lh16 ls0.0  color=#168DB3

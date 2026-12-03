@@ -1,0 +1,4 @@
+# NEW · Notifications – Empty  (2483:2051)  440x956
+  @  92,70   106x28 #111827 w600 18px "Notifications"
+  @ 124,358  192x25 #0F172A w800 20px "No notifications yet"
+  @  52,397  336x42 #64748B w400 14px "We'll let you know about fax updates, your subscription and new tax guides."

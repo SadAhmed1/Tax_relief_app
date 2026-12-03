@@ -1,0 +1,78 @@
+# details  (2087:8630)  440x959
+details <FRAME>  440x959  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  Section - Hero Image Header <FRAME>  442x319  VERTICAL gap0 pad0/0/0/0  fill=#1E293B
+    Hands pointing at laptop screen showing design prototype wireframe on desk <FRAME>  442x319  fill=IMAGE:STRETCH
+      Top-Right Actions (Bookmark & Share) <FRAME>  90x40  HORIZONTAL gap0 pad0/0/0/0
+        Button - Bookmark article <FRAME>  40x40  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#00000069
+          SVG <FRAME>  20x20
+            Vector <VECTOR>  12x15  stroke=#FFFFFF 1.6666666269302368
+        Button - Share article:margin <FRAME>  50x40  VERTICAL gap0 pad0/0/0/10
+          Button - Share article <FRAME>  40x40  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#00000069
+            ant-design:share-alt-outlined <FRAME>  24x24
+              Vector <VECTOR>  17x18  fill=#FFFFFF
+      Top Nav Floating Back Button → Button - Go Back <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#0000004D
+        SVG <FRAME>  20x20
+          Vector <VECTOR>  6x12  stroke=#FFFFFF 2.0833332538604736
+    Subtle dark gradient overlay to ensure back icon visibility <RECTANGLE>  442x325  fill=GRADIENT_LINEAR(3)[#00000073@0% #0000001A@35% #00000080@65% #000000F2@100%]
+  Title and categories pinned over the bottom of the photo <FRAME>  390x135  VERTICAL gap0 pad0/0/8/0
+    Category Pill <FRAME>  100x30  r9999  HORIZONTAL gap0 pad6/14/6/14  fill=#168DB3  shadow=#0000000D blur2 y1
+      Tax Basics <TEXT>  72x18  fill=#FFFFFF  "Tax Basics"  Plus Jakarta Sans 12px w600 lh18 ls0.30000001192092896  color=#FFFFFF
+    Heading 1 - Main Article Headline:margin <FRAME>  342x68  VERTICAL gap0 pad10/0/0/0
+      Heading 1 - Main Article Headline <FRAME>  342x58  shadow=#0000000D blur2 y1
+        Understanding Income Tax <TEXT>  160x58  fill=#FFFFFF  "Understanding / Income Tax"  Plus Jakarta Sans 23px w700 lh29 ls-0.574999988079071  color=#FFFFFF
+    Meta Information (Time / Timestamp):margin <FRAME>  131x30  VERTICAL gap0 pad10/0/0/0
+      Meta Information (Time / Timestamp) <FRAME>  131x20
+        Text <TEXT>  50x20  fill=#CBD5E1  "Sunday,"  Plus Jakarta Sans 13px w500 lh20 ls0.0  color=#CBD5E1
+        Container <FRAME>  6x15  VERTICAL gap0 pad0/0/0/0
+          Text <TEXT>  6x15  fill=#CBD5E1  "•"  Plus Jakarta Sans 10px w500 lh15 ls0.0  color=#CBD5E1
+        Text <TEXT>  67x20  fill=#CBD5E1  "2 days ago"  Plus Jakarta Sans 13px w500 lh20 ls0.0  color=#CBD5E1
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#FFFFFF
+        Path <VECTOR>  3x7  fill=#FFFFFF
+        Path <VECTOR>  3x5  fill=#FFFFFF
+        Empty Bar <VECTOR>  3x11  fill=#FFFFFF
+        Path <VECTOR>  3x9  fill=#FFFFFF
+        Path <VECTOR>  3x7  fill=#FFFFFF
+        Path <VECTOR>  3x5  fill=#FFFFFF
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#FFFFFF
+        Path <VECTOR>  11x4  fill=#FFFFFF
+        Path <VECTOR>  16x5  fill=#FFFFFF
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#FFFFFF
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#FFFFFF
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#FFFFFF
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#FFFFFF
+  Article Sheet Content Container <FRAME>  440x641  r[32,32,0,0]  VERTICAL gap11 pad20/24/24/24  fill=#FFFFFF  shadow=#0000000F blur20 y-8
+    Frame 2147243437 <FRAME>  392x674  VERTICAL gap11 pad0/0/0/0
+      Frame 2147243423 <FRAME>  392x63  VERTICAL gap11 pad0/0/0/0
+        Frame 2147243421 <FRAME>  392x63  VERTICAL gap4 pad0/0/0/0
+          Understanding Income Tax <TEXT>  392x63  fill=#111827  "Understanding / Income Tax"  Bree Serif 25px w400 lh31 ls-0.625  color=#111827
+      Body Paragraphs <FRAME>  392x600  VERTICAL gap15 pad0/0/0/0
+        Section - Article Intro Paragraph <FRAME>  392x377  VERTICAL gap0 pad0/0/0/0
+          Income tax is a crucial part of the financial system in the United States. This guide will help you understand the basics of income tax, who needs to pay it, and how it works.Income tax is a crucial part of the financial system in the United States. This guide will help you understand the basics of income tax, who needs to pay it, and how it works. Income tax is a crucial part of the financial system in the United States. This guide will help you understand the basics of income tax, who needs to pay it, and how it works.Income tax is a crucial part of the financial system in the United States. This guide will help you understand the basics of income tax, who needs to pay it, and how it works. <TEXT>  392x377  fill=#475569  "Income tax is a crucial part of the financial system in / the United States. This guide will help you understand the / basics of income tax, who needs to pay it, and how it works.Income tax is a crucial part of the financial system in the United States. This guide will help you understand the / basics of income tax, who needs to pay it, and how it works. Income tax is a crucial part of the financial system in the United States. This guide will help you understand the / basics of income tax, who needs to pay it, and how it works.Income tax is a crucial part of the financial system in the United States. This guide will help you understand the / basics of income tax, who needs to pay it, and how it works."  Plus Jakarta Sans 14px w500 lh24 ls0.0  color=#475569
+        Frame 2147243424 <FRAME>  392x208  VERTICAL gap7 pad0/0/0/0
+          Heading 3 <FRAME>  392x26  VERTICAL gap0 pad0/0/0/0
+            What is Income Tax? <TEXT>  392x26  fill=#0F172A  "What is Income Tax?"  Liberation Sans 17px w700 lh26 ls-0.42500001192092896  color=#0F172A
+          Income tax is a direct tax levied on the income of individuals, businesses, and organizations. In the United States, it helps fund public services and infrastructure. Income tax is a direct tax levied on the income of individuals, businesses, and organizations. In the United States, it helps fund public services and infrastructure. <TEXT>  392x142  fill=#475569  "Income tax is a direct tax levied on the income of individuals, businesses, and organizations. In the United States, it helps fund public services and infrastructure. Income tax is a direct tax levied on the income of individuals, businesses, and organizations. In the United States, it helps fund public services and infrastructure."  Plus Jakarta Sans 14px w500 lh24 ls0.0  color=#475569
+          Heading 4 <FRAME>  392x26  VERTICAL gap0 pad0/0/0/0
+            Read More <TEXT>  392x26  fill=#0F172A  "Read More"  Plus Jakarta Sans 14px w700 lh26 ls-0.42500001192092896  color=#0F172A

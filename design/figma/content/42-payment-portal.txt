@@ -1,0 +1,11 @@
+# payment portal  (2151:7553)  440x929
+  @  92,71   149x26 #0C2340 w700 17px "IRS Payment Portal"
+  @ 100,219  244x25 #0C2340 w700 20px "Official IRS Payment Portal"
+  @  94,252  256x43 #3D5C7A w400 13px "Make a tax payment, set up a payment plan, / or check your payment status."
+  @  49,332  346x23 #0C2340 w700 15px "Popular Services:"
+  @  62,382  67x21 #0C2340 w600 14px "Pay Taxes"
+  @  62,432  92x21 #0C2340 w600 14px "Payment Plan"
+  @  62,482  151x21 #0C2340 w600 14px "Check Payment Status"
+  @  62,532  151x21 #0C2340 w600 14px "View Payment Options"
+  @ 123,621  174x23 #FFFFFF w700 15px "Visit IRS Payment Portal"
+  @ 136,679  171x29 #3D5C7A w500 12px "You'll be leaving TaxRelief GPT / to access the official IRS website."

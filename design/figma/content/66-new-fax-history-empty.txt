@@ -1,0 +1,5 @@
+# NEW · Fax History – Empty  (2483:2725)  440x956
+  @  92,70   95x28 #111827 w600 18px "Fax History"
+  @ 136,358  168x25 #0F172A w800 20px "No faxes sent yet"
+  @  52,397  336x42 #64748B w400 14px "Send an IRS form or PDF by fax and track its delivery here."
+  @ 182,494  77x19 #FFFFFF w600 15px "Send a Fax"

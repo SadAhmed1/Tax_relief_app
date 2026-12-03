@@ -1,0 +1,96 @@
+# Fax Sent  (2151:11972)  440x929
+Fax Sent <FRAME>  440x929  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Frame 2147243412 <FRAME>  388x691  VERTICAL gap30 pad0/0/0/0
+    Frame 2147243414 <FRAME>  388x691  VERTICAL gap21 pad0/0/0/0
+      Frame 2147243413 <FRAME>  388x32  VERTICAL gap22 pad0/0/0/0
+        Frame 2147243389 <FRAME>  388x32  HORIZONTAL gap32 pad0/0/0/0
+          Frame 2147230959 <FRAME>  32x32
+            Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+            Frame <FRAME>  14x14
+              Group <GROUP>  14x14
+                Vector <VECTOR>  14x14  fill=#000000
+          Frame 2147243381 <FRAME>  319x28  HORIZONTAL gap108 pad0/0/0/0
+            App Title & Presence Indicator <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+              Frame 2147243395 <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+                Fax Sent <TEXT>  73x28  fill=#111827  "Fax Sent"  Inter 18px w600 lh28 ls-0.44999998807907104  color=#111827
+      Gemini_Generated_Image_1k301y1k301y1k30 1 <RECTANGLE>  118x132  fill=IMAGE:FILL
+      Frame 2147243485 <FRAME>  388x485  VERTICAL gap17 pad0/0/0/0
+        Frame 2147243487 <FRAME>  388x364  VERTICAL gap20 pad0/0/0/0
+          Frame 2147243486 <FRAME>  207x71  VERTICAL gap0 pad0/0/0/0
+            Heading 2 - Success Headline:margin <FRAME>  207x34  VERTICAL gap0 pad0/0/6/0
+              Heading 2 - Success Headline <FRAME>  207x28  VERTICAL gap0 pad0/0/0/0
+                Text <TEXT>  207x28  fill=#0F172A  "Fax Sent Successfully!"  Liberation Sans 20px w700 lh28 ls-0.5  color=#0F172A
+            Informational Subtitle <FRAME>  147x37  VERTICAL gap-1 pad0/0/0/0
+              Text <TEXT>  147x18  fill=#64748B  "Your fax has been sent to"  Liberation Sans 13px w400 lh18 ls0.0  color=#64748B
+              Text <TEXT>  100x20  fill=#1E293B  "1-855-215-1627"  Liberation Sans 14px w700 lh19 ls0.0  color=#1E293B
+          Section - DetailsCard:margin <FRAME>  388x273  VERTICAL gap0 pad0/0/24/0
+            Section - DetailsCard <FRAME>  388x249  r16  VERTICAL gap12 pad16/16/16/16  fill=#FFFFFF  stroke=#F1F5F9 1.0  shadow=#0000000D blur2 y1
+              Recipient Field <FRAME>  354x35  VERTICAL gap0 pad0/0/0/0
+                Margin <FRAME>  354x19  VERTICAL gap0 pad0/0/2/0
+                  Container <FRAME>  354x17  VERTICAL gap0 pad0/0/0/0
+                    RECIPIENT <TEXT>  354x17  fill=#94A3B8  "RECIPIENT"  Liberation Sans 11px w600 lh16 ls0.550000011920929  color=#94A3B8
+                Container <FRAME>  354x16  VERTICAL gap0 pad0/0/0/0
+                  IRS Tax Center <TEXT>  354x16  fill=#334155  "IRS Tax Center"  Liberation Sans 12px w600 lh16 ls0.0  color=#334155
+              Separator <FRAME>  354x1  stroke=#F1F5F9 1.0
+              Fax Number Field <FRAME>  354x35  VERTICAL gap0 pad0/0/0/0
+                Margin <FRAME>  354x19  VERTICAL gap0 pad0/0/2/0
+                  Container <FRAME>  354x17  VERTICAL gap0 pad0/0/0/0
+                    FAX NUMBER <TEXT>  354x17  fill=#94A3B8  "FAX NUMBER"  Liberation Sans 11px w600 lh16 ls0.550000011920929  color=#94A3B8
+                Container <FRAME>  354x16  VERTICAL gap0 pad0/0/0/0
+                  1-855-215-1627 <TEXT>  354x16  fill=#334155  "1-855-215-1627"  Liberation Sans 12px w600 lh16 ls0.0  color=#334155
+              Separator <FRAME>  354x1  stroke=#F1F5F9 1.0
+              Document Name Field <FRAME>  354x35  VERTICAL gap0 pad0/0/0/0
+                Margin <FRAME>  354x19  VERTICAL gap0 pad0/0/2/0
+                  Container <FRAME>  354x17  VERTICAL gap0 pad0/0/0/0
+                    DOCUMENT <TEXT>  354x17  fill=#94A3B8  "DOCUMENT"  Liberation Sans 11px w600 lh16 ls0.550000011920929  color=#94A3B8
+                Container <FRAME>  354x16  VERTICAL gap0 pad0/0/0/0
+                  Tax_Return_2024.pdf <TEXT>  354x16  fill=#334155  "Tax_Return_2024.pdf"  Liberation Sans 12px w600 lh16 ls0.0  color=#334155
+              Separator <FRAME>  354x1  stroke=#F1F5F9 1.0
+              Sent Timestamp Field <FRAME>  354x35  VERTICAL gap0 pad0/0/0/0
+                Margin <FRAME>  354x19  VERTICAL gap0 pad0/0/2/0
+                  Container <FRAME>  354x17  VERTICAL gap0 pad0/0/0/0
+                    SENT ON <TEXT>  354x17  fill=#94A3B8  "SENT ON"  Liberation Sans 11px w600 lh16 ls0.550000011920929  color=#94A3B8
+                Container <FRAME>  354x16  VERTICAL gap0 pad0/0/0/0
+                  Apr 15, 2026 · 10:24 AM <TEXT>  354x16  fill=#334155  "Apr 15, 2026 · 10:24 AM"  Liberation Sans 12px w600 lh16 ls0.0  color=#334155
+        Section - ActionButtonsGroup <FRAME>  388x104  VERTICAL gap0 pad0/0/0/0
+          View History Button (Outlined) <FRAME>  388x46  r32  VERTICAL gap0 pad12/16/12/16  stroke=#000000 1.0
+            Text <TEXT>  84x20  fill=#000000  "View History"  Liberation Sans 14px w600 lh20 ls0.0  color=#000000
+          Send Another Fax Button (Solid Primary):margin <FRAME>  388x58  r32  VERTICAL gap0 pad10/0/0/0
+            Send Another Fax Button (Solid Primary) <FRAME>  388x48  r32  VERTICAL gap0 pad14/16/14/16  fill=#000000  shadow=#3B82F633 blur2 y1
+              Text <TEXT>  119x20  fill=#FFFFFF  "Send Another Fax"  Liberation Sans 14px w600 lh20 ls0.0  color=#FFFFFF

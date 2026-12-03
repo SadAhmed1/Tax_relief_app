@@ -1,0 +1,8 @@
+# idme account  (2151:7497)  440x929
+  @  92,70   141x28 #0F172A w700 20px "ID. me Account"
+  @ 152,233  139x32 #0F172A w700 21px "ID.me Account"
+  @  68,272  309x20 #334155 w500 14px "Securely access your identity verification account."
+  @  80,300  284x41 #64748B w400 12px "ID.me helps you verify your identity and access / trusted government services, including tax benefits."
+  @ 134,392  177x23 #FFFFFF w600 15px "Create an ID.me Account"
+  @ 154,462  113x23 #000000 w600 15px "Sign In to ID.me"
+  @  28,536  75x21 #1E293B w600 14px "Learn More"

@@ -1,0 +1,5 @@
+# NEW · Saved Articles – Empty  (2483:2627)  440x956
+  @  92,70   121x28 #111827 w600 18px "Saved Articles"
+  @ 132,358  177x25 #0F172A w800 20px "Nothing saved yet"
+  @  52,397  336x21 #64748B w400 14px "Tap the bookmark on any article to read it later."
+  @ 163,472  114x19 #FFFFFF w600 15px "Browse Articles"

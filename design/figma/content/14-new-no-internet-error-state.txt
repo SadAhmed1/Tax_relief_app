@@ -1,0 +1,4 @@
+# NEW · No Internet / Error state  (2483:2425)  440x956
+  @ 154,358  131x25 #0F172A w800 20px "You're offline"
+  @  52,397  336x42 #64748B w400 14px "Check your internet connection and try again. Your documents and chats are safe."
+  @ 188,494  65x19 #FFFFFF w600 15px "Try Again"

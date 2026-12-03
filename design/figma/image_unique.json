@@ -1,0 +1,454 @@
+[
+  {
+    "ref": "c2de463a66f8d081e64bf20e0727b106268a93b0",
+    "url": null,
+    "names": [
+      "image0-3 (1) 1",
+      "image0-3 (1) 2"
+    ],
+    "screens": [
+      "Log In",
+      "NEW · Chat – AI is thinking",
+      "NEW · Chat – Answer failed (retry)",
+      "NEW · Chat – Attach a File",
+      "NEW · Chat – Voice Input (listening)",
+      "ai chat",
+      "continue chat",
+      "create account",
+      "credit finish",
+      "edit profile",
+      "new chat",
+      "splash screen",
+      "tax services"
+    ],
+    "maxW": 334,
+    "maxH": 112
+  },
+  {
+    "ref": "a294b7ac1839f5bfb41b644882ef19c262fa91aa",
+    "url": null,
+    "names": [
+      "splash screen",
+      "Log In",
+      "create account",
+      "Verify Email (after sign-up)",
+      "Forgot password – enter email",
+      "Forgot password – verification code",
+      "Forgot password – reset password",
+      "password changed (success)",
+      "Homepage",
+      "NEW · Notifications – All Types",
+      "NEW · Notifications – Empty",
+      "NEW · Notification Settings",
+      "NEW · No Internet / Error state",
+      "AI Disclaimer (first chat)",
+      "ai chat",
+      "new chat",
+      "continue chat",
+      "chat history",
+      "Chat History – Delete Chat",
+      "credit finish",
+      "NEW · Chat History – Empty",
+      "NEW · Chat – Attach a File",
+      "NEW · Chat – Voice Input (listening)",
+      "NEW · Chat History – Delete Older Chats",
+      "NEW · Chat – AI is thinking",
+      "NEW · Chat – Answer failed (retry)",
+      "NEW · AI Tool – Deduction Finder (template for 4 tools)",
+      "Subscription Details",
+      "Trial Expired – Paywall",
+      "NEW · Subscription – Purchase Success",
+      "tax services",
+      "IRS Services – Call & Website",
+      "details",
+      "State Tax Agency – Select State",
+      "State Tax Agency – Details",
+      "idme account",
+      "payment portal",
+      "NEW · Nearby Offices – Location Permission",
+      "documents",
+      "Categories",
+      "pdfs",
+      "upload",
+      "delete",
+      "IRS Forms – Browse",
+      "IRS Form – Details",
+      "PDF Editor – Add Text & Annotate",
+      "NEW · Rename Document",
+      "NEW · Upload – Choose Category",
+      "NEW · PDF Editor – Add Signature",
+      "send fax",
+      "select document",
+      "preview and edit",
+      "Add details",
+      "Sending Fax",
+      "Fax Sent",
+      "Fax Failed – Retry",
+      "Fax History",
+      "Fax Details",
+      "NEW · Fax History – Empty",
+      "Articles",
+      "Saved Articles",
+      "NEW · Saved Articles – Empty",
+      "Profile (updated menu)",
+      "edit profile",
+      "Change Password",
+      "Data & Privacy",
+      "Delete Account",
+      "Account Deleted",
+      "NEW · Download My Data",
+      "NEW · Delete All Chats – Confirm",
+      "NEW · Delete All Documents – Confirm",
+      "NEW · Log Out – Confirm",
+      "Help & FAQs",
+      "Contact Support",
+      "Support Request Sent",
+      "Terms & Conditions",
+      "Privacy policy"
+    ],
+    "screens": [
+      "AI Disclaimer (first chat)",
+      "Account Deleted",
+      "Add details",
+      "Articles",
+      "Categories",
+      "Change Password",
+      "Chat History – Delete Chat",
+      "Contact Support",
+      "Data & Privacy",
+      "Delete Account",
+      "Fax Details",
+      "Fax Failed – Retry",
+      "Fax History",
+      "Fax Sent",
+      "Forgot password – enter email",
+      "Forgot password – reset password",
+      "Forgot password – verification code",
+      "Help & FAQs",
+      "Homepage",
+      "IRS Form – Details",
+      "IRS Forms – Browse",
+      "IRS Services – Call & Website",
+      "Log In",
+      "NEW · AI Tool – Deduction Finder (template for 4 tools)",
+      "NEW · Chat History – Delete Older Chats",
+      "NEW · Chat History – Empty",
+      "NEW · Chat – AI is thinking",
+      "NEW · Chat – Answer failed (retry)",
+      "NEW · Chat – Attach a File",
+      "NEW · Chat – Voice Input (listening)",
+      "NEW · Delete All Chats – Confirm",
+      "NEW · Delete All Documents – Confirm",
+      "NEW · Download My Data",
+      "NEW · Fax History – Empty",
+      "NEW · Log Out – Confirm",
+      "NEW · Nearby Offices – Location Permission",
+      "NEW · No Internet / Error state",
+      "NEW · Notification Settings",
+      "NEW · Notifications – All Types",
+      "NEW · Notifications – Empty",
+      "NEW · PDF Editor – Add Signature",
+      "NEW · Rename Document",
+      "NEW · Saved Articles – Empty",
+      "NEW · Subscription – Purchase Success",
+      "NEW · Upload – Choose Category",
+      "PDF Editor – Add Text & Annotate",
+      "Privacy policy",
+      "Profile (updated menu)",
+      "Saved Articles",
+      "Sending Fax",
+      "State Tax Agency – Details",
+      "State Tax Agency – Select State",
+      "Subscription Details",
+      "Support Request Sent",
+      "Terms & Conditions",
+      "Trial Expired – Paywall",
+      "Verify Email (after sign-up)",
+      "ai chat",
+      "chat history",
+      "continue chat",
+      "create account",
+      "credit finish",
+      "delete",
+      "details",
+      "documents",
+      "edit profile",
+      "idme account",
+      "new chat",
+      "password changed (success)",
+      "payment portal",
+      "pdfs",
+      "preview and edit",
+      "select document",
+      "send fax",
+      "splash screen",
+      "tax services",
+      "upload"
+    ],
+    "maxW": 440,
+    "maxH": 1183
+  },
+  {
+    "ref": "67e1e4023aeb457a8e0ff18232974514b78c84f1",
+    "url": null,
+    "names": [
+      "Singapore architecture"
+    ],
+    "screens": [
+      "splash screen"
+    ],
+    "maxW": 175,
+    "maxH": 215
+  },
+  {
+    "ref": "9f8bc50aeba249b10411d056b1867ec70841631c",
+    "url": null,
+    "names": [
+      "Friends laughing"
+    ],
+    "screens": [
+      "splash screen"
+    ],
+    "maxW": 175,
+    "maxH": 215
+  },
+  {
+    "ref": "b856cfe4da84e230e3938151f5f5c06edfa0af28",
+    "url": null,
+    "names": [
+      "Sunny city selfie"
+    ],
+    "screens": [
+      "splash screen"
+    ],
+    "maxW": 172,
+    "maxH": 205
+  },
+  {
+    "ref": "e8c70db19e9585bc86efafe49c29a655a46f50c6",
+    "url": null,
+    "names": [
+      "Gemini_Generated_Image_1k301y1k301y1k30 1"
+    ],
+    "screens": [
+      "Fax Sent",
+      "password changed (success)",
+      "upload"
+    ],
+    "maxW": 118,
+    "maxH": 132
+  },
+  {
+    "ref": "e374370a36f2dea2579760b0f238ba1237479c15",
+    "url": null,
+    "names": [
+      "Leon Fernandez Avatar"
+    ],
+    "screens": [
+      "Homepage"
+    ],
+    "maxW": 40,
+    "maxH": 40
+  },
+  {
+    "ref": "dc0144f4d183c023a9c9053ba3201bb5297a70dd",
+    "url": null,
+    "names": [
+      "Gemini_Generated_Image_ro71o1ro71o1ro71 1",
+      "Gemini_Generated_Image_ro71o1ro71o1ro71 2"
+    ],
+    "screens": [
+      "Homepage",
+      "NEW · choose subscription – Annual tab",
+      "choose subscription",
+      "upgrade"
+    ],
+    "maxW": 131,
+    "maxH": 97
+  },
+  {
+    "ref": "46de0492a19bfcbee13d41abf9d4c80d7021e959",
+    "url": null,
+    "names": [
+      "Person reading an open Islamic holy book"
+    ],
+    "screens": [
+      "Homepage"
+    ],
+    "maxW": 66,
+    "maxH": 66
+  },
+  {
+    "ref": "2ab2ebaed5075d379dcbdf968b7ad18d8cd544d7",
+    "url": null,
+    "names": [
+      "IDMe Badge Logo on White (1) 1"
+    ],
+    "screens": [
+      "idme account",
+      "tax services"
+    ],
+    "maxW": 126,
+    "maxH": 58
+  },
+  {
+    "ref": "9bc1055c29d37d607161493c406f5956488604a2",
+    "url": null,
+    "names": [
+      "map"
+    ],
+    "screens": [
+      "nearby"
+    ],
+    "maxW": 430,
+    "maxH": 942
+  },
+  {
+    "ref": "c3f794992ad00891917b9d52040ae0152dfb1e0f",
+    "url": null,
+    "names": [
+      "IRS Taxpayer Assistance Center building"
+    ],
+    "screens": [
+      "nearby"
+    ],
+    "maxW": 80,
+    "maxH": 80
+  },
+  {
+    "ref": "45de783a38f3710f7586fc958d5e2ffe78c91ea9",
+    "url": null,
+    "names": [
+      "IRS Local Office Building"
+    ],
+    "screens": [
+      "nearby"
+    ],
+    "maxW": 80,
+    "maxH": 80
+  },
+  {
+    "ref": "b1428620a8e704e3624d6dd2afd71141e56f7e30",
+    "url": null,
+    "names": [
+      "Hands pointing at laptop screen showing design prototype wireframe on desk"
+    ],
+    "screens": [
+      "details"
+    ],
+    "maxW": 442,
+    "maxH": 319
+  },
+  {
+    "ref": "18d2c57207ef2b861e95e96d2a63462b08969268",
+    "url": null,
+    "names": [
+      "Section - Referral / Promo Card"
+    ],
+    "screens": [
+      "NEW · Rename Document",
+      "NEW · Upload – Choose Category",
+      "delete",
+      "documents",
+      "pdfs",
+      "upload"
+    ],
+    "maxW": 405,
+    "maxH": 132
+  },
+  {
+    "ref": "c10fc0184b1992529bf69e2264c41bf4d8e5017c",
+    "url": null,
+    "names": [
+      "pdf-file-3d-icon-png-download-5504820 1"
+    ],
+    "screens": [
+      "NEW · Rename Document",
+      "NEW · Upload – Choose Category",
+      "delete",
+      "documents",
+      "pdfs",
+      "select document",
+      "upload"
+    ],
+    "maxW": 35,
+    "maxH": 35
+  },
+  {
+    "ref": "b5fed426686373b5b8c81f5f15b4a082340c42fc",
+    "url": null,
+    "names": [
+      "3d-file-folder-icon-illustration_148391-958 1"
+    ],
+    "screens": [
+      "Categories",
+      "NEW · Rename Document",
+      "delete",
+      "pdfs",
+      "upload"
+    ],
+    "maxW": 42,
+    "maxH": 42
+  },
+  {
+    "ref": "e1363f2e44ed350b4755abae5b900573a13b6e90",
+    "url": null,
+    "names": [
+      "delete-select-3d-icon-png-download-13555327 1"
+    ],
+    "screens": [
+      "delete"
+    ],
+    "maxW": 110,
+    "maxH": 110
+  },
+  {
+    "ref": "40c02d6ed3c40cefd69d2c1f58ca16558249064b",
+    "url": null,
+    "names": [
+      "Teal Document and Paper Airplane Illustration (1) 1"
+    ],
+    "screens": [
+      "send fax"
+    ],
+    "maxW": 283,
+    "maxH": 196
+  },
+  {
+    "ref": "6baf53af87f1cebbf57ac39430c00fb6a59c3e94",
+    "url": null,
+    "names": [
+      "Modern Teal Printer with Send Icon (1) 1"
+    ],
+    "screens": [
+      "Sending Fax"
+    ],
+    "maxW": 254,
+    "maxH": 165
+  },
+  {
+    "ref": "9cf9306bf3225568f3e02c442802be89075a1195",
+    "url": null,
+    "names": [
+      "Tax Calculator and Papers"
+    ],
+    "screens": [
+      "Articles",
+      "Saved Articles"
+    ],
+    "maxW": 64,
+    "maxH": 63
+  },
+  {
+    "ref": "28451b200e7e2d3e174dc4abd6176efda5d1e463",
+    "url": null,
+    "names": [
+      "Hands pointing at laptop screen showing design prototype wireframe on desk"
+    ],
+    "screens": [
+      "details"
+    ],
+    "maxW": 442,
+    "maxH": 319
+  }
+]

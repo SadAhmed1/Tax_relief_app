@@ -1,0 +1,4 @@
+# Account Deleted  (2250:6982)  440x956
+  @ 121,386  198x30 #111827 w800 24px "Account deleted"
+  @  60,430  320x63 #475569 w400 14px "Your account and data have been removed. We’re sorry to see you go — you’re always welcome back."
+  @ 160,576  119x18 #FFFFFF w600 14px "Back to Welcome"

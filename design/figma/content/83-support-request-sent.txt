@@ -1,0 +1,4 @@
+# Support Request Sent  (2250:7762)  440x956
+  @ 139,386  162x30 #111827 w800 24px "Message sent"
+  @  60,430  320x42 #475569 w400 14px "Ticket #TR-20481. We’ll reply to keira@example.com within 24 hours."
+  @ 171,555  98x18 #FFFFFF w600 14px "Back to Profile"

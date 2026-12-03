@@ -1,0 +1,11 @@
+# edit profile  (2088:11957)  440x922
+  @ 160,249  121x28 #000000 w700 20px "Thabo Nkosi"
+  @ 146,277  147x20 #737885 w400 14px "thabo.nkosi@email.com"
+  @  28,331  54x19 #6C7278 w500 12px "Full Name"
+  @  42,366  207x21 #A2A2A2 w400 14px "Enter Your Full Name"
+  @  28,416  78x19 #6C7278 w500 12px "Email Address"
+  @  42,450  207x21 #A2A2A2 w400 14px "Enter Your Email"
+  @  28,501  81x19 #6C7278 w500 12px "Phone number"
+  @  42,534  16x24 #1C1B1B w400 16px "+1"
+  @ 147,536  207x21 #1C1B1B w400 16px "202 555 0147"
+  @ 149,609  103x23 #FFFFFF w600 15px "Save Changes"

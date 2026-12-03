@@ -1,0 +1,146 @@
+# Categories  (2085:4186)  440x929
+Categories <FRAME>  440x929  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Frame 2147243412 <FRAME>  388x643  VERTICAL gap30 pad0/0/0/0
+    Frame 2147243414 <FRAME>  388x643  VERTICAL gap21 pad0/0/0/0
+      Frame 2147243413 <FRAME>  388x147  VERTICAL gap22 pad0/0/0/0
+        Frame 2147243389 <FRAME>  388x32  HORIZONTAL gap32 pad0/0/0/0
+          Frame 2147230959 <FRAME>  32x32
+            Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+            Frame <FRAME>  14x14
+              Group <GROUP>  14x14
+                Vector <VECTOR>  14x14  fill=#000000
+          Frame 2147243381 <FRAME>  319x28  HORIZONTAL gap108 pad0/0/0/0
+            App Title & Presence Indicator <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+              Frame 2147243395 <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+                Documents <TEXT>  97x28  fill=#111827  "Documents"  Inter 18px w600 lh28 ls-0.44999998807907104  color=#111827
+        Frame 2147243364 <FRAME>  218x33  HORIZONTAL gap0 pad0/0/0/0
+          Button - Active Pill: All <FRAME>  120x31  r9999  VERTICAL gap0 pad6/16/6/16  fill=#231F20  shadow=#0000000D blur2 y1
+            My Documents <TEXT>  88x19  fill=#FFFFFF  "My Documents"  Plus Jakarta Sans 12px w600 lh19 ls-0.31200000643730164  color=#FFFFFF
+          Button - Pill: Islamic Knowledge:margin <FRAME>  98x33  VERTICAL gap0 pad0/0/0/8
+            Button - Pill: Islamic Knowledge <FRAME>  90x33  r9999  VERTICAL gap0 pad6/14/6/14  fill=#FFFFFF  stroke=#E5E5E5E5 1.0
+              IRS Forms <TEXT>  60x19  fill=#525252  "IRS Forms"  Plus Jakarta Sans 12px w500 lh19 ls0.0  color=#525252
+        Input <FRAME>  388x38  r32  VERTICAL gap0 pad11/16/11/40  fill=#FFFFFF  stroke=#F3F4F6 1.0  shadow=#0000000D blur2 y1
+          Container <FRAME>  330x14  VERTICAL gap0 pad0/0/0/0
+            Search your documents... <TEXT>  330x14  fill=#9CA3AF  "Search your documents..."  Liberation Sans 12px w400 lh14 ls0.0  color=#9CA3AF
+      List Items <FRAME>  388x475  VERTICAL gap8 pad0/0/0/0
+        History Item 1: Claimed refund Hospital <FRAME>  388x68  r16  HORIZONTAL gap50 pad12/12/12/12  fill=#FFFFFF  stroke=#F1F5F9 1.0  shadow=#00000008 blur4 y1
+          Container <FRAME>  362x42  HORIZONTAL gap0 pad0/0/0/0
+            3d-file-folder-icon-illustration_148391-958 1 <RECTANGLE>  42x42  fill=IMAGE:FILL
+            Frame 2147243415 <FRAME>  320x42  HORIZONTAL gap34 pad0/0/0/0
+              Title & Description:margin <FRAME>  241x42
+                Title & Description <FRAME>  169x43  VERTICAL gap2 pad0/0/0/0
+                  Heading 2 <FRAME>  169x23  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  138x23  fill=#111827  "Income Documents"  Liberation Sans 15px w700 lh22 ls0.0  color=#111827
+                  Container <FRAME>  169x18  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  169x18  fill=#9CA3AF  "Salary slips, income statements"  Liberation Sans 12px w400 lh18 ls0.0  color=#9CA3AF
+              Counter Badge & Chevron <FRAME>  45x16  HORIZONTAL gap0 pad0/0/0/8
+                Container <FRAME>  13x16  VERTICAL gap0 pad0/0/0/0
+                  Text <TEXT>  13x16  fill=#168DB3  "08"  Liberation Sans 12px w700 lh16 ls0.0  color=#168DB3
+                SVG:margin <FRAME>  24x16  VERTICAL gap0 pad0/0/0/8
+                  SVG <FRAME>  16x16  VERTICAL gap0 pad0/0/0/0
+                    SVG <FRAME>  16x16
+                      Vector <VECTOR>  5x9  stroke=#168DB3 1.6666667461395264
+        History Item 1: Claimed refund Hospital <FRAME>  388x68  r16  HORIZONTAL gap50 pad12/12/12/12  fill=#FFFFFF  stroke=#F1F5F9 1.0  shadow=#00000008 blur4 y1
+          Container <FRAME>  362x42  HORIZONTAL gap0 pad0/0/0/0
+            3d-file-folder-icon-illustration_148391-958 1 <RECTANGLE>  42x42  fill=IMAGE:FILL
+            Frame 2147243415 <FRAME>  320x42  HORIZONTAL gap34 pad0/0/0/0
+              Title & Description:margin <FRAME>  241x42
+                Title & Description <FRAME>  164x43  VERTICAL gap2 pad0/0/0/0
+                  Heading 2 <FRAME>  164x23  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  86x23  fill=#111827  "Tax Returns"  Liberation Sans 15px w700 lh22 ls0.0  color=#111827
+                  Container <FRAME>  164x18  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  164x18  fill=#9CA3AF  "Previous tax returns and filings"  Liberation Sans 12px w400 lh18 ls0.0  color=#9CA3AF
+              Counter Badge & Chevron <FRAME>  45x16  HORIZONTAL gap0 pad0/0/0/8
+                Container <FRAME>  13x16  VERTICAL gap0 pad0/0/0/0
+                  Text <TEXT>  13x16  fill=#168DB3  "08"  Liberation Sans 12px w700 lh16 ls0.0  color=#168DB3
+                SVG:margin <FRAME>  24x16  VERTICAL gap0 pad0/0/0/8
+                  SVG <FRAME>  16x16  VERTICAL gap0 pad0/0/0/0
+                    SVG <FRAME>  16x16
+                      Vector <VECTOR>  5x9  stroke=#168DB3 1.6666667461395264
+        History Item 1: Claimed refund Hospital <FRAME>  388x68  r16  HORIZONTAL gap50 pad12/12/12/12  fill=#FFFFFF  stroke=#F1F5F9 1.0  shadow=#00000008 blur4 y1
+          Container <FRAME>  362x42  HORIZONTAL gap0 pad0/0/0/0
+            3d-file-folder-icon-illustration_148391-958 1 <RECTANGLE>  42x42  fill=IMAGE:FILL
+            Frame 2147243415 <FRAME>  320x42  HORIZONTAL gap34 pad0/0/0/0
+              Title & Description:margin <FRAME>  241x42
+                Title & Description <FRAME>  175x43  VERTICAL gap2 pad0/0/0/0
+                  Heading 2 <FRAME>  175x23  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  63x23  fill=#111827  "Receipts"  Liberation Sans 15px w700 lh22 ls0.0  color=#111827
+                  Container <FRAME>  175x18  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  175x18  fill=#9CA3AF  "Payments and purchase receipts"  Liberation Sans 12px w400 lh18 ls0.0  color=#9CA3AF
+              Counter Badge & Chevron <FRAME>  45x16  HORIZONTAL gap0 pad0/0/0/8
+                Container <FRAME>  13x16  VERTICAL gap0 pad0/0/0/0
+                  Text <TEXT>  13x16  fill=#168DB3  "08"  Liberation Sans 12px w700 lh16 ls0.0  color=#168DB3
+                SVG:margin <FRAME>  24x16  VERTICAL gap0 pad0/0/0/8
+                  SVG <FRAME>  16x16  VERTICAL gap0 pad0/0/0/0
+                    SVG <FRAME>  16x16
+                      Vector <VECTOR>  5x9  stroke=#168DB3 1.6666667461395264
+        History Item 1: Claimed refund Hospital <FRAME>  388x68  r16  HORIZONTAL gap50 pad12/12/12/12  fill=#FFFFFF  stroke=#F1F5F9 1.0  shadow=#00000008 blur4 y1
+          Container <FRAME>  362x42  HORIZONTAL gap0 pad0/0/0/0
+            3d-file-folder-icon-illustration_148391-958 1 <RECTANGLE>  42x42  fill=IMAGE:FILL
+            Frame 2147243415 <FRAME>  320x42  HORIZONTAL gap34 pad0/0/0/0
+              Title & Description:margin <FRAME>  241x42
+                Title & Description <FRAME>  149x43  VERTICAL gap2 pad0/0/0/0
+                  Heading 2 <FRAME>  149x23  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  141x23  fill=#111827  "Business Expenses"  Liberation Sans 15px w700 lh22 ls0.0  color=#111827
+                  Container <FRAME>  149x18  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  149x18  fill=#9CA3AF  "Invoices and business costs"  Liberation Sans 12px w400 lh18 ls0.0  color=#9CA3AF
+              Counter Badge & Chevron <FRAME>  45x16  HORIZONTAL gap0 pad0/0/0/8
+                Container <FRAME>  13x16  VERTICAL gap0 pad0/0/0/0
+                  Text <TEXT>  13x16  fill=#168DB3  "08"  Liberation Sans 12px w700 lh16 ls0.0  color=#168DB3
+                SVG:margin <FRAME>  24x16  VERTICAL gap0 pad0/0/0/8
+                  SVG <FRAME>  16x16  VERTICAL gap0 pad0/0/0/0
+                    SVG <FRAME>  16x16
+                      Vector <VECTOR>  5x9  stroke=#168DB3 1.6666667461395264
+        History Item 1: Claimed refund Hospital <FRAME>  388x68  r16  HORIZONTAL gap50 pad12/12/12/12  fill=#FFFFFF  stroke=#F1F5F9 1.0  shadow=#00000008 blur4 y1
+          Container <FRAME>  362x42  HORIZONTAL gap0 pad0/0/0/0
+            3d-file-folder-icon-illustration_148391-958 1 <RECTANGLE>  42x42  fill=IMAGE:FILL
+            Frame 2147243415 <FRAME>  320x42  HORIZONTAL gap34 pad0/0/0/0
+              Title & Description:margin <FRAME>  241x42
+                Title & Description <FRAME>  126x43  VERTICAL gap2 pad0/0/0/0
+                  Heading 2 <FRAME>  126x23  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  126x23  fill=#111827  "Other Documents"  Liberation Sans 15px w700 lh22 ls0.0  color=#111827
+                  Container <FRAME>  126x18  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  115x18  fill=#9CA3AF  "Other tax-related files"  Liberation Sans 12px w400 lh18 ls0.0  color=#9CA3AF
+              Counter Badge & Chevron <FRAME>  45x16  HORIZONTAL gap0 pad0/0/0/8
+                Container <FRAME>  13x16  VERTICAL gap0 pad0/0/0/0
+                  Text <TEXT>  13x16  fill=#168DB3  "08"  Liberation Sans 12px w700 lh16 ls0.0  color=#168DB3
+                SVG:margin <FRAME>  24x16  VERTICAL gap0 pad0/0/0/8
+                  SVG <FRAME>  16x16  VERTICAL gap0 pad0/0/0/0
+                    SVG <FRAME>  16x16
+                      Vector <VECTOR>  5x9  stroke=#168DB3 1.6666667461395264

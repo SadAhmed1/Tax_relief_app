@@ -1,0 +1,852 @@
+[
+  {
+    "index": 1,
+    "slug": "01-splash-screen",
+    "id": "2028:2110",
+    "name": "splash screen",
+    "x": 18121.0,
+    "y": 3603.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 2,
+    "slug": "02-splash-screen",
+    "id": "2049:5934",
+    "name": "splash screen",
+    "x": 18604.0,
+    "y": 3603.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 3,
+    "slug": "03-log-in",
+    "id": "2049:6112",
+    "name": "Log In",
+    "x": 18121.0,
+    "y": 5269.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 4,
+    "slug": "04-create-account",
+    "id": "2049:6339",
+    "name": "create account",
+    "x": 18604.0,
+    "y": 5269.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 5,
+    "slug": "05-verify-email-after-sign-up",
+    "id": "2250:6793",
+    "name": "Verify Email (after sign-up)",
+    "x": 19087.0,
+    "y": 5269.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 6,
+    "slug": "06-forgot-password-enter-email",
+    "id": "2049:6745",
+    "name": "Forgot password – enter email",
+    "x": 18121.0,
+    "y": 6935.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 7,
+    "slug": "07-forgot-password-verification-code",
+    "id": "2049:6626",
+    "name": "Forgot password – verification code",
+    "x": 18604.0,
+    "y": 6935.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 8,
+    "slug": "08-forgot-password-reset-password",
+    "id": "2049:6855",
+    "name": "Forgot password – reset password",
+    "x": 19087.0,
+    "y": 6935.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 9,
+    "slug": "09-password-changed-success",
+    "id": "2049:6969",
+    "name": "password changed (success)",
+    "x": 19570.0,
+    "y": 6935.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 10,
+    "slug": "10-homepage",
+    "id": "2049:5699",
+    "name": "Homepage",
+    "x": 18121.0,
+    "y": 8601.0,
+    "w": 440.0,
+    "h": 1183.0
+  },
+  {
+    "index": 11,
+    "slug": "11-new-notifications-all-types",
+    "id": "2483:1884",
+    "name": "NEW · Notifications – All Types",
+    "x": 18604.0,
+    "y": 8601.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 12,
+    "slug": "12-new-notifications-empty",
+    "id": "2483:2051",
+    "name": "NEW · Notifications – Empty",
+    "x": 19087.0,
+    "y": 8601.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 13,
+    "slug": "13-new-notification-settings",
+    "id": "2483:2147",
+    "name": "NEW · Notification Settings",
+    "x": 19570.0,
+    "y": 8601.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 14,
+    "slug": "14-new-no-internet-error-state",
+    "id": "2483:2425",
+    "name": "NEW · No Internet / Error state",
+    "x": 20053.0,
+    "y": 8601.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 15,
+    "slug": "15-ai-disclaimer-first-chat",
+    "id": "2250:7356",
+    "name": "AI Disclaimer (first chat)",
+    "x": 18121.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 16,
+    "slug": "16-ai-chat",
+    "id": "2051:8162",
+    "name": "ai chat",
+    "x": 18604.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 971.0
+  },
+  {
+    "index": 17,
+    "slug": "17-new-chat",
+    "id": "2053:9228",
+    "name": "new chat",
+    "x": 19087.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 18,
+    "slug": "18-continue-chat",
+    "id": "2059:10833",
+    "name": "continue chat",
+    "x": 19570.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 19,
+    "slug": "19-chat-history",
+    "id": "2059:10997",
+    "name": "chat history",
+    "x": 20053.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 20,
+    "slug": "20-chat-history-delete-chat",
+    "id": "2250:7462",
+    "name": "Chat History – Delete Chat",
+    "x": 20536.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 21,
+    "slug": "21-credit-finish",
+    "id": "2059:11639",
+    "name": "credit finish",
+    "x": 21019.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 22,
+    "slug": "22-new-chat-history-empty",
+    "id": "2483:2529",
+    "name": "NEW · Chat History – Empty",
+    "x": 21502.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 23,
+    "slug": "23-new-chat-attach-a-file",
+    "id": "2484:3000",
+    "name": "NEW · Chat – Attach a File",
+    "x": 21985.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 24,
+    "slug": "24-new-chat-voice-input-listening",
+    "id": "2484:3115",
+    "name": "NEW · Chat – Voice Input (listening)",
+    "x": 22468.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 25,
+    "slug": "25-new-chat-history-delete-older-chats",
+    "id": "2484:3230",
+    "name": "NEW · Chat History – Delete Older Chats",
+    "x": 22951.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 26,
+    "slug": "26-new-chat-ai-is-thinking",
+    "id": "2485:2358",
+    "name": "NEW · Chat – AI is thinking",
+    "x": 23434.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 27,
+    "slug": "27-new-chat-answer-failed-retry",
+    "id": "2485:2496",
+    "name": "NEW · Chat – Answer failed (retry)",
+    "x": 23917.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 28,
+    "slug": "28-new-ai-tool-deduction-finder-template-for-4-tools",
+    "id": "2485:2867",
+    "name": "NEW · AI Tool – Deduction Finder (template for 4 tools)",
+    "x": 24400.0,
+    "y": 10494.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 29,
+    "slug": "29-choose-subscription",
+    "id": "2059:11809",
+    "name": "choose subscription",
+    "x": 18121.0,
+    "y": 12175.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 30,
+    "slug": "30-upgrade",
+    "id": "2089:12135",
+    "name": "upgrade",
+    "x": 18604.0,
+    "y": 12175.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 31,
+    "slug": "31-subscription-details",
+    "id": "2250:7823",
+    "name": "Subscription Details",
+    "x": 19087.0,
+    "y": 12175.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 32,
+    "slug": "32-trial-expired-paywall",
+    "id": "2250:7910",
+    "name": "Trial Expired – Paywall",
+    "x": 19570.0,
+    "y": 12175.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 33,
+    "slug": "33-new-choose-subscription-annual-tab",
+    "id": "2485:2643",
+    "name": "NEW · choose subscription – Annual tab",
+    "x": 20053.0,
+    "y": 12175.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 34,
+    "slug": "34-new-subscription-purchase-success",
+    "id": "2485:2750",
+    "name": "NEW · Subscription – Purchase Success",
+    "x": 20536.0,
+    "y": 12175.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 35,
+    "slug": "35-tax-services",
+    "id": "2151:7053",
+    "name": "tax services",
+    "x": 18121.0,
+    "y": 13841.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 36,
+    "slug": "36-irs-services-call-website",
+    "id": "2250:8397",
+    "name": "IRS Services – Call & Website",
+    "x": 18604.0,
+    "y": 13841.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 37,
+    "slug": "37-nearby",
+    "id": "2151:7298",
+    "name": "nearby",
+    "x": 19087.0,
+    "y": 13841.0,
+    "w": 430.0,
+    "h": 955.0
+  },
+  {
+    "index": 38,
+    "slug": "38-details",
+    "id": "2151:7402",
+    "name": "details",
+    "x": 19570.0,
+    "y": 13841.0,
+    "w": 440.0,
+    "h": 895.0
+  },
+  {
+    "index": 39,
+    "slug": "39-state-tax-agency-select-state",
+    "id": "2250:8171",
+    "name": "State Tax Agency – Select State",
+    "x": 20053.0,
+    "y": 13841.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 40,
+    "slug": "40-state-tax-agency-details",
+    "id": "2250:8277",
+    "name": "State Tax Agency – Details",
+    "x": 20536.0,
+    "y": 13841.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 41,
+    "slug": "41-idme-account",
+    "id": "2151:7497",
+    "name": "idme account",
+    "x": 21019.0,
+    "y": 13841.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 42,
+    "slug": "42-payment-portal",
+    "id": "2151:7553",
+    "name": "payment portal",
+    "x": 21502.0,
+    "y": 13841.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 43,
+    "slug": "43-new-nearby-offices-location-permission",
+    "id": "2484:2455",
+    "name": "NEW · Nearby Offices – Location Permission",
+    "x": 21985.0,
+    "y": 13841.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 44,
+    "slug": "44-documents",
+    "id": "2151:10627",
+    "name": "documents",
+    "x": 18121.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 45,
+    "slug": "45-documents",
+    "id": "2151:10984",
+    "name": "documents",
+    "x": 18604.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 46,
+    "slug": "46-documents",
+    "id": "2151:11194",
+    "name": "documents",
+    "x": 19087.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 47,
+    "slug": "47-categories",
+    "id": "2085:4186",
+    "name": "Categories",
+    "x": 19570.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 48,
+    "slug": "48-pdfs",
+    "id": "2085:5510",
+    "name": "pdfs",
+    "x": 20053.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 49,
+    "slug": "49-upload",
+    "id": "2085:6283",
+    "name": "upload",
+    "x": 20536.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 1005.0
+  },
+  {
+    "index": 50,
+    "slug": "50-delete",
+    "id": "2085:6467",
+    "name": "delete",
+    "x": 21019.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 1005.0
+  },
+  {
+    "index": 51,
+    "slug": "51-irs-forms-browse",
+    "id": "2250:8487",
+    "name": "IRS Forms – Browse",
+    "x": 21502.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 52,
+    "slug": "52-irs-form-details",
+    "id": "2250:8621",
+    "name": "IRS Form – Details",
+    "x": 21985.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 53,
+    "slug": "53-pdf-editor-add-text-annotate",
+    "id": "2250:8710",
+    "name": "PDF Editor – Add Text & Annotate",
+    "x": 22468.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 54,
+    "slug": "54-new-rename-document",
+    "id": "2484:2535",
+    "name": "NEW · Rename Document",
+    "x": 22951.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 55,
+    "slug": "55-new-upload-choose-category",
+    "id": "2484:2683",
+    "name": "NEW · Upload – Choose Category",
+    "x": 23434.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 56,
+    "slug": "56-new-pdf-editor-add-signature",
+    "id": "2484:2864",
+    "name": "NEW · PDF Editor – Add Signature",
+    "x": 23917.0,
+    "y": 15507.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 57,
+    "slug": "57-send-fax",
+    "id": "2151:9759",
+    "name": "send fax",
+    "x": 18121.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 58,
+    "slug": "58-select-document",
+    "id": "2151:9850",
+    "name": "select document",
+    "x": 18604.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 59,
+    "slug": "59-preview-and-edit",
+    "id": "2151:9981",
+    "name": "preview and edit",
+    "x": 19087.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 60,
+    "slug": "60-add-details",
+    "id": "2151:10403",
+    "name": "Add details",
+    "x": 19570.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 61,
+    "slug": "61-sending-fax",
+    "id": "2151:11903",
+    "name": "Sending Fax",
+    "x": 20053.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 62,
+    "slug": "62-fax-sent",
+    "id": "2151:11972",
+    "name": "Fax Sent",
+    "x": 20536.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 63,
+    "slug": "63-fax-failed-retry",
+    "id": "2250:8966",
+    "name": "Fax Failed – Retry",
+    "x": 21019.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 64,
+    "slug": "64-fax-history",
+    "id": "2250:9058",
+    "name": "Fax History",
+    "x": 21502.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 65,
+    "slug": "65-fax-details",
+    "id": "2250:9188",
+    "name": "Fax Details",
+    "x": 21985.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 66,
+    "slug": "66-new-fax-history-empty",
+    "id": "2483:2725",
+    "name": "NEW · Fax History – Empty",
+    "x": 22468.0,
+    "y": 17222.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 67,
+    "slug": "67-articles",
+    "id": "2087:7850",
+    "name": "Articles",
+    "x": 18121.0,
+    "y": 18888.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 68,
+    "slug": "68-details",
+    "id": "2087:8630",
+    "name": "details",
+    "x": 18604.0,
+    "y": 18888.0,
+    "w": 440.0,
+    "h": 959.0
+  },
+  {
+    "index": 69,
+    "slug": "69-saved-articles",
+    "id": "2089:14594",
+    "name": "Saved Articles",
+    "x": 19087.0,
+    "y": 18888.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 70,
+    "slug": "70-new-saved-articles-empty",
+    "id": "2483:2627",
+    "name": "NEW · Saved Articles – Empty",
+    "x": 19570.0,
+    "y": 18888.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 71,
+    "slug": "71-profile-updated-menu",
+    "id": "2250:7042",
+    "name": "Profile (updated menu)",
+    "x": 18121.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 72,
+    "slug": "72-edit-profile",
+    "id": "2088:11957",
+    "name": "edit profile",
+    "x": 18604.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 922.0
+  },
+  {
+    "index": 73,
+    "slug": "73-change-password",
+    "id": "2480:1854",
+    "name": "Change Password",
+    "x": 19087.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 74,
+    "slug": "74-data-privacy",
+    "id": "2250:9300",
+    "name": "Data & Privacy",
+    "x": 19570.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 75,
+    "slug": "75-delete-account",
+    "id": "2250:6875",
+    "name": "Delete Account",
+    "x": 20053.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 76,
+    "slug": "76-account-deleted",
+    "id": "2250:6982",
+    "name": "Account Deleted",
+    "x": 20536.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 77,
+    "slug": "77-new-download-my-data",
+    "id": "2483:2280",
+    "name": "NEW · Download My Data",
+    "x": 21019.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 78,
+    "slug": "78-new-delete-all-chats-confirm",
+    "id": "2484:2068",
+    "name": "NEW · Delete All Chats – Confirm",
+    "x": 21502.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 79,
+    "slug": "79-new-delete-all-documents-confirm",
+    "id": "2484:2169",
+    "name": "NEW · Delete All Documents – Confirm",
+    "x": 21985.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 80,
+    "slug": "80-new-log-out-confirm",
+    "id": "2484:2273",
+    "name": "NEW · Log Out – Confirm",
+    "x": 22468.0,
+    "y": 20557.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 81,
+    "slug": "81-help-faqs",
+    "id": "2250:7573",
+    "name": "Help & FAQs",
+    "x": 18121.0,
+    "y": 22223.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 82,
+    "slug": "82-contact-support",
+    "id": "2250:7669",
+    "name": "Contact Support",
+    "x": 18604.0,
+    "y": 22223.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 83,
+    "slug": "83-support-request-sent",
+    "id": "2250:7762",
+    "name": "Support Request Sent",
+    "x": 19087.0,
+    "y": 22223.0,
+    "w": 440.0,
+    "h": 956.0
+  },
+  {
+    "index": 84,
+    "slug": "84-terms-conditions",
+    "id": "2089:14954",
+    "name": "Terms & Conditions",
+    "x": 18121.0,
+    "y": 23889.0,
+    "w": 440.0,
+    "h": 929.0
+  },
+  {
+    "index": 85,
+    "slug": "85-privacy-policy",
+    "id": "2089:15120",
+    "name": "Privacy policy",
+    "x": 18604.0,
+    "y": 23889.0,
+    "w": 440.0,
+    "h": 929.0
+  }
+]

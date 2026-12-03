@@ -1,0 +1,12 @@
+# NEW · Download My Data  (2483:2280)  440x956
+  @  92,70   155x28 #111827 w600 18px "Download my data"
+  @ 106,218  228x25 #0F172A w800 20px "Get a copy of your data"
+  @  28,253  384x40 #64748B w400 14px "We'll prepare a ZIP file and email a secure download link to keira@example.com. It can take up to 24 hours."
+  @  28,317  177x14 #94A3B8 w600 11px "INCLUDED IN YOUR EXPORT"
+  @  78,368  286x18 #364153 w500 14px "AI chat history"
+  @  78,413  286x18 #364153 w500 14px "Uploaded documents"
+  @  78,458  286x18 #364153 w500 14px "Fax history & receipts"
+  @  78,503  286x18 #364153 w500 14px "Saved articles"
+  @  78,548  286x18 #364153 w500 14px "Profile & account details"
+  @ 177,620  112x19 #FFFFFF w600 15px "Request Export"
+  @  28,673  384x15 #94A3B8 w400 12px "The link expires after 7 days. Only you can open it."

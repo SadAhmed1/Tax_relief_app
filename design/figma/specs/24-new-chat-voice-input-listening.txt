@@ -1,0 +1,139 @@
+# NEW · Chat – Voice Input (listening)  (2484:3115)  440x922
+NEW · Chat – Voice Input (listening) <FRAME>  440x922  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x165  VERTICAL gap0 pad0/0/0/0
+    Frame 2147243386 <FRAME>  398x131  VERTICAL gap10 pad0/0/0/0
+      Frame 2147243385 <FRAME>  360x38  HORIZONTAL gap8 pad0/0/0/0
+        Button <FRAME>  232x38  r9999  HORIZONTAL gap6 pad8/9/8/9  fill=#FFFFFFF2  stroke=#FFFFFF99 1.0  shadow=#00000005 blur3 y1  shadow=#00478F14 blur14 y4
+          Container <FRAME>  209x20  VERTICAL gap0 pad0/0/0/0
+            Frame 2147243358 <FRAME>  209x20  HORIZONTAL gap6 pad0/0/0/0
+              Container <FRAME>  10x20  VERTICAL gap0 pad0/0/0/0
+                Text <TEXT>  10x20  fill=#334155  "🔍"  Liberation Sans 13px w600 lh20 ls0.0  color=#334155
+              How can I reduct my income tax? <TEXT>  193x18  fill=#334155  "How  can I reduct  my income tax?"  Plus Jakarta Sans 12px w600 lh18 ls0.0  color=#334155
+        Button <FRAME>  120x38  r9999  HORIZONTAL gap6 pad8/6/8/6  fill=#FFFFFFF2  stroke=#FFFFFF99 1.0  shadow=#00000005 blur3 y1  shadow=#00478F14 blur14 y4
+          Container <FRAME>  11x20  VERTICAL gap0 pad0/0/0/0
+            Text <TEXT>  11x20  fill=#F59E0B  "✨"  FreeSans 13px w600 lh20 ls0.0  color=#F59E0B
+          Container <FRAME>  89x18  VERTICAL gap0 pad0/0/0/0
+            Tax deduction? <TEXT>  89x18  fill=#334155  "Tax deduction?"  Plus Jakarta Sans 12px w600 lh18 ls0.0  color=#334155
+      Outer dark floating container <FRAME>  398x83  r26  VERTICAL gap6 pad8/8/8/16  fill=#181A1F  stroke=#FFFFFF1A 1.0  shadow=#00000047 blur30 y8
+        Top metadata / rate row <FRAME>  372x21  HORIZONTAL gap51 pad2/4/0/4
+          Container <FRAME>  66x17  VERTICAL gap0 pad0/0/0/0
+            Ask anything <TEXT>  66x17  fill=#9CA3AF  "Ask anything "  Plus Jakarta Sans 11px w400 lh16 ls0.0  color=#9CA3AF
+          Background <FRAME>  110x19  r9999  HORIZONTAL gap6 pad2/8/2/8  fill=#252830
+            Overlay <RECTANGLE>  10x10  r3  fill=#FBBF24E5
+            Container <FRAME>  78x15  VERTICAL gap0 pad0/0/0/0
+              Text <TEXT>  78x15  fill=#FCD34D  "1 Credit/Message"  Liberation Sans 10px w500 lh15 ls0.0  color=#FCD34D
+        Input controls row:margin <FRAME>  372x38  VERTICAL gap0 pad2/0/0/0
+          Input controls row <FRAME>  372x36  HORIZONTAL gap8 pad0/0/0/0
+            Text Input Field <FRAME>  294x36  VERTICAL gap0 pad10/0/10/0
+              Container <FRAME>  294x16  VERTICAL gap0 pad0/0/0/0
+                Type your question... <TEXT>  294x16  fill=#6B7280  "Type your question..."  Liberation Sans 14px w400 lh16 ls0.0  color=#6B7280
+            Action Buttons: Mic and Send <FRAME>  70x32  HORIZONTAL gap6 pad0/0/0/0
+              Button - Microphone <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#262930
+                SVG <FRAME>  16x16
+                  Vector <VECTOR>  4x9  stroke=#D1D5DB 1.3333333730697632
+                  Vector <VECTOR>  9x6  stroke=#D1D5DB 1.3333333730697632
+                  Vector <VECTOR>  0x3  stroke=#D1D5DB 1.3333333730697632
+                  Vector <VECTOR>  5x0  stroke=#D1D5DB 1.3333333730697632
+              Button - Send prompt <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/7/0/9  fill=#FFFFFF  shadow=#0000000D blur2 y1
+                SVG <FRAME>  16x16
+                  Vector <VECTOR>  14x12  fill=#0F172A
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Frame 2147243381 <FRAME>  283x41  HORIZONTAL gap108 pad0/0/0/0
+    image0-3 (1) 2 <RECTANGLE>  123x41  fill=IMAGE:STRETCH
+    Button - Search:margin <FRAME>  50x40  VERTICAL gap0 pad0/0/0/10
+      Button - Search <FRAME>  40x40  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFFCC  stroke=#FFFFFF99 1.0  shadow=#0000000D blur2 y1
+        SVG <FRAME>  21x21
+          Vector <VECTOR>  16x16  stroke=#9CA3AF 1.75
+          Vector <VECTOR>  4x4  stroke=#9CA3AF 1.75
+          Vector <VECTOR>  4x6  stroke=#9CA3AF 1.75
+  Header Greetings <FRAME>  228x98  VERTICAL gap6 pad0/0/0/0
+    Paragraph+Shadow <FRAME>  125x30  HORIZONTAL gap6 pad0/0/0/0  shadow=#0000000D blur2 y1
+      Text <TEXT>  104x30  fill=#000000  "Hi, Kazuto!"  Liberation Sans 20px w600 lh30 ls0.0  color=#000000
+      Text <TEXT>  15x28  fill=#000000  "✨"  FreeSans 18px w600 lh28 ls0.0  color=#000000
+    Heading 2 <FRAME>  228x35  VERTICAL gap0 pad0/0/0/0  shadow=#0000000D blur2 y1
+      Text <TEXT>  228x35  fill=#000000  "How can I assist you?"  Liberation Sans 23px w700 lh34 ls-0.574999988079071  color=#000000
+    Container <FRAME>  228x21  VERTICAL gap0 pad2/0/0/0
+      Text <TEXT>  222x19  fill=#979797  "Your smart financial assistant is ready"  Liberation Sans 12px w500 lh19 ls0.31299999356269836  color=#979797
+  Button - Close <FRAME>  36x36  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFF
+    SVG <FRAME>  16x16
+      Vector <VECTOR>  8x8  stroke=#9CA3AF 1.6666667461395264
+  Overlay <FRAME>  440x922  fill=#0F172A73
+  Bottom sheet <FRAME>  440x512  r[28,28,0,0]  VERTICAL gap16 pad12/24/40/24  fill=#FFFFFF
+    handle-wrap <FRAME>  392x5  HORIZONTAL gap0 pad0/0/0/0
+      handle <FRAME>  44x5  r99  fill=#E2E8F0
+    Sheet header <FRAME>  392x48  HORIZONTAL gap12 pad0/0/0/0
+      t <FRAME>  348x48  VERTICAL gap4 pad0/0/0/0
+        Listening… <TEXT>  348x25  fill=#0F172A  "Listening…"  Plus Jakarta Sans 20px w800 lh25 ls0.0  color=#0F172A
+        Speak your tax question. Tap Done when you finish. <TEXT>  348x19  fill=#64748B  "Speak your tax question. Tap Done when you finish."  Plus Jakarta Sans 13px w400 lh19 ls0.0  color=#64748B
+      Icon badge <FRAME>  32x32  r999  HORIZONTAL gap0 pad0/0/0/0  fill=#F1F5F9
+        icon/x <FRAME>  13x13
+          Vector <VECTOR>  6x6  stroke=#364153 1.7999999523162842
+    Waveform <FRAME>  392x96  HORIZONTAL gap5 pad18/0/18/0
+      bar <FRAME>  5x10  r99  fill=#168DB3
+      bar <FRAME>  5x22  r99  fill=#168DB3
+      bar <FRAME>  5x36  r99  fill=#168DB3
+      bar <FRAME>  5x18  r99  fill=#168DB3
+      bar <FRAME>  5x44  r99  fill=#168DB3
+      bar <FRAME>  5x60  r99  fill=#168DB3
+      bar <FRAME>  5x30  r99  fill=#168DB3
+      bar <FRAME>  5x52  r99  fill=#168DB3
+      bar <FRAME>  5x24  r99  fill=#168DB3
+      bar <FRAME>  5x40  r99  fill=#168DB3
+      bar <FRAME>  5x16  r99  fill=#168DB3
+      bar <FRAME>  5x48  r99  fill=#168DB3
+      bar <FRAME>  5x28  r99  fill=#168DB3
+      bar <FRAME>  5x12  r99  fill=#168DB3
+      bar <FRAME>  5x34  r99  fill=#168DB3
+      bar <FRAME>  5x20  r99  fill=#168DB3
+      bar <FRAME>  5x8  r99  fill=#168DB3
+    Transcript <FRAME>  392x83  r14  VERTICAL gap4 pad12/14/12/14  fill=#F1F5F9
+      TRANSCRIPT <TEXT>  76x13  fill=#94A3B8  "TRANSCRIPT"  Plus Jakarta Sans 10px w600 lh13 ls1.26  color=#94A3B8
+      How much can I deduct for my home office if I work from home three days a week… <TEXT>  364x42  fill=#0F172A  "How much can I deduct for my home office if I work from home three days a week…"  Plus Jakarta Sans 14px w500 lh21 ls0.0  color=#0F172A
+    Mic <FRAME>  392x64  HORIZONTAL gap0 pad0/0/0/0
+      Icon badge <FRAME>  64x64  r999  HORIZONTAL gap0 pad0/0/0/0  fill=#168DB3  stroke=#E0F4FA 6.0
+        icon/mic <FRAME>  27x27
+          Vector <VECTOR>  7x15  stroke=#FFFFFF 1.7999999523162842
+          Vector <VECTOR>  16x10  stroke=#FFFFFF 1.7999999523162842
+          Vector <VECTOR>  0x3  stroke=#FFFFFF 1.7999999523162842
+    0:07 <TEXT>  392x16  fill=#64748B  "0:07"  Plus Jakarta Sans 12px w600 lh16 ls0.0  color=#64748B
+    btns <FRAME>  392x52  HORIZONTAL gap10 pad0/0/0/0
+      Button/Cancel <FRAME>  192x52  r999  HORIZONTAL gap8 pad0/20/0/20  fill=#FFFFFF  stroke=#E2E8F0 1.0
+        Cancel <TEXT>  51x19  fill=#0F172A  "Cancel"  Plus Jakarta Sans 15px w600 lh19 ls0.0  color=#0F172A
+      Button/Done <FRAME>  190x52  r999  HORIZONTAL gap8 pad0/20/0/20  fill=#18191E
+        icon/check <FRAME>  18x18
+          Vector <VECTOR>  12x8  stroke=#FFFFFF 1.7999999523162842
+        Done <TEXT>  39x19  fill=#FFFFFF  "Done"  Plus Jakarta Sans 15px w600 lh19 ls0.0  color=#FFFFFF

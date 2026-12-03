@@ -1,0 +1,62 @@
+# Privacy policy  (2089:15120)  440x929
+Privacy policy <FRAME>  440x929  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Frame 2147243412 <FRAME>  388x746  VERTICAL gap30 pad0/0/0/0
+    Frame 2147243414 <FRAME>  388x746  VERTICAL gap21 pad0/0/0/0
+      Frame 2147243413 <FRAME>  388x32  VERTICAL gap22 pad0/0/0/0
+        Frame 2147243389 <FRAME>  388x32  HORIZONTAL gap32 pad0/0/0/0
+          Frame 2147230959 <FRAME>  32x32
+            Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+            Frame <FRAME>  14x14
+              Group <GROUP>  14x14
+                Vector <VECTOR>  14x14  fill=#000000
+          Frame 2147243381 <FRAME>  319x28  HORIZONTAL gap108 pad0/0/0/0
+            App Title & Presence Indicator <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+              Frame 2147243395 <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+                Privacy Policy <TEXT>  116x28  fill=#111827  "Privacy Policy"  Inter 18px w600 lh28 ls-0.44999998807907104  color=#111827
+      Frame 2147243437 <FRAME>  388x693  VERTICAL gap11 pad0/0/0/0
+        Frame 2147243423 <FRAME>  388x32  VERTICAL gap11 pad0/0/0/0
+          Frame 2147243421 <FRAME>  388x32  VERTICAL gap4 pad0/0/0/0
+            Contents <TEXT>  388x32  fill=#111827  "Contents"  Bree Serif 25px w400 lh31 ls-0.625  color=#111827
+        Body Paragraphs <FRAME>  388x213  VERTICAL gap15 pad0/0/0/0
+          Section - Article Intro Paragraph <FRAME>  388x213  VERTICAL gap0 pad0/0/0/0
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. <TEXT>  388x213  fill=#475569  "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."  Plus Jakarta Sans 14px w500 lh24 ls0.0  color=#475569
+        Body Paragraphs <FRAME>  388x426  VERTICAL gap15 pad0/0/0/0
+          Section - Article Intro Paragraph <FRAME>  388x426  VERTICAL gap0 pad0/0/0/0
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. <TEXT>  388x213  fill=#475569  "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."  Plus Jakarta Sans 14px w500 lh24 ls0.0  color=#475569
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. <TEXT>  388x213  fill=#475569  "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."  Plus Jakarta Sans 14px w500 lh24 ls0.0  color=#475569

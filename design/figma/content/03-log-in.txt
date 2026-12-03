@@ -1,0 +1,10 @@
+# Log In  (2049:6112)  440x956
+  @  28,164  91x15 #168DB3 w800 10px "WELCOME BACK"
+  @  28,185  376x36 #0A2540 w800 24px "Log in to TaxRelief"
+  @  28,250  76x19 #6C7278 w500 12px "Email Address"
+  @  42,284  207x21 #A2A2A2 w400 14px "Enter Your Email"
+  @  28,335  53x19 #6C7278 w500 12px "Password"
+  @  42,370  207x21 #1A1C1E w500 14px "*******"
+  @  28,411  376x20 #4255E2 w500 12px "Forgot password?"
+  @ 181,471  44x23 #FFFFFF w600 15px "Log In"
+  @  48,535  335x19 #000000 w400 14px "Don’t have an account? Register"

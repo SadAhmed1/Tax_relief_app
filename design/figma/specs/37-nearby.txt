@@ -1,0 +1,105 @@
+# nearby  (2151:7298)  430x955
+nearby <FRAME>  430x955  fill=#FFFFFF
+  map <RECTANGLE>  430x942  fill=IMAGE:FILL
+  🌝 Status Bar / iPhone X <FRAME>  428x38  HORIZONTAL gap284 pad10/15/10/15  fill=#FFFFFF
+    Time Style <FRAME>  54x18
+      ↳ Time <TEXT>  54x18  fill=#000000  "18:41"  SF Pro Display 15px w500 lh18 ls-0.30000001192092896  color=#000000
+    Frame 1 <FRAME>  67x11  HORIZONTAL gap5 pad0/0/0/0
+      Cellular_Connection <BOOLEAN_OPERATION>  17x11  fill=#000000
+        Cellular_Connection-path <VECTOR>  3x4  fill=#FFFFFF
+        Cellular_Connection-path <VECTOR>  3x6  fill=#FFFFFF
+        Cellular_Connection-path <VECTOR>  3x8  fill=#FFFFFF
+        Cellular_Connection-path <VECTOR>  3x11  fill=#FFFFFF
+      Wifi <BOOLEAN_OPERATION>  15x11  fill=#000000
+        Wifi-path <VECTOR>  15x5  fill=#FFFFFF
+        Wifi-path <VECTOR>  10x4  fill=#FFFFFF
+        Wifi-path <VECTOR>  5x3  fill=#FFFFFF
+      Battery <GROUP>  24x11  r[0,0,0,0]
+        Border <RECTANGLE>  22x11  op35%  r3  stroke=#000000 1.0
+        Cap <VECTOR>  1x4  op40%  fill=#000000
+        Capacity <RECTANGLE>  18x7  r1  fill=#000000
+  Frame 2147243134 <FRAME>  430x55  VERTICAL gap0 pad0/0/0/0  fill=#FFFFFF
+    TopNavigation <FRAME>  430x55  HORIZONTAL gap65 pad4/20/12/20  fill=#FFFFFFB2
+      Frame 2147243392 <FRAME>  390x39  VERTICAL gap0 pad0/0/0/0
+        Frame 2147243133 <FRAME>  390x39  HORIZONTAL gap65 pad0/0/0/0
+          back-button <FRAME>  39x39  r100  HORIZONTAL gap0 pad8/8/8/8  fill=#FFFFFF
+            icon-chevron-left <FRAME>  20x20  VERTICAL gap0 pad0/0/0/0
+              chevron-left <FRAME>  20x20
+                Vector <VECTOR>  5x10  stroke=#1C1917 2.0
+          Text <TEXT>  153x26  fill=#0F172A  "Nearby IRS Offices"  Liberation Sans 17px w600 lh26 ls0.0  color=#0F172A
+          Button - Share route:margin <FRAME>  24x28  VERTICAL gap0 pad4/0/4/4
+            Button - Share route → SVG <FRAME>  20x20
+              Vector <VECTOR>  15x17  fill=#334155
+  Frame 2147243395 <FRAME>  430x386  VERTICAL gap0 pad0/0/0/0
+    Route Options Section <FRAME>  430x312  VERTICAL gap10 pad12/16/8/16  fill=#FFFFFF
+      Frame 2147243434 <FRAME>  398x292  VERTICAL gap14 pad0/0/0/0
+        Heading 2 - Results Header Count <FRAME>  398x26  VERTICAL gap0 pad0/0/0/0
+          3 Results Near You <TEXT>  398x26  fill=#0F172A  "3 Results Near You"  Liberation Sans 17px w700 lh26 ls-0.42500001192092896  color=#0F172A
+        Card List Container <FRAME>  398x252  VERTICAL gap14 pad0/0/0/0
+          Article - OfficeCard1 <FRAME>  398x128  r16  HORIZONTAL gap0 pad12/12/12/12  fill=#FFFFFF  stroke=#E2E8F0E5 1.0  shadow=#0000000A blur10 y2
+            Left Thumbnail Image <FRAME>  80x80  r12  VERTICAL gap0 pad0/0/0/0  fill=#F1F5F9
+              IRS Taxpayer Assistance Center building <FRAME>  80x80  fill=IMAGE:STRETCH
+            Middle Information Column:margin <FRAME>  272x102
+              Middle Information Column <FRAME>  250x103  VERTICAL gap4 pad0/0/0/0
+                Heading 3 <FRAME>  250x39  VERTICAL gap0 pad0/0/0/0
+                  IRS Taxpayer Assistance Center <TEXT>  250x39  fill=#0F172A  "IRS Taxpayer Assistance / Center"  Liberation Sans 14px w700 lh19 ls0.0  color=#0F172A
+                Container <FRAME>  250x36  VERTICAL gap0 pad0/0/0/0
+                  1111 Constitution Ave NW, Washington, DC 20224 <TEXT>  250x36  fill=#64748B  "1111 Constitution Ave NW, / Washington, DC 20224"  Liberation Sans 12px w400 lh18 ls0.0  color=#64748B
+                Distance Meta Tag <FRAME>  250x20  HORIZONTAL gap0 pad2/0/0/0
+                  SVG:margin <FRAME>  18x14  VERTICAL gap0 pad0/4/0/0
+                    SVG <FRAME>  14x14  VERTICAL gap0 pad0/0/0/0
+                      SVG <FRAME>  14x14
+                        Vector <VECTOR>  10x12  fill=#06696D
+                  Container <FRAME>  34x18  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  34x18  fill=#06696D  "2.5 mi"  Liberation Sans 12px w600 lh18 ls0.0  color=#06696D
+            Right Chevron Indicator <FRAME>  20x20  VERTICAL gap0 pad0/0/0/0
+              SVG <FRAME>  20x20
+                Vector <VECTOR>  6x12  stroke=#CBD5E1 2.0833332538604736
+          Article - OfficeCard2 <FRAME>  398x109  r16  HORIZONTAL gap0 pad12/12/12/12  fill=#FFFFFF  stroke=#E2E8F0E5 1.0  shadow=#0000000A blur10 y2
+            Left Thumbnail Image <FRAME>  80x80  r12  VERTICAL gap0 pad0/0/0/0  fill=#F1F5F9
+              IRS Local Office Building <FRAME>  80x80  fill=IMAGE:STRETCH
+            Middle Information Column:margin <FRAME>  272x83
+              Middle Information Column <FRAME>  250x84  VERTICAL gap4 pad0/0/0/0
+                Heading 3 <FRAME>  250x20  VERTICAL gap0 pad0/0/0/0
+                  IRS Local Office <TEXT>  250x20  fill=#0F172A  "IRS Local Office"  Liberation Sans 14px w700 lh19 ls0.0  color=#0F172A
+                Container <FRAME>  250x36  VERTICAL gap0 pad0/0/0/0
+                  1200 Pennsylvania Ave NW, Washington, DC 20004 <TEXT>  250x36  fill=#64748B  "1200 Pennsylvania Ave NW, / Washington, DC 20004"  Liberation Sans 12px w400 lh18 ls0.0  color=#64748B
+                Distance Meta Tag <FRAME>  250x20  HORIZONTAL gap0 pad2/0/0/0
+                  SVG:margin <FRAME>  18x14  VERTICAL gap0 pad0/4/0/0
+                    SVG <FRAME>  14x14  VERTICAL gap0 pad0/0/0/0
+                      SVG <FRAME>  14x14
+                        Vector <VECTOR>  10x12  fill=#06696D
+                  Container <FRAME>  34x18  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  34x18  fill=#06696D  "3.8 mi"  Liberation Sans 12px w600 lh18 ls0.0  color=#06696D
+            Right Chevron Indicator <FRAME>  20x20  VERTICAL gap0 pad0/0/0/0
+              SVG <FRAME>  20x20
+                Vector <VECTOR>  6x12  stroke=#CBD5E1 2.0833332538604736
+    Section - Transport Mode Selector <FRAME>  430x74  VERTICAL gap10 pad10/16/12/16  fill=#FFFFFF
+      Button <FRAME>  398x52  r16  HORIZONTAL gap0 pad14/16/14/16  fill=#DCF4F5  stroke=#C1EAED 1.0  shadow=#0000000D blur2 y1
+        SVG - Map Fold Icon <FRAME>  20x20
+          Vector <VECTOR>  15x15  fill=#06696D
+        Margin <FRAME>  99x22
+          Container <FRAME>  91x23  VERTICAL gap0 pad0/0/0/0
+            Text <TEXT>  91x23  fill=#06696D  "View on Map"  Liberation Sans 15px w600 lh22 ls0.0  color=#06696D
+  User Current Location Pulse Pin <FRAME>  32x33  HORIZONTAL gap0 pad0/0/0/0
+    Frame 2147243135 <FRAME>  56x56
+      Overlay <RECTANGLE>  56x56  r9999  fill=#3B82F633
+    Overlay+Border <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#3B82F64D  stroke=#FFFFFF 2.0
+      Overlay+Shadow <RECTANGLE>  32x32  r9999  fill=#FFFFFF01  shadow=#0000001A blur4 y2  shadow=#0000001A blur6 y4
+      Background <RECTANGLE>  14x14  r9999  fill=#2563EB
+  Map Pin 2 (North Center) <FRAME>  32x33  VERTICAL gap0 pad0/0/0/0
+    Button <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#F56516  stroke=#FFFFFF 2.0
+      Button:shadow <RECTANGLE>  32x32  r9999  fill=#FFFFFF01  shadow=#0000001A blur6 y4  shadow=#0000001A blur15 y10
+      SVG <FRAME>  16x16
+        Vector <VECTOR>  13x14  fill=#FFFFFF
+  Map Pin 2 (North Center) <FRAME>  32x33  VERTICAL gap0 pad0/0/0/0
+    Button <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#F56516  stroke=#FFFFFF 2.0
+      Button:shadow <RECTANGLE>  32x32  r9999  fill=#FFFFFF01  shadow=#0000001A blur6 y4  shadow=#0000001A blur15 y10
+      SVG <FRAME>  16x16
+        Vector <VECTOR>  13x14  fill=#FFFFFF
+  Map Pin 2 (North Center) <FRAME>  32x33  VERTICAL gap0 pad0/0/0/0
+    Button <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#F56516  stroke=#FFFFFF 2.0
+      Button:shadow <RECTANGLE>  32x32  r9999  fill=#FFFFFF01  shadow=#0000001A blur6 y4  shadow=#0000001A blur15 y10
+      SVG <FRAME>  16x16
+        Vector <VECTOR>  13x14  fill=#FFFFFF
+  Map Pin 2 (North Center) <FRAME>  32x33  VERTICAL gap0 pad0/0/0/0

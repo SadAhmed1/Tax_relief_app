@@ -1,0 +1,262 @@
+# Homepage  (2049:5699)  440x1183
+Homepage <FRAME>  440x1183  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Frame 2147243446 <FRAME>  440x1111  VERTICAL gap7 pad0/0/0/0
+    Frame 2147243376 <FRAME>  440x1089  VERTICAL gap26 pad0/16/0/16
+      Frame 2147243372 <FRAME>  380x49  HORIZONTAL gap37 pad0/0/0/0
+        Container <FRAME>  284x49  HORIZONTAL gap5 pad0/0/0/0
+          Leon Fernandez Avatar <FRAME>  40x40  r9999  fill=IMAGE:STRETCH  stroke=#F1F5F9 1.0
+          Section - Welcome Text <FRAME>  350x49  VERTICAL gap1 pad0/0/0/0
+            Container <FRAME>  350x20
+              Text <TEXT>  89x20  fill=#6B7280  "Welcome back"  Plus Jakarta Sans 13px w500 lh20 ls-0.32499998807907104  color=#6B7280
+              Container <FRAME>  10x20  VERTICAL gap0 pad0/0/0/0
+                Text <TEXT>  10x20  fill=#6B7280  "🙌"  Liberation Sans 14px w500 lh20 ls-0.32499998807907104  color=#6B7280
+            Heading 1 <FRAME>  350x28  VERTICAL gap0 pad0/0/0/0
+              Hey, Shahzaib <TEXT>  350x28  fill=#111827  "Hey, Shahzaib"  Plus Jakarta Sans 22px w700 lh28 ls-0.550000011920929  color=#111827
+        Container <FRAME>  59x40  HORIZONTAL gap0 pad0/0/0/0
+          Button - Notifications <FRAME>  59x40  r9999  HORIZONTAL gap0 pad0/14/0/14  fill=#FFFFFFCC  stroke=#FFFFFF99 1.0  shadow=#0000000D blur2 y1
+            SVG <FRAME>  16x16
+              Vector <VECTOR>  11x12  stroke=#334155 1.3333333730697632
+            Margin <FRAME>  13x16  VERTICAL gap0 pad0/0/0/6
+              Container <FRAME>  7x16  VERTICAL gap0 pad0/0/0/0
+                Text <TEXT>  7x16  fill=#1E293B  "3"  Plus Jakarta Sans 12px w700 lh16 ls0.0  color=#1E293B
+      Article - Spending Card (Dark) <FRAME>  408x150  r26  VERTICAL gap0 pad14/14/14/14  fill=#031B23  shadow=#00000008 blur10 y2
+        Decorative subtle neon orb <RECTANGLE>  96x96  op80%  r9999  fill=GRADIENT_RADIAL(3)[#1570EF@0% #00D1FF@30% #0D121F@70%]
+        Frame 2147243369 <FRAME>  380x116  VERTICAL gap7 pad0/0/0/0
+          Container <FRAME>  380x46  HORIZONTAL gap0 pad0/0/0/0
+            Gemini_Generated_Image_ro71o1ro71o1ro71 1 <RECTANGLE>  62x46  fill=IMAGE:STRETCH
+          Frame 2147243367 <FRAME>  380x63  HORIZONTAL gap0 pad0/0/0/0
+            Frame 2147243379 <FRAME>  244x63  VERTICAL gap16 pad0/0/0/0
+              Margin <FRAME>  244x63  VERTICAL gap3 pad14/0/0/0
+                Container <FRAME>  244x70  VERTICAL gap4 pad4/0/0/0
+                  Frame 2147243380 <FRAME>  123x66  VERTICAL gap3 pad0/0/0/0
+                    Frame 2147243378 <FRAME>  123x42  VERTICAL gap5 pad0/0/0/0
+                      Free Trial Active <TEXT>  105x20  fill=#FFFFFF  "Free Trial Active"  Plus Jakarta Sans 15px w600 lh20 ls-0.5  color=#FFFFFF
+                      Enjoy Premium features <TEXT>  123x17  fill=#94A3B8  "Enjoy Premium features"  Plus Jakarta Sans 11px w400 lh16 ls0.0  color=#94A3B8
+                    Frame 2147243368 <FRAME>  117x21  HORIZONTAL gap5 pad0/0/0/0
+                      SVG <FRAME>  21x21
+                        Vector <VECTOR>  16x16  stroke=#9CA3AF 1.75
+                        Vector <VECTOR>  4x4  stroke=#9CA3AF 1.75
+                        Vector <VECTOR>  4x6  stroke=#9CA3AF 1.75
+                      23h 45m left <TEXT>  91x20  fill=#FFFFFF  "23h 45m left"  Plus Jakarta Sans 16px w600 lh20 ls-0.5  color=#FFFFFF
+            Transfer Button:margin <FRAME>  133x38  VERTICAL gap0 pad0/0/0/8
+              Transfer Button <FRAME>  113x38  r9999  HORIZONTAL gap0 pad10/12/10/12  fill=#FFFFFF
+                Container <FRAME>  74x18  VERTICAL gap0 pad0/0/0/0
+                  Upgrade Plan <TEXT>  74x18  fill=#231F20  "Upgrade Plan"  Plus Jakarta Sans 12px w400 lh18 ls-0.30000001192092896  color=#231F20
+      Frame 2147243377 <FRAME>  408x838  VERTICAL gap17 pad0/0/0/0
+        Frame 2147243366 <FRAME>  408x752  VERTICAL gap42 pad0/0/0/0
+          Frame 2147243365 <FRAME>  408x249  VERTICAL gap13 pad0/0/0/0
+            Section - HeroIntroduction <FRAME>  408x129  VERTICAL gap5 pad7/0/0/0
+              Container <FRAME>  408x17  VERTICAL gap0 pad0/0/0/0
+                WHAT'S ON YOUR MIND? <TEXT>  408x17  fill=#3E3E3E  "WHAT'S ON YOUR MIND?"  Nimbus Sans 11px w700 lh16 ls0.550000011920929  color=#3E3E3E
+              Heading 1 <FRAME>  408x71  VERTICAL gap0 pad0/0/1/0
+                Ask Your Tax Question <TEXT>  408x70  fill=#171717  "Ask Your  / Tax Question"  Plus Jakarta Sans 31px w600 lh35 ls-0.7749999761581421  color=#171717
+              Container <FRAME>  408x25  VERTICAL gap0 pad5/0/0/0
+                Get instant answer to your tax-related questions <TEXT>  408x20  fill=#737373  "Get instant answer to your tax-related questions"  Plus Jakarta Sans 14px w400 lh20 ls0.0  color=#737373
+            Frame 2147243359 <FRAME>  408x107  VERTICAL gap13 pad0/0/0/0
+              Section - Search & Prompt Input Bar <FRAME>  408x56  r9999  HORIZONTAL gap119 pad4/14/0/14  fill=#FFFFFF  stroke=#F3F4F6 1.0  shadow=#0000000D blur2 y1
+                Button - Left placeholder with plus button <FRAME>  129x21  HORIZONTAL gap8 pad0/0/0/0
+                  SVG <FRAME>  16x16
+                    Vector <VECTOR>  0x9  stroke=#111827 1.6666667461395264
+                    Vector <VECTOR>  9x0  stroke=#111827 1.6666667461395264
+                  Container <FRAME>  105x21  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  105x21  fill=#525252  "Ask for anything"  Plus Jakarta Sans 14px w400 lh21 ls0.0  color=#525252
+                Right Action Controls <FRAME>  72x32  HORIZONTAL gap8 pad0/0/0/0
+                  Button - Voice input <FRAME>  32x32  HORIZONTAL gap0 pad0/0/0/0
+                    SVG <FRAME>  20x20
+                      Vector <VECTOR>  5x11  stroke=#111827 1.6666666269302368
+                      Vector <VECTOR>  12x8  stroke=#111827 1.6666666269302368
+                      Vector <VECTOR>  0x2  stroke=#111827 1.6666666269302368
+                  Button - Send <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/8/0/10  fill=#111827  shadow=#0000000D blur2 y1
+                    SVG <FRAME>  14x14
+                      Vector <VECTOR>  12x10  fill=#FFFFFF
+              Row 1 <FRAME>  408x38  HORIZONTAL gap8 pad0/0/0/0
+                Frame 2147243385 <FRAME>  360x38  HORIZONTAL gap8 pad0/0/0/0
+                  Button <FRAME>  232x38  r9999  HORIZONTAL gap6 pad8/9/8/9  fill=#FFFFFFF2  stroke=#FFFFFF99 1.0  shadow=#00000005 blur3 y1  shadow=#00478F14 blur14 y4
+                    Container <FRAME>  209x20  VERTICAL gap0 pad0/0/0/0
+                      Frame 2147243358 <FRAME>  209x20  HORIZONTAL gap6 pad0/0/0/0
+                        Container <FRAME>  10x20  VERTICAL gap0 pad0/0/0/0
+                          Text <TEXT>  10x20  fill=#334155  "🔍"  Liberation Sans 13px w600 lh20 ls0.0  color=#334155
+                        How can I reduct my income tax? <TEXT>  193x18  fill=#334155  "How  can I reduct  my income tax?"  Plus Jakarta Sans 12px w600 lh18 ls0.0  color=#334155
+                  Button <FRAME>  120x38  r9999  HORIZONTAL gap6 pad8/6/8/6  fill=#FFFFFFF2  stroke=#FFFFFF99 1.0  shadow=#00000005 blur3 y1  shadow=#00478F14 blur14 y4
+                    Container <FRAME>  11x20  VERTICAL gap0 pad0/0/0/0
+                      Text <TEXT>  11x20  fill=#F59E0B  "✨"  FreeSans 13px w600 lh20 ls0.0  color=#F59E0B
+                    Container <FRAME>  89x18  VERTICAL gap0 pad0/0/0/0
+                      Tax deduction? <TEXT>  89x18  fill=#334155  "Tax deduction?"  Plus Jakarta Sans 12px w600 lh18 ls0.0  color=#334155
+                More Button <FRAME>  26x26  r6524  HORIZONTAL gap0 pad0/0/0/0  fill=#0F1015
+                  SVG <FRAME>  10x10
+                    Vector <VECTOR>  2x2  fill=#FFFFFF
+                    Vector <VECTOR>  2x2  fill=#FFFFFF
+                    Vector <VECTOR>  2x2  fill=#FFFFFF
+          Frame 2147243363 <FRAME>  408x461  VERTICAL gap22 pad0/0/0/0
+            Frame 2147243360 <FRAME>  408x157  VERTICAL gap12 pad0/0/0/0
+              Section Header <FRAME>  408x22  HORIZONTAL gap193 pad0/2/0/2
+                Heading 2 <FRAME>  120x22
+                  Recent activities <TEXT>  122x23  fill=#111827  "Recent activities"  Plus Jakarta Sans 15px w700 lh22 ls0.0  color=#111827
+                Button <FRAME>  39x18  VERTICAL gap0 pad0/0/0/0
+                  Text <TEXT>  39x18  fill=#6B7280  "See All"  Plus Jakarta Sans 12px w600 lh18 ls0.0  color=#6B7280
+              Frame 2147243356 <FRAME>  408x122  VERTICAL gap0 pad0/0/0/0
+                Reward Item 1: Nike <FRAME>  408x56  r16  VERTICAL gap0 pad12/14/10/14  fill=#FFFFFF
+                  Reward Item 1: Nike:shadow <RECTANGLE>  408x56  r22  fill=#FFFFFF01  shadow=#160C2D05 blur6 y2  shadow=#160C2D0A blur20 y4
+                  Container <FRAME>  380x34  HORIZONTAL gap26 pad0/0/0/0
+                    Left Info (Logo & Details) <FRAME>  174x34  HORIZONTAL gap0 pad0/0/0/0
+                      Icon Container <FRAME>  32x32  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFF  shadow=#0000000D blur2 y1
+                        SVG - Gemini Blue Sparkle Icon <FRAME>  20x20
+                          Vector <VECTOR>  17x17  fill=#3A9DBB
+                      Offer text details:margin <FRAME>  142x34
+                        Offer text details <FRAME>  215x35  VERTICAL gap1 pad0/0/0/0
+                          Container <FRAME>  215x17  VERTICAL gap0 pad0/0/1/0
+                            Income Tax Calculation <TEXT>  142x16  fill=#130E1D  "Income Tax Calculation"  Plus Jakarta Sans 12px w800 lh16 ls0.0  color=#130E1D
+                          Container <FRAME>  215x17  VERTICAL gap0 pad0/0/0/0
+                            Here’s how to calculate your income tax.. <TEXT>  215x17  fill=#9CA3AF  "Here’s how to calculate your income tax.."  Plus Jakarta Sans 11px w500 lh16 ls0.0  color=#9CA3AF
+                    26 minutes <TEXT>  206x17  fill=#6B7280  "26 minutes"  Plus Jakarta Sans 11px w400 lh16 ls0.0  color=#6B7280
+                Reward Item 2: New Balance:margin <FRAME>  408x66  VERTICAL gap0 pad10/0/0/0
+                  Reward Item 1: Nike <FRAME>  408x56  r16  VERTICAL gap0 pad12/14/10/14  fill=#FFFFFF
+                    Reward Item 1: Nike:shadow <RECTANGLE>  408x56  r22  fill=#FFFFFF01  shadow=#160C2D05 blur6 y2  shadow=#160C2D0A blur20 y4
+                    Container <FRAME>  380x34  HORIZONTAL gap26 pad0/0/0/0
+                      Left Info (Logo & Details) <FRAME>  174x34  HORIZONTAL gap0 pad0/0/0/0
+                        Icon Container <FRAME>  32x32  r12  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFF  shadow=#0000000D blur2 y1
+                          SVG - Gemini Blue Sparkle Icon <FRAME>  20x20
+                            Vector <VECTOR>  17x17  fill=#3A9DBB
+                        Offer text details:margin <FRAME>  142x34
+                          Offer text details <FRAME>  215x35  VERTICAL gap1 pad0/0/0/0
+                            Container <FRAME>  215x17  VERTICAL gap0 pad0/0/1/0
+                              Income Tax Calculation <TEXT>  142x16  fill=#130E1D  "Income Tax Calculation"  Plus Jakarta Sans 12px w800 lh16 ls0.0  color=#130E1D
+                            Container <FRAME>  215x17  VERTICAL gap0 pad0/0/0/0
+                              Here’s how to calculate your income tax.. <TEXT>  215x17  fill=#9CA3AF  "Here’s how to calculate your income tax.."  Plus Jakarta Sans 11px w500 lh16 ls0.0  color=#9CA3AF
+                      26 minutes <TEXT>  206x17  fill=#6B7280  "26 minutes"  Plus Jakarta Sans 11px w400 lh16 ls0.0  color=#6B7280
+            ForYouTodayNewsSection <FRAME>  408x282  VERTICAL gap10 pad3/0/0/0
+              Frame 2147243371 <FRAME>  408x279  VERTICAL gap16 pad0/0/0/0
+                Section Header <FRAME>  408x22  HORIZONTAL gap193 pad0/2/0/2
+                  Heading 2 <FRAME>  120x22
+                    Tax Resources <TEXT>  104x23  fill=#111827  "Tax Resources"  Plus Jakarta Sans 15px w700 lh22 ls0.0  color=#111827
+                  Button <FRAME>  39x18  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  39x18  fill=#6B7280  "See All"  Plus Jakarta Sans 12px w600 lh18 ls0.0  color=#6B7280
+                Frame 2147243370 <FRAME>  408x241  VERTICAL gap13 pad0/0/0/0
+                  Frame 2147243364 <FRAME>  472x33  HORIZONTAL gap0 pad0/0/0/0
+                    Button - Active Pill: All <FRAME>  46x31  r9999  VERTICAL gap0 pad6/16/6/16  fill=#231F20  shadow=#0000000D blur2 y1
+                      Text <TEXT>  14x19  fill=#FFFFFF  "All"  Plus Jakarta Sans 12px w600 lh19 ls-0.31200000643730164  color=#FFFFFF
+                    Button - Pill: Islamic Knowledge:margin <FRAME>  93x33  VERTICAL gap0 pad0/0/0/8
+                      Button - Pill: Islamic Knowledge <FRAME>  85x33  r9999  VERTICAL gap0 pad6/14/6/14  fill=#FFFFFF  stroke=#E5E5E5E5 1.0
+                        Tax Basic <TEXT>  55x19  fill=#525252  "Tax Basic"  Plus Jakarta Sans 12px w500 lh19 ls0.0  color=#525252
+                    Button - Pill: Youth Corner:margin <FRAME>  111x33  VERTICAL gap0 pad0/0/0/8
+                      Button - Pill: Youth Corner <FRAME>  103x33  r9999  VERTICAL gap0 pad6/14/6/14  fill=#FFFFFF  stroke=#E5E5E5E5 1.0
+                        Tax Planning <TEXT>  73x19  fill=#525252  "Tax Planning"  Plus Jakarta Sans 12px w500 lh19 ls0.0  color=#525252
+                    Button - Pill: Health & Wellness (partially cut off as in reference):margin <FRAME>  130x33  VERTICAL gap0 pad0/0/0/8
+                      Button - Pill: Health & Wellness (partially cut off as in reference) <FRAME>  122x33  r9999  VERTICAL gap0 pad6/14/6/14  fill=#FFFFFF  stroke=#E5E5E5E5 1.0
+                        Tax Deductions <TEXT>  92x19  fill=#525252  "Tax Deductions"  Plus Jakarta Sans 12px w500 lh19 ls0.0  color=#525252
+                    Button - Pill: Health & Wellness (partially cut off as in reference):margin <FRAME>  92x33  VERTICAL gap0 pad0/0/0/8
+                      Button - Pill: Health & Wellness (partially cut off as in reference) <FRAME>  84x33  r9999  VERTICAL gap0 pad6/14/6/14  fill=#FFFFFF  stroke=#E5E5E5E5 1.0
+                        Tax Filing <TEXT>  54x19  fill=#525252  "Tax Filing"  Plus Jakarta Sans 12px w500 lh19 ls0.0  color=#525252
+                  Vertical Article Cards <FRAME>  408x195  VERTICAL gap10 pad0/0/0/0
+                    Article Card 1 <FRAME>  408x92  r16  HORIZONTAL gap0 pad10/10/10/10  fill=#FFFFFF  stroke=#F5F5F5E5 1.0  shadow=#00000005 blur4 y1
+                      Background <FRAME>  66x66  r12  VERTICAL gap0 pad0/0/0/0  fill=#F5F5F5
+                        Person reading an open Islamic holy book <FRAME>  66x66  fill=IMAGE:STRETCH
+                      Margin <FRAME>  320x70  VERTICAL gap0 pad0/0/0/14
+                        Container <FRAME>  306x70  VERTICAL gap2 pad0/4/0/0
+                          Container <FRAME>  302x14  VERTICAL gap0 pad0/0/0/0
+                            Tax Basics <TEXT>  302x14  fill=#168DB3  "Tax Basics"  Plus Jakarta Sans 11px w500 lh14 ls0.0  color=#168DB3
+                          Heading 3 <FRAME>  302x34
+                            Top Tax Deductions You Should Know <TEXT>  120x35  fill=#171717  "Top Tax Deductions  / You Should Know"  Plus Jakarta Sans 12px w700 lh17 ls0.0  color=#171717
+                          Container <FRAME>  302x18  VERTICAL gap0 pad2/0/0/0
+                            Tax Deductions · 7 min read <TEXT>  302x16  fill=#A3A3A3  "Tax Deductions · 7 min read"  Plus Jakarta Sans 10px w400 lh16 ls0.0  color=#A3A3A3
+                    Article Card 3 <FRAME>  408x92  r16  HORIZONTAL gap0 pad10/10/10/10  fill=#FFFFFF  stroke=#F5F5F5E5 1.0  shadow=#00000005 blur4 y1
+                      Background <FRAME>  66x66  r12  VERTICAL gap0 pad0/0/0/0  fill=#F5F5F5
+                        Person reading an open Islamic holy book <FRAME>  66x66  fill=IMAGE:STRETCH
+                      Margin <FRAME>  320x70  VERTICAL gap0 pad0/0/0/14
+                        Container <FRAME>  306x70  VERTICAL gap2 pad0/4/0/0
+                          Container <FRAME>  302x14  VERTICAL gap0 pad0/0/0/0
+                            Tax Basics <TEXT>  302x14  fill=#168DB3  "Tax Basics"  Plus Jakarta Sans 11px w500 lh14 ls0.0  color=#168DB3
+                          Heading 3 <FRAME>  302x34
+                            Top Tax Deductions You Should Know <TEXT>  120x35  fill=#171717  "Top Tax Deductions  / You Should Know"  Plus Jakarta Sans 12px w700 lh17 ls0.0  color=#171717
+                          Container <FRAME>  302x18  VERTICAL gap0 pad2/0/0/0
+                            Tax Deductions · 7 min read <TEXT>  302x16  fill=#A3A3A3  "Tax Deductions · 7 min read"  Plus Jakarta Sans 10px w400 lh16 ls0.0  color=#A3A3A3
+        Footer - BottomNavigationBar <FRAME>  376x69  VERTICAL gap0 pad0/0/0/0  fill=#FFFFFF
+          Curved Navigation Background Container <FRAME>  376x69  r28  fill=#FFFFFF  stroke=#FAF5FF 1.0  shadow=#0000000D blur20 y-4
+            Frame 2147243445 <FRAME>  344x40  HORIZONTAL gap84 pad0/0/0/0
+              Frame 2147243443 <FRAME>  130x40  HORIZONTAL gap18 pad0/0/0/0
+                Button - Left Tab: Home (Active) <FRAME>  56x40  VERTICAL gap0 pad0/0/0/0
+                  vuesax/bold/home-2 <INSTANCE>  19x20
+                    vuesax/bold/home-2 <GROUP>  19x20
+                      home-2 <GROUP>  19x20
+                        Vector <VECTOR>  16x17  fill=#168DB3
+                        Vector <VECTOR>  19x20  op0%
+                  Margin <FRAME>  42x20  VERTICAL gap0 pad4/0/0/0
+                    Margin <FRAME>  42x16  VERTICAL gap0 pad0/0/0/6
+                      Container <FRAME>  36x16  VERTICAL gap0 pad0/0/0/0
+                        Text <TEXT>  36x16  fill=#168DB3  "Home"  Plus Jakarta Sans 12px w600 lh16 ls0.0  color=#168DB3
+                Button - Left Tab: Transaction <FRAME>  56x40  VERTICAL gap0 pad0/0/0/0
+                  uix:property-tax-bill <FRAME>  20x20
+                    Group <GROUP>  12x16
+                      Vector <VECTOR>  12x16  stroke=#A3A3A3 1.2000000476837158
+                      Vector <VECTOR>  8x10  stroke=#A3A3A3 1.2000000476837158
+                  Margin <FRAME>  75x20  VERTICAL gap0 pad4/0/0/0
+                    Margin <FRAME>  75x16  VERTICAL gap0 pad0/0/0/6
+                      Container <FRAME>  69x16  VERTICAL gap0 pad0/0/0/0
+                        Tax Services <TEXT>  69x16  fill=#A3A3A3  "Tax Services"  Plus Jakarta Sans 12px w400 lh16 ls0.0  color=#A3A3A3
+              Frame 2147243444 <FRAME>  130x40  HORIZONTAL gap18 pad0/0/0/0
+                Button - Left Tab: Transaction <FRAME>  56x40  VERTICAL gap0 pad0/0/0/0
+                  Iconly/Light/Document <INSTANCE>  19x20
+                    Document <GROUP>  13x15
+                      Stroke 1 <VECTOR>  6x1  stroke=#A3A3A3 1.5
+                      Stroke 2 <VECTOR>  6x1  stroke=#A3A3A3 1.5
+                      Stroke 3 <VECTOR>  2x1  stroke=#A3A3A3 1.5
+                      Stroke 4 <VECTOR>  13x15  stroke=#A3A3A3 1.5
+                  Margin <FRAME>  73x20  VERTICAL gap0 pad4/0/0/0
+                    Margin <FRAME>  73x16  VERTICAL gap0 pad0/0/0/6
+                      Container <FRAME>  67x16  VERTICAL gap0 pad0/0/0/0
+                        Documents <TEXT>  67x16  fill=#A3A3A3  "Documents"  Plus Jakarta Sans 12px w400 lh16 ls0.0  color=#A3A3A3
+                Button - Right Tab: Account <FRAME>  56x40  VERTICAL gap0 pad0/0/0/0
+                  vuesax/outline/user <INSTANCE>  19x20
+                    vuesax/outline/user <GROUP>  19x20
+                      user <GROUP>  19x20
+                        Vector <VECTOR>  9x10  fill=#AEAEAE
+                        Vector <VECTOR>  15x7  fill=#AEAEAE
+                        Vector <VECTOR>  19x20  op0%
+                  Margin <FRAME>  55x20  VERTICAL gap0 pad4/0/0/0
+                    Margin <FRAME>  55x16  VERTICAL gap0 pad0/0/0/6
+                      Container <FRAME>  49x16  VERTICAL gap0 pad0/0/0/0
+                        Account <TEXT>  49x16  fill=#A3A3A3  "Account"  Plus Jakarta Sans 12px w400 lh16 ls0.0  color=#A3A3A3
+            Center Floating Action Button (FAB) <FRAME>  52x52  HORIZONTAL gap0 pad0/0/0/0
+              Button - Add transaction <FRAME>  52x52  r10826  HORIZONTAL gap0 pad0/0/0/0  fill=#0D0E1A
+                Button - Add transaction:shadow <RECTANGLE>  52x52  r10826  fill=#FFFFFF01  shadow=#0D0E1A59 blur22 y9
+                Iconly/Light/Chat <INSTANCE>  23x24
+                  Chat <GROUP>  19x20
+                    Stroke 4 <VECTOR>  19x20  stroke=#FFFFFF 1.7950239181518555
+                    Stroke 11 <VECTOR>  1x1  stroke=#FFFFFF 2.3933651447296143
+                    Stroke 13 <VECTOR>  1x1  stroke=#FFFFFF 2.3933651447296143
+                    Stroke 15 <VECTOR>  1x1  stroke=#FFFFFF 2.3933651447296143
+    MenuBard <FRAME>  440x15  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424

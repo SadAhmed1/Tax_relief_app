@@ -1,0 +1,11 @@
+# send fax  (2151:9759)  440x929
+  @  92,70   91x28 #111827 w600 18px "Send a Fax"
+  @  97,353  130x20 #0F172A w700 14px "Select a Document"
+  @  97,373  162x18 #64748B w500 12px "Choose an IRS form or PDF file"
+  @  97,433  130x20 #0F172A w700 14px "Preview Document"
+  @  97,453  117x18 #64748B w500 12px "Review your document"
+  @  97,513  158x20 #0F172A w700 14px "Enter Recipient Details"
+  @  97,533  182x18 #64748B w500 12px "Add recipient name and fax number"
+  @  97,593  64x20 #0F172A w700 14px "Send Fax"
+  @  97,613  170x18 #64748B w500 12px "Track status and get confirmation"
+  @ 146,686  128x23 #FFFFFF w600 15px "Start Sending Fax"

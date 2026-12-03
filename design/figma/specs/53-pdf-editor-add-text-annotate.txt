@@ -1,0 +1,118 @@
+# PDF Editor – Add Text & Annotate  (2250:8710)  440x956
+PDF Editor – Add Text & Annotate <FRAME>  440x956  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Content <FRAME>  384x702  VERTICAL gap14 pad0/0/0/0
+    Frame 2147243413 <FRAME>  384x32  VERTICAL gap22 pad0/0/0/0
+      Frame 2147243389 <FRAME>  384x32  HORIZONTAL gap32 pad0/0/0/0
+        Frame 2147230959 <FRAME>  32x32
+          Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+          Frame <FRAME>  14x14
+            Group <GROUP>  14x14
+              Vector <VECTOR>  14x14  fill=#000000
+        Frame 2147243381 <FRAME>  319x28  HORIZONTAL gap108 pad0/0/0/0
+          App Title & Presence Indicator <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+            Frame 2147243395 <FRAME>  5x28  VERTICAL gap0 pad0/0/0/0
+              Edit PDF <TEXT>  71x28  fill=#111827  "Edit PDF"  Inter 18px w600 lh28 ls-0.44999998807907104  color=#111827
+    Page <FRAME>  384x560  r8  fill=#FFFFFF  shadow=#0F172A1F blur40 y16
+      Form 4868 <TEXT>  116x28  fill=#0F172A  "Form 4868"  Plus Jakarta Sans 22px w800 lh28 ls0.0  color=#0F172A
+      Application for Automatic Exte <TEXT>  330x13  fill=#475569  "Application for Automatic Extension of Time To File"  Plus Jakarta Sans 10px w400 lh13 ls0.0  color=#475569
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  180x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  180x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  180x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  180x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      line <FRAME>  336x7  r2  VERTICAL gap0 pad0/0/0/0  fill=#EEF2F6
+      Highlight <FRAME>  240x16  r3  VERTICAL gap0 pad0/0/0/0  fill=#FFD60A73
+      Text box (selected) <FRAME>  187x31  HORIZONTAL gap0 pad6/10/6/10  fill=#E6F8FC99  stroke=#168DB3 1.5
+        Keira Nkosi · SSN on file <TEXT>  164x16  fill=#0B5B75  "Keira Nkosi · Tax year 2026"  Plus Jakarta Sans 13px w600 lh16 ls0.0  color=#0B5B75
+      handle <FRAME>  8x8  r2  VERTICAL gap0 pad0/0/0/0  fill=#FFFFFF  stroke=#168DB3 1.5
+      handle <FRAME>  8x8  r2  VERTICAL gap0 pad0/0/0/0  fill=#FFFFFF  stroke=#168DB3 1.5
+      handle <FRAME>  8x8  r2  VERTICAL gap0 pad0/0/0/0  fill=#FFFFFF  stroke=#168DB3 1.5
+      handle <FRAME>  8x8  r2  VERTICAL gap0 pad0/0/0/0  fill=#FFFFFF  stroke=#168DB3 1.5
+      Signature <FRAME>  140x44
+        Vector <VECTOR>  104x19  stroke=#0B5B75 2.5
+      Signature <TEXT>  42x11  fill=#94A3B8  "Signature"  Plus Jakarta Sans 9px w400 lh11 ls0.0  color=#94A3B8
+    Toolbar <FRAME>  384x82  r22  HORIZONTAL gap0 pad10/8/10/8  fill=#FFFFFFF2  shadow=#0F172A0D blur24 y8
+      Tool/Text <FRAME>  56x62  VERTICAL gap4 pad0/0/0/0
+        i <FRAME>  44x44  r14  HORIZONTAL gap0 pad0/0/0/0  fill=#168DB3
+          icon/type <FRAME>  18x18
+            Vector <VECTOR>  12x2  stroke=#FFFFFF 1.5
+            Vector <VECTOR>  4x0  stroke=#FFFFFF 1.5
+            Vector <VECTOR>  0x12  stroke=#FFFFFF 1.5
+        Text <TEXT>  23x14  fill=#168DB3  "Text"  Plus Jakarta Sans 11px w600 lh14 ls0.0  color=#168DB3
+      Tool/Highlight <FRAME>  56x62  VERTICAL gap4 pad0/0/0/0
+        i <FRAME>  44x44  r14  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFF
+          icon/highlight <FRAME>  18x18
+            Vector <VECTOR>  9x7  stroke=#334155 1.5
+            Vector <VECTOR>  10x10  stroke=#334155 1.5
+        Highlight <TEXT>  48x14  fill=#475569  "Highlight"  Plus Jakarta Sans 11px w500 lh14 ls0.0  color=#475569
+      Tool/Sign <FRAME>  56x62  VERTICAL gap4 pad0/0/0/0
+        i <FRAME>  44x44  r14  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFF
+          icon/pen <FRAME>  18x18
+            Vector <VECTOR>  7x0  stroke=#334155 1.5
+            Vector <VECTOR>  13x13  stroke=#334155 1.5
+        Sign <TEXT>  24x14  fill=#475569  "Sign"  Plus Jakarta Sans 11px w500 lh14 ls0.0  color=#475569
+      Tool/Undo <FRAME>  56x62  VERTICAL gap4 pad0/0/0/0
+        i <FRAME>  44x44  r14  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFF
+          icon/undo <FRAME>  18x18
+            Vector <VECTOR>  14x14  stroke=#334155 1.5
+            Vector <VECTOR>  4x4  stroke=#334155 1.5
+        Undo <TEXT>  29x14  fill=#475569  "Undo"  Plus Jakarta Sans 11px w500 lh14 ls0.0  color=#475569
+      Tool/Share <FRAME>  56x62  VERTICAL gap4 pad0/0/0/0
+        i <FRAME>  44x44  r14  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFF
+          icon/share <FRAME>  18x18
+            Vector <VECTOR>  4x4  stroke=#334155 1.5
+            Vector <VECTOR>  4x4  stroke=#334155 1.5
+            Vector <VECTOR>  4x4  stroke=#334155 1.5
+            Vector <VECTOR>  5x3  stroke=#334155 1.5
+            Vector <VECTOR>  5x3  stroke=#334155 1.5
+        Share <TEXT>  31x14  fill=#475569  "Share"  Plus Jakarta Sans 11px w500 lh14 ls0.0  color=#475569
+  Button/Save copy <FRAME>  91x34  r999  HORIZONTAL gap8 pad0/14/0/14  fill=#18191E
+    Save copy <TEXT>  63x16  fill=#FFFFFF  "Save copy"  Plus Jakarta Sans 12px w600 lh16 ls0.0  color=#FFFFFF

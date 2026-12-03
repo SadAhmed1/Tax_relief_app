@@ -1,0 +1,11 @@
+# Add details  (2151:10403)  440x929
+  @  92,70   130x28 #111827 w600 18px "Add Fax Details"
+  @  28,121  388x16 #1E293B w600 12px "Recipient Name *"
+  @  45,158  354x16 #94A3B8 w400 14px "e.g. IRS Tax Center"
+  @  28,205  388x16 #1E293B w600 12px "Fax Number *"
+  @  45,242  354x16 #94A3B8 w400 14px "e.g. 1-855-215-1627"
+  @  51,310  3x11 #FFFFFF w700 11px "i"
+  @  75,303  274x39 #475569 w400 12px "Make sure the fax number is correct. You can add a / note (optional) if needed."
+  @  28,374  388x16 #1E293B w600 12px "Additional Note (Optional)"
+  @  45,413  354x20 #94A3B8 w400 14px "e.g. For tax return processing..."
+  @ 176,536  67x23 #FFFFFF w600 15px "Send FAX"

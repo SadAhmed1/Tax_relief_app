@@ -1,0 +1,12 @@
+# new chat  (2053:9228)  440x922
+  @  50,766  10x20 #334155 w600 13px "🔍"
+  @  66,767  193x18 #334155 w600 12px "How  can I reduct  my income tax?"
+  @ 287,766  11x20 #F59E0B w600 13px "✨"
+  @ 304,767  89x18 #334155 w600 12px "Tax deduction?"
+  @  42,817  66x17 #9CA3AF w400 11px "Ask anything "
+  @ 320,818  78x15 #FCD34D w500 10px "1 Credit/Message"
+  @  38,853  294x16 #6B7280 w400 14px "Type your question..."
+  @ 155,148  104x30 #000000 w600 20px "Hi, Kazuto!"
+  @ 266,149  15x28 #000000 w600 18px "✨"
+  @ 104,184  228x35 #000000 w700 23px "How can I assist you?"
+  @ 107,227  222x19 #979797 w500 12px "Your smart financial assistant is ready"

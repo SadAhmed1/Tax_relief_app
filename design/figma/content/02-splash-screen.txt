@@ -1,0 +1,5 @@
+# splash screen  (2049:5934)  440x956
+  @  33,487  372x74 #18191E w600 40px "Take a breath. / You're in a safe space."
+  @  29,581  352x81 #475569 w400 16px "TaxRelief AI guides your filing, discovers hidden / deductions, and keeps every document / organized and stress-free."
+  @ 164,708  85x23 #FFFFFF w600 15px "Get Started"
+  @ 143,770  152x16 #94A3B8 w600 12px "I already have an account"

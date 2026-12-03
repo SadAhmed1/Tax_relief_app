@@ -1,0 +1,108 @@
+# NEW · choose subscription – Annual tab  (2485:2643)  440x922
+NEW · choose subscription – Annual tab <FRAME>  440x922  fill=GRADIENT_LINEAR(3)[#084E65@20% #2AACC3@100%]
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#FFFFFF
+        Path <VECTOR>  3x7  fill=#FFFFFF
+        Path <VECTOR>  3x5  fill=#FFFFFF
+        Empty Bar <VECTOR>  3x11  fill=#FFFFFF
+        Path <VECTOR>  3x9  fill=#FFFFFF
+        Path <VECTOR>  3x7  fill=#FFFFFF
+        Path <VECTOR>  3x5  fill=#FFFFFF
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#FFFFFF
+        Path <VECTOR>  11x4  fill=#FFFFFF
+        Path <VECTOR>  16x5  fill=#FFFFFF
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#FFFFFF
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#FFFFFF
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#FFFFFF
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#FFFFFF
+  14 Footer <INSTANCE>  440x32
+    Home Bar <RECTANGLE>  138x5  r2  fill=#FFFFFF
+  Frame 2147243402 <FRAME>  408x448  VERTICAL gap21 pad0/0/0/0
+    Input <FRAME>  408x160  r24  VERTICAL gap20 pad24/24/24/24  fill=GRADIENT_LINEAR(3)[#053240@0% #0A4E63@100%]  stroke=GRADIENT_LINEAR(3)[#C9780E@0% #0057B5@100%] 1.0
+      Text <FRAME>  360x32  VERTICAL gap10 pad0/0/0/0
+        Frame 427321894 <FRAME>  360x32  HORIZONTAL gap10 pad0/0/0/0
+          Frame 427321889 <FRAME>  143x32  HORIZONTAL gap2 pad0/0/0/0
+            $0.00 <TEXT>  98x32  fill=#FFFFFF  "$0.00 "  Plus Jakarta Sans 32px w700 lh32 ls-0.64  color=#FFFFFF
+            / Monthly <TEXT>  43x13  fill=#FFFFFF  "/ Monthly"  Plus Jakarta Sans 10px w400 lh13 ls-0.2  color=#FFFFFF
+          Views / Images: Ratio <FRAME>  73x24  r29  HORIZONTAL gap3 pad5/9/5/9  fill=#FFCC0033
+            noto:fire <FRAME>  14x14
+              Vector <VECTOR>  10x13  fill=GRADIENT_RADIAL(3)[#FFCC00@31% #D17E02@66% #FFD83E@97%]
+              Vector <VECTOR>  5x9  fill=GRADIENT_RADIAL(3)[#FFF176@21% #FFF27D@33% #FFF48F@49% #FFF7AD@67% #FFF9C4@79% #FFF8BDCD@82% #FFF6AB87@86% #FFF38D35@91% #FFF17600@94%]
+            Monthly <TEXT>  38x13  fill=#FFCC00  "Monthly"  Inter 10px w400 lh13 ls-0.2  color=#FFCC00
+      Frame 427321867 <FRAME>  360x20  HORIZONTAL gap12 pad0/0/0/0
+        Frame 427321890 <FRAME>  95x20  HORIZONTAL gap8 pad0/0/0/0
+          Views / Images: Ratio <FRAME>  20x20  r29  fill=#FFCC0033
+            charm:tick-double <FRAME>  10x10
+              Vector <VECTOR>  8x4  stroke=#FFCC00 1.0
+          250 AI Chat <TEXT>  67x20  fill=#FFFFFF  "250 AI Chat"  Plus Jakarta Sans 12px w400 lh20 ls0.0  color=#FFFFFF
+      Frame 427321868 <FRAME>  360x20  HORIZONTAL gap12 pad0/0/0/0
+        Frame 427321890 <FRAME>  174x20  HORIZONTAL gap8 pad0/0/0/0
+          Views / Images: Ratio <FRAME>  20x20  r29  fill=#FFCC0033
+            charm:tick-double <FRAME>  10x10
+              Vector <VECTOR>  8x4  stroke=#FFCC00 1.0
+          Access to Free Resources <TEXT>  146x20  fill=#FFFFFF  "Access to Free Resources"  Plus Jakarta Sans 12px w400 lh20 ls0.0  color=#FFFFFF
+    Input <FRAME>  408x200  r24  VERTICAL gap20 pad24/24/24/24  fill=#042029  stroke=GRADIENT_LINEAR(3)[#C9780E@0% #0057B5@100%] 1.0
+      Text <FRAME>  360x32  VERTICAL gap10 pad0/0/0/0
+        Frame 427321894 <FRAME>  360x32  HORIZONTAL gap10 pad0/0/0/0
+          Frame 427321889 <FRAME>  154x32  HORIZONTAL gap2 pad0/0/0/0
+            $149.99 <TEXT>  119x32  fill=#FFFFFF  "$149.99 "  Plus Jakarta Sans 32px w700 lh32 ls-0.64  color=#FFFFFF
+            / Yearly <TEXT>  33x13  fill=#FFFFFF  "/ Yearly"  Plus Jakarta Sans 10px w400 lh13 ls-0.2  color=#FFFFFF
+          Views / Images: Ratio <FRAME>  67x24  r29  HORIZONTAL gap3 pad5/9/5/9  fill=#FFCC0033
+            noto:fire <FRAME>  14x14
+              Vector <VECTOR>  10x13  fill=GRADIENT_RADIAL(3)[#FFCC00@31% #D17E02@66% #FFD83E@97%]
+              Vector <VECTOR>  5x9  fill=GRADIENT_RADIAL(3)[#FFF176@21% #FFF27D@33% #FFF48F@49% #FFF7AD@67% #FFF9C4@79% #FFF8BDCD@82% #FFF6AB87@86% #FFF38D35@91% #FFF17600@94%]
+            Annual <TEXT>  32x13  fill=#FFCC00  "Annual"  Inter 10px w400 lh13 ls-0.2  color=#FFCC00
+      Frame 427321867 <FRAME>  360x20  HORIZONTAL gap12 pad0/0/0/0
+        Frame 427321890 <FRAME>  125x20  HORIZONTAL gap8 pad0/0/0/0
+          Views / Images: Ratio <FRAME>  20x20  r29  fill=#FFCC0033
+            charm:tick-double <FRAME>  10x10
+              Vector <VECTOR>  8x4  stroke=#FFCC00 1.0
+          Unlimited AI Chat <TEXT>  97x20  fill=#FFFFFF  "Unlimited AI Chat"  Plus Jakarta Sans 12px w400 lh20 ls0.0  color=#FFFFFF
+      Frame 427321868 <FRAME>  360x20  HORIZONTAL gap12 pad0/0/0/0
+        Frame 427321890 <FRAME>  199x20  HORIZONTAL gap8 pad0/0/0/0
+          Views / Images: Ratio <FRAME>  20x20  r29  fill=#FFCC0033
+            charm:tick-double <FRAME>  10x10
+              Vector <VECTOR>  8x4  stroke=#FFCC00 1.0
+          Access to Premium Resources <TEXT>  171x20  fill=#FFFFFF  "Access to Premium Resources"  Plus Jakarta Sans 12px w400 lh20 ls0.0  color=#FFFFFF
+      Frame 427321867 <FRAME>  360x20  HORIZONTAL gap12 pad0/0/0/0
+        Frame 427321890 <FRAME>  203x20  HORIZONTAL gap8 pad0/0/0/0
+          Views / Images: Ratio <FRAME>  20x20  r29  fill=#FFCC0033
+            charm:tick-double <FRAME>  10x10
+              Vector <VECTOR>  8x4  stroke=#FFCC00 1.0
+          Priority Support · 2 months free <TEXT>  175x20  fill=#FFFFFF  "Priority Support · 2 months free"  Plus Jakarta Sans 12px w400 lh20 ls0.0  color=#FFFFFF
+    Frame 2147243401 <FRAME>  408x46  VERTICAL gap-1 pad0/0/0/0
+      Another Step login <FRAME>  408x46  r36  HORIZONTAL gap10 pad10/24/10/24  fill=#FFFFFF
+        Subscribe Now <TEXT>  103x20  fill=#000000  "Subscribe Now"  Poppins 14px w500 lh20 ls-0.14  color=#000000
+  Frame 2147243403 <FRAME>  408x260  VERTICAL gap0 pad0/0/0/0
+    Frame 2147230960 <FRAME>  380x32  HORIZONTAL gap20 pad0/0/0/0
+      Frame 2147230959 <FRAME>  32x32
+        Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+        Frame <FRAME>  14x14
+          Group <GROUP>  14x14
+            Vector <VECTOR>  14x14  fill=#000000
+    Frame 2147243400 <FRAME>  408x228  VERTICAL gap5 pad0/0/0/0
+      Gemini_Generated_Image_ro71o1ro71o1ro71 2 <RECTANGLE>  131x97  fill=IMAGE:STRETCH
+      Text <FRAME>  408x126  VERTICAL gap10 pad0/0/0/0
+        Choose Subscription <TEXT>  278x76  fill=#FFFFFF  "Choose Subscription"  Plus Jakarta Sans 32px w700 lh38 ls0.0  color=#FFFFFF
+        Save 17% with the annual plan <TEXT>  278x20  fill=#E8E8E8  "Save 17% with the annual plan"  Plus Jakarta Sans 14px w400 lh20 ls-0.14  color=#E8E8E8
+        Frame 2147243399 <FRAME>  220x32  HORIZONTAL gap0 pad0/0/0/0
+          Button - Active Filter: All <FRAME>  110x32  r9999  VERTICAL gap0 pad6/16/6/16  fill=#F3F6F8  shadow=#0000000D blur2 y1
+            Monthly Plan <TEXT>  78x20  fill=#4B5563  "Monthly Plan"  Plus Jakarta Sans 13px w400 lh20 ls0.0  color=#4B5563
+          Button - Filter: Today:margin <FRAME>  110x32  VERTICAL gap0 pad0/0/0/8
+            Button - Filter: Today <FRAME>  102x32  r9999  VERTICAL gap0 pad6/16/6/16  fill=#1F2025
+              Annual Plan <TEXT>  70x20  fill=#FFFFFF  "Annual Plan"  Plus Jakarta Sans 13px w400 lh20 ls0.0  color=#FFFFFF

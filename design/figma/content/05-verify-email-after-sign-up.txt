@@ -1,0 +1,11 @@
+# Verify Email (after sign-up)  (2250:6793)  440x956
+  @  92,70   139x28 #111827 w600 18px "Verify your email"
+  @ 126,260  188x28 #111827 w800 22px "Check your inbox"
+  @  55,304  330x42 #475569 w400 14px "We sent a 6-digit code to keira@example.com. Enter it below to activate your account."
+  @  48,380  15x28 #0F172A w700 22px "4"
+  @ 114,380  14x28 #0F172A w700 22px "8"
+  @ 180,380  14x28 #0F172A w700 22px "2"
+  @ 128,442  78x16 #64748B w400 13px "Didn’t get it?"
+  @ 210,442  103x16 #0F172A w700 13px "Resend in 00:34"
+  @ 168,519  79x18 #FFFFFF w600 14px "Verify Email"
+  @ 146,572  148x16 #168DB3 w600 13px "Wrong email? Change it"

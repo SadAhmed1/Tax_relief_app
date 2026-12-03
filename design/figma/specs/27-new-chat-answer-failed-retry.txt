@@ -1,0 +1,159 @@
+# NEW · Chat – Answer failed (retry)  (2485:2496)  440x922
+NEW · Chat – Answer failed (retry) <FRAME>  440x922  fill=IMAGE:STRETCH | GRADIENT_LINEAR(3)[#FFFFFF8C@0% #FFFFFF@100%]
+  Ethereal Background <RECTANGLE>  438x956
+  Frame 2147243382 <FRAME>  440x117  VERTICAL gap0 pad0/0/0/0
+    Frame 2147243386 <FRAME>  398x83  VERTICAL gap10 pad0/0/0/0
+      Outer dark floating container <FRAME>  398x83  r26  VERTICAL gap6 pad8/8/8/16  fill=#181A1F  stroke=#FFFFFF1A 1.0  shadow=#00000047 blur30 y8
+        Top metadata / rate row <FRAME>  372x21  HORIZONTAL gap51 pad2/4/0/4
+          Container <FRAME>  66x17  VERTICAL gap0 pad0/0/0/0
+            Ask anything <TEXT>  66x17  fill=#9CA3AF  "Ask anything "  Plus Jakarta Sans 11px w400 lh16 ls0.0  color=#9CA3AF
+          Background <FRAME>  110x19  r9999  HORIZONTAL gap6 pad2/8/2/8  fill=#252830
+            Overlay <RECTANGLE>  10x10  r3  fill=#FBBF24E5
+            Container <FRAME>  78x15  VERTICAL gap0 pad0/0/0/0
+              Text <TEXT>  78x15  fill=#FCD34D  "1 Credit/Message"  Liberation Sans 10px w500 lh15 ls0.0  color=#FCD34D
+        Input controls row:margin <FRAME>  372x38  VERTICAL gap0 pad2/0/0/0
+          Input controls row <FRAME>  372x36  HORIZONTAL gap8 pad0/0/0/0
+            Text Input Field <FRAME>  294x36  VERTICAL gap0 pad10/0/10/0
+              Container <FRAME>  294x16  VERTICAL gap0 pad0/0/0/0
+                Type your question... <TEXT>  294x16  fill=#6B7280  "Type your question..."  Liberation Sans 14px w400 lh16 ls0.0  color=#6B7280
+            Action Buttons: Mic and Send <FRAME>  70x32  HORIZONTAL gap6 pad0/0/0/0
+              Button - Microphone <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#262930
+                SVG <FRAME>  16x16
+                  Vector <VECTOR>  4x9  stroke=#D1D5DB 1.3333333730697632
+                  Vector <VECTOR>  9x6  stroke=#D1D5DB 1.3333333730697632
+                  Vector <VECTOR>  0x3  stroke=#D1D5DB 1.3333333730697632
+                  Vector <VECTOR>  5x0  stroke=#D1D5DB 1.3333333730697632
+              Button - Send prompt <FRAME>  32x32  r9999  HORIZONTAL gap0 pad0/7/0/9  fill=#FFFFFF  shadow=#0000000D blur2 y1
+                SVG <FRAME>  16x16
+                  Vector <VECTOR>  14x12  fill=#0F172A
+    MenuBard <FRAME>  440x34  VERTICAL gap0 pad0/0/0/0  shadow=#8787874D blur25 y0
+      Home Indicator <FRAME>  440x34
+        rectangle <VECTOR>  148x5  r100  fill=#242424
+  Ellipse 7203 <ELLIPSE>  439x432  fill=#39D1EC
+  2 <FRAME>  440x50
+    Status Icons <FRAME>  78x16  HORIZONTAL gap5 pad0/0/0/0
+      Network Signal / Dark <INSTANCE>  23x16
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+        Path <VECTOR>  3x9  fill=#000000
+        Path <VECTOR>  3x7  fill=#000000
+        Path <VECTOR>  3x5  fill=#000000
+        Empty Bar <VECTOR>  3x11  fill=#000000
+      WiFi Signal / Dark <INSTANCE>  18x16
+        Path <VECTOR>  5x3  fill=#000000
+        Path <VECTOR>  11x4  fill=#000000
+        Path <VECTOR>  16x5  fill=#000000
+      Battery / Dark <INSTANCE>  28x14
+        􀋦 <VECTOR>  9x14  fill=#FFFFFF
+        Subtract <VECTOR>  26x14  fill=#EBEBF54D
+        Rectangle 23 <VECTOR>  1x5  r[0,0,0,0]  fill=#000000
+        Battery <GROUP>  21x9
+          100 <VECTOR>  21x9  fill=#34C759
+          50 <VECTOR>  10x9  fill=#34C759
+          10 <VECTOR>  3x9  fill=#FFD60A
+        Rectangle 21 (Stroke) <VECTOR>  26x14  fill=#000000
+        Rectangle 20 <RECTANGLE>  21x9  r1  fill=#000000
+    Indicator <INSTANCE>  7x7
+      Indicator <ELLIPSE>  7x7  fill=#34C759
+    Time / Dark <INSTANCE>  61x24  r23
+      9:41 <FRAME>  37x17
+        9:41 <VECTOR>  32x13  fill=#000000
+  Frame 2147243393 <FRAME>  382x625  VERTICAL gap16 pad0/0/0/0
+    Frame 2147243392 <FRAME>  382x605  VERTICAL gap16 pad0/0/0/0
+      AI Assistant Response (Left Aligned with Mini Orb Avatar) <FRAME>  382x350  HORIZONTAL gap0 pad0/8/0/0
+        Floating Micro Iridescent Orb Avatar:margin <FRAME>  24x28  VERTICAL gap0 pad4/0/0/0
+          Floating Micro Iridescent Orb Avatar <FRAME>  24x24  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=GRADIENT_RADIAL(3)[#FFFFFF@0% #C4B5FD@35% #818CF8@60% #C084FC@100%]  shadow=#A78BFAA6 blur16 y0
+            Overlay+Blur <RECTANGLE>  6x6  r9999  fill=#FFFFFFCC
+            Gradient <RECTANGLE>  8x8  r4  fill=GRADIENT_RADIAL(3)[#FFFFFFE5@0% #FFFFFF00@80%]
+        AI Message Container & Rich Visual:margin <FRAME>  350x350  VERTICAL gap0 pad0/0/0/10
+          AI Message Container & Rich Visual <FRAME>  340x350  r16  VERTICAL gap12 pad13/14/14/14  fill=#FFFFFFD9  stroke=#FFFFFFE5 1.0  shadow=#9370DB1F blur32 y8
+            Textual Explanation <FRAME>  310x127  VERTICAL gap0 pad0/0/0/0
+              Tax deductions directly reduce your Adjusted Gross Income (AGI). If you make $85,000 and claim the $14,600 standard deduction, your taxable base drops to $70,400, saving you thousands in higher tax brackets. <TEXT>  310x127  fill=#3F3F46  "Tax deductions directly reduce your / Adjusted Gross Income (AGI). If you make / $85,000 and claim the $14,600 standard / deduction, your taxable base drops to / $70,400, saving you thousands in higher tax / brackets."  Plus Jakarta Sans 13px w400 lh21 ls0.0  color=#3F3F46
+            Embedded Rich Visual Card (Isometric Deduction & Bracket Graphic) <FRAME>  310x150  r12  VERTICAL gap8 pad14/14/14/14  fill=GRADIENT_LINEAR(3)[#0B5B75@0% #168DB3@50% #23819E@100%]
+              Subtle Cyber-grid / Iridescent Line Overlays <RECTANGLE>  310x150  op20%  fill=GRADIENT_RADIAL(3)[#C4B5FD@12% #C4B5FD00@12%]
+              Container <FRAME>  282x33  HORIZONTAL gap0 pad0/0/0/0
+                Container <FRAME>  155x33  HORIZONTAL gap0 pad0/0/0/0
+                  Background <RECTANGLE>  8x8  r9999  fill=#34D399
+                  Margin <FRAME>  148x33
+                    Text <TEXT>  111x33  fill=#E9D5FF  "2024 TAX BRACKET / FLOW"  Plus Jakarta Sans 11px w600 lh16 ls0.550000011920929  color=#E9D5FF
+              3D Geometric Card Breakdown <FRAME>  282x57  HORIZONTAL gap8 pad0/0/0/0
+                Gross Income Tile <FRAME>  137x57  r8  VERTICAL gap0 pad8/8/8/8  fill=#00000040  stroke=#C084FC33 1.0
+                  Container <FRAME>  119x15  VERTICAL gap0 pad0/0/0/0
+                    Total Gross <TEXT>  119x15  fill=#E9D5FF  "Total Gross"  Plus Jakarta Sans 10px w400 lh15 ls0.0  color=#E9D5FF
+                  Container <FRAME>  119x24  VERTICAL gap0 pad0/0/0/0
+                    $85,000 <TEXT>  119x24  fill=#FFFFFF  "$85,000"  Plus Jakarta Sans 16px w700 lh24 ls-0.4000000059604645  color=#FFFFFF
+                Taxable Income Tile (Post Standard Deduction) <FRAME>  137x55  r8  VERTICAL gap0 pad8/8/8/8  fill=#00478F14
+                  Container <FRAME>  121x15  VERTICAL gap0 pad0/0/0/0
+                    Taxable Income <TEXT>  121x15  fill=#6EE7B7  "Taxable Income"  Plus Jakarta Sans 10px w500 lh15 ls0.0  color=#6EE7B7
+                  Container <FRAME>  121x24  VERTICAL gap0 pad0/0/0/0
+                    $70,400 <TEXT>  121x24  fill=#FFFFFF  "$70,400"  Plus Jakarta Sans 16px w700 lh24 ls-0.4000000059604645  color=#FFFFFF
+              Deduction Progress Visualizer <FRAME>  282x16  VERTICAL gap4 pad0/0/0/0
+                Container <FRAME>  282x16  HORIZONTAL gap52 pad0/0/0/0
+                  Container <FRAME>  141x16  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  141x16  fill=#E9D5FF  "Standard Deduction applied"  Plus Jakarta Sans 10px w400 lh16 ls0.0  color=#E9D5FF
+                  Container <FRAME>  49x16  VERTICAL gap0 pad0/0/0/0
+                    Text <TEXT>  49x16  fill=#FFFFFF  "-$14,600"  Plus Jakarta Sans 10px w700 lh16 ls0.0  color=#FFFFFF
+            Action Toolbar underneath AI response <FRAME>  310x20  HORIZONTAL gap0 pad4/0/0/0
+              Button - Copy Icon <FRAME>  16x16  VERTICAL gap0 pad0/0/0/0
+                SVG <FRAME>  16x16
+                  Vector <VECTOR>  11x11  stroke=#A1A1AA 1.2000000476837158
+              Button - Thumbs Up:margin <FRAME>  30x16  VERTICAL gap0 pad0/0/0/14
+                Button - Thumbs Up → SVG <FRAME>  16x16
+                  Vector <VECTOR>  13x13  stroke=#A1A1AA 1.2000000476837158
+              Button - Thumbs Down:margin <FRAME>  30x16  VERTICAL gap0 pad0/0/0/14
+                Button - Thumbs Down → SVG <FRAME>  16x16
+                  Vector <VECTOR>  13x13  stroke=#A1A1AA 1.2000000476837158
+              Button - Audio Speaker Read-Aloud:margin <FRAME>  30x16  VERTICAL gap0 pad0/0/0/14
+                Button - Audio Speaker Read-Aloud → SVG <FRAME>  16x16
+                  Vector <VECTOR>  13x9  stroke=#A1A1AA 1.2000000476837158
+      User Query 2 (Right Aligned) <FRAME>  382x86  VERTICAL gap0 pad4/0/0/48
+        Background <FRAME>  310x61  r16  VERTICAL gap0 pad11/18/12/16  fill=GRADIENT_LINEAR(3)[#39D1EC@0% #168DB3@100%]
+          Overlay+Shadow <RECTANGLE>  310x61  r16  fill=#FFFFFF01
+          Text <TEXT>  212x38  fill=#FFFFFFF2  "Give me a real-world example for / mileage write-offs."  Plus Jakarta Sans 14px w500 lh19 ls0.0  color=#FFFFFFF2
+        Timestamp & Double Checkmarks:margin <FRAME>  62x20  VERTICAL gap0 pad4/4/0/0
+          Timestamp & Double Checkmarks <FRAME>  58x16  HORIZONTAL gap0 pad0/0/0/0
+            Container <FRAME>  40x16
+              Text <TEXT>  40x17  fill=#A1A1AA  "9:41 AM"  Plus Jakarta Sans 11px w500 lh16 ls0.0  color=#A1A1AA
+            SVG:margin <FRAME>  18x14  VERTICAL gap0 pad0/0/0/4
+              SVG <FRAME>  14x14  VERTICAL gap0 pad0/0/0/0
+                SVG <FRAME>  14x14
+                  Vector <VECTOR>  10x7  fill=#168DB3
+      AI error <FRAME>  382x137  HORIZONTAL gap10 pad0/0/0/0
+        AI avatar <ELLIPSE>  24x24  fill=GRADIENT_LINEAR(3)[#BFB2FF@0% #665CE5@100%]
+        Error bubble <FRAME>  348x137  r18  VERTICAL gap10 pad14/16/14/16  fill=#FEF2F2  stroke=#FECACA 1.0
+          h <FRAME>  314x17  HORIZONTAL gap8 pad0/0/0/0
+            icon/alert <FRAME>  16x16
+              Vector <VECTOR>  13x12  stroke=#EF4444 1.7999999523162842
+              Vector <VECTOR>  0x3  stroke=#EF4444 1.7999999523162842
+              Vector <VECTOR>  0x0  stroke=#EF4444 1.7999999523162842
+            Couldn’t get an answer <TEXT>  290x17  fill=#B91C1C  "Couldn’t get an answer"  Plus Jakarta Sans 14px w600 lh17 ls0.0  color=#B91C1C
+          Something went wrong on our side. Your credit was not used. <TEXT>  314x36  fill=#7F1D1D  "Something went wrong on our side. Your credit was not used."  Plus Jakarta Sans 12px w400 lh18 ls0.0  color=#7F1D1D
+          Retry <FRAME>  103x34  r999  HORIZONTAL gap6 pad8/14/8/14  fill=#FFFFFF  stroke=#FECACA 1.0
+            icon/refresh <FRAME>  14x14
+              Vector <VECTOR>  10x5  stroke=#B91C1C 1.7999999523162842
+              Vector <VECTOR>  3x3  stroke=#B91C1C 1.7999999523162842
+              Vector <VECTOR>  10x5  stroke=#B91C1C 1.7999999523162842
+              Vector <VECTOR>  3x3  stroke=#B91C1C 1.7999999523162842
+            Try again <TEXT>  53x16  fill=#B91C1C  "Try again"  Plus Jakarta Sans 12px w600 lh16 ls0.0  color=#B91C1C
+  Frame 2147243389 <FRAME>  385x41  HORIZONTAL gap32 pad0/0/0/0
+    Frame 2147230959 <FRAME>  32x32
+      Ellipse 7154 <ELLIPSE>  32x32  fill=#FFFFFF  shadow=#D8D8D840 blur4 y4
+      Frame <FRAME>  14x14
+        Group <GROUP>  14x14
+          Vector <VECTOR>  14x14  fill=#000000
+    Frame 2147243381 <FRAME>  319x41  HORIZONTAL gap108 pad0/0/0/0
+      App Title & Presence Indicator <FRAME>  5x41  VERTICAL gap0 pad0/0/0/0
+        Frame 2147243395 <FRAME>  5x41  VERTICAL gap0 pad0/0/0/0
+          image0-3 (1) 2 <RECTANGLE>  123x41  fill=IMAGE:STRETCH
+      Frame 2147243387 <FRAME>  206x36  HORIZONTAL gap-3 pad0/0/0/0
+        Frame 2147243388 <FRAME>  80x36  HORIZONTAL gap8 pad0/0/0/0
+          Button - Close <FRAME>  36x36  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFF
+            Button - More Options → SVG <FRAME>  22x22
+              Vector <VECTOR>  13x13  stroke=#64748B 1.2000000476837158
+              Vector <VECTOR>  0x11  stroke=#64748B 1.2000000476837158
+          Button - New Conversation <FRAME>  36x36  r9999  HORIZONTAL gap0 pad0/0/0/0  fill=#FFFFFF  stroke=#FFFFFFCC 1.0  shadow=#0000000D blur2 y1
+            SVG <FRAME>  16x16
+              Vector <VECTOR>  12x12  stroke=#64748B 1.4666666984558105
+              Vector <VECTOR>  5x5  stroke=#64748B 1.4666666984558105
