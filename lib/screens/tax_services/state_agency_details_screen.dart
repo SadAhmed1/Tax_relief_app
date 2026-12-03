@@ -5,7 +5,7 @@ import '../../core/external_launcher.dart';
 import '../../widgets/common_widgets.dart';
 import '../ai_chat/ai_chat_widgets.dart';
 import 'components/state_agency_parts.dart';
-import 'state_agency_screens_controller.dart';
+import 'state_agency_details_screen_controller.dart';
 
 class StateAgencyDetailsScreen extends StatelessWidget {
   final String state;
@@ -14,16 +14,12 @@ class StateAgencyDetailsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final ctrl = Get.isRegistered<StateAgencySelectScreenController>()
-        ? Get.find<StateAgencySelectScreenController>()
-        : null;
-    final info = ctrl?.states.firstWhere(
-          (s) => s.name == state,
-          orElse: () => StateAgencySelectScreenController.lookup(state),
-        ) ??
-        StateAgencySelectScreenController.lookup(state);
-
-    return Scaffold(
+    return GetBuilder<StateAgencyDetailsController>(
+      tag: state,
+      init: StateAgencyDetailsController(state),
+      builder: (c) {
+        final info = c.info;
+        return Scaffold(
       body: SkyGradientBackground(
         child: SafeArea(
           child: ListView(
@@ -190,6 +186,8 @@ class StateAgencyDetailsScreen extends StatelessWidget {
           ),
         ),
       ),
+    );
+      },
     );
   }
 }

@@ -33,8 +33,12 @@ class AddFaxDetailsScreenController extends GetxController {
       showInfoSnack(context, 'Please enter recipient name and fax number.');
       return;
     }
+    final normalized = _normalizeFax(fax);
     if (!SessionController.to.isLoggedIn || documentId.startsWith('demo-')) {
-      Get.toNamed(AppRoutes.sendingFax);
+      Get.toNamed(AppRoutes.sendingFax, arguments: {
+        'recipient': recipient,
+        'faxNumber': normalized,
+      });
       return;
     }
     isLoading = true;
@@ -43,10 +47,13 @@ class AddFaxDetailsScreenController extends GetxController {
       await DocumentFaxService.sendFax(
         documentId: documentId,
         recipientName: recipient,
-        faxNumber: fax,
+        faxNumber: normalized,
         note: subject.text.trim(),
       );
-      Get.toNamed(AppRoutes.sendingFax);
+      Get.toNamed(AppRoutes.sendingFax, arguments: {
+        'recipient': recipient,
+        'faxNumber': normalized,
+      });
     } on ApiException catch (e) {
       if (!context.mounted) return;
       showInfoSnack(context, e.message);
@@ -55,6 +62,13 @@ class AddFaxDetailsScreenController extends GetxController {
       isLoading = false;
       update();
     }
+  }
+
+  String _normalizeFax(String raw) {
+    final digits = raw.replaceAll(RegExp(r'\D'), '');
+    if (digits.length == 10) return '+1$digits';
+    if (digits.isNotEmpty) return '+$digits';
+    return raw;
   }
 
   void run(VoidCallback fn) {

@@ -3,15 +3,20 @@ import 'package:get/get.dart';
 
 import '../../routes.dart';
 import '../../widgets/common_widgets.dart';
+import '../../widgets/confirm_dialog.dart';
 import '../ai_chat/ai_chat_widgets.dart';
 import 'components/subscription_details_parts.dart';
+import 'subscription_details_screen_controller.dart';
 
 class SubscriptionDetailsScreen extends StatelessWidget {
   const SubscriptionDetailsScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return GetBuilder<SubscriptionDetailsController>(
+      init: SubscriptionDetailsController(),
+      builder: (c) {
+        return Scaffold(
       body: SkyGradientBackground(
         child: SafeArea(
           child: ListView(
@@ -97,7 +102,17 @@ class SubscriptionDetailsScreen extends StatelessWidget {
               SizedBox(
                 height: 52,
                 child: OutlinedButton(
-                  onPressed: () => Get.toNamed(AppRoutes.trialExpired),
+                  onPressed: () async {
+                    final ok = await showConfirmDialog(
+                      context,
+                      title: 'Cancel subscription?',
+                      message:
+                          'You will keep Premium benefits until your current period ends.',
+                      confirmLabel: 'Cancel Plan',
+                      icon: Icons.cancel_outlined,
+                    );
+                    if (ok && context.mounted) await c.cancel(context);
+                  },
                   style: OutlinedButton.styleFrom(
                     backgroundColor: Colors.white,
                     side: const BorderSide(color: Color(0xFFFCA5A5)),
@@ -126,7 +141,7 @@ class SubscriptionDetailsScreen extends StatelessWidget {
               const SizedBox(height: 18),
               Center(
                 child: GestureDetector(
-                  onTap: () => Get.back(),
+                  onTap: () => c.restore(context),
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
@@ -152,6 +167,8 @@ class SubscriptionDetailsScreen extends StatelessWidget {
           ),
         ),
       ),
+    );
+      },
     );
   }
 }

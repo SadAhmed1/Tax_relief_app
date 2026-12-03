@@ -75,6 +75,7 @@ class ChatHistoryScreenController extends GetxController {
     update();
     if (SessionController.to.isLoggedIn) {
       try {
+        await ChatService.deleteOlderPreview();
         await ChatService.deleteOlderChats(30);
       } catch (_) {}
     }

@@ -10,6 +10,7 @@ import '../../data/services/chat_service.dart';
 import '../../data/session_controller.dart';
 import '../../routes.dart';
 import '../../widgets/feedback.dart';
+import 'chat_remote_actions.dart';
 import 'components/chat_message_bubbles.dart';
 
 class ChatConversationScreenController extends GetxController {
@@ -36,21 +37,17 @@ class ChatConversationScreenController extends GetxController {
       final p = args['initialPrompt'];
       if (p is String && p.isNotEmpty) prompt = p;
     }
-
     if (SessionController.to.isLoggedIn) {
       if (chatId != null && chatId!.isNotEmpty && !chatId!.startsWith('demo-')) {
         _loadExistingChat(chatId!);
         return;
       }
       if ((prompt != null && prompt.isNotEmpty) || activeTool != null) {
-        if (prompt != null && prompt.isNotEmpty) {
-          messages.add(ChatMessage(sender: Sender.user, text: prompt));
-        }
+        if (prompt != null && prompt.isNotEmpty) messages.add(ChatMessage(sender: Sender.user, text: prompt));
         _startRemoteChat(message: prompt, tool: activeTool);
         return;
       }
     }
-
     if (prompt != null && prompt.isNotEmpty) {
       messages.add(ChatMessage(sender: Sender.user, text: prompt));
       thinking = true;
@@ -75,11 +72,8 @@ class ChatConversationScreenController extends GetxController {
     if (list.isEmpty) return;
     messages
       ..clear()
-      ..addAll(list
-          .whereType<Map<String, dynamic>>()
-          .map(ChatMessageModel.fromJson)
-          .map((m) => ChatMessage(
-              sender: m.isUser ? Sender.user : Sender.ai, text: m.content)));
+      ..addAll(list.whereType<Map<String, dynamic>>().map(ChatMessageModel.fromJson).map(
+          (m) => ChatMessage(sender: m.isUser ? Sender.user : Sender.ai, text: m.content)));
   }
 
   Future<void> _loadExistingChat(String id) async {
@@ -102,9 +96,7 @@ class ChatConversationScreenController extends GetxController {
     try {
       final data = await ChatService.startChat(message: message, tool: tool);
       _applyUsage(data['usage']);
-      if (data['chat'] is Map<String, dynamic>) {
-        chatId = (data['chat']['id'] ?? data['chat']['_id'])?.toString();
-      }
+      if (data['chat'] is Map<String, dynamic>) chatId = (data['chat']['id'] ?? data['chat']['_id'])?.toString();
       _setMsgs(data['messages']);
     } on ApiException catch (e) {
       _handleChatError(e);
@@ -120,8 +112,7 @@ class ChatConversationScreenController extends GetxController {
     thinking = false;
     messages.add(const ChatMessage(
       sender: Sender.ai,
-      text:
-          'For 2024 the IRS standard mileage rate is 67¢ per mile. If you drove 5,000 miles for work, that is a **\$3,350 deduction** you can claim on Schedule C — as long as you keep a mileage log.',
+      text: 'For 2024 the IRS standard mileage rate is 67¢ per mile. If you drove 5,000 miles for work, that is a **\$3,350 deduction** you can claim on Schedule C — as long as you keep a mileage log.',
     ));
     update();
     _scrollToBottom();
@@ -165,24 +156,34 @@ class ChatConversationScreenController extends GetxController {
     _replyTimer = Timer(const Duration(milliseconds: 1200), _deliverReply);
   }
 
+  Future<void> retryAnswer(String msgId) async {
+    if (chatId == null || !SessionController.to.isLoggedIn) return;
+    thinking = true;
+    update();
+    final msg = await ChatRemoteActions.retry(chatId!, msgId, _handleChatError);
+    if (msg != null) messages.add(msg);
+    thinking = false;
+    update();
+  }
+
+  Future<void> sendFeedback(String msgId, String? value) =>
+      chatId == null ? Future.value() : ChatRemoteActions.feedback(chatId!, msgId, value);
+
+  Future<void> rename(String title) =>
+      chatId == null ? Future.value() : ChatRemoteActions.rename(chatId!, title);
+
   void _applyUsage(dynamic raw) {
-    if (raw is Map<String, dynamic>) {
-      SessionController.to
-        ..usage = UsageInfo.fromJson(raw)
-        ..update();
-    }
+    if (raw is Map<String, dynamic>) SessionController.to..usage = UsageInfo.fromJson(raw)..update();
   }
 
   void _handleChatError(ApiException e) {
-    final ctx = Get.context;
-    if (ctx != null) showInfoSnack(ctx, e.message);
+    if (Get.context != null) showInfoSnack(Get.context!, e.message);
     if (e.isChatLimitReached || e.isPremiumRequired) Get.toNamed(AppRoutes.trialExpired);
   }
 
   void _scrollToBottom() => WidgetsBinding.instance.addPostFrameCallback((_) {
         if (scrollController.hasClients) {
-          scrollController.animateTo(scrollController.position.maxScrollExtent + 120,
-              duration: const Duration(milliseconds: 250), curve: Curves.easeOut);
+          scrollController.animateTo(scrollController.position.maxScrollExtent + 120, duration: const Duration(milliseconds: 250), curve: Curves.easeOut);
         }
       });
 

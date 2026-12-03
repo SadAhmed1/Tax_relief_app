@@ -147,6 +147,22 @@ class NotificationsScreenController extends GetxController {
     update();
   }
 
+  Future<void> markOneRead(NotificationModel item) async {
+    if (item.isUnread) {
+      item.isUnread = false;
+      if (SessionController.to.unreadNotifications > 0) {
+        SessionController.to.unreadNotifications--;
+        SessionController.to.update();
+      }
+      update();
+    }
+    if (item.id != null && SessionController.to.isLoggedIn) {
+      try {
+        await ContentService.markNotificationRead(item.id!);
+      } catch (_) {}
+    }
+  }
+
   Future<void> markAllAsRead() async {
     for (final notification in notifications) {
       notification.isUnread = false;

@@ -7,6 +7,7 @@ import '../../data/session_controller.dart';
 class AiChatLandingScreenController extends GetxController {
   int navIndex = 2;
   List<ChatSummary> recentChats = const [];
+  List<String> suggestions = const [];
 
   @override
   void onInit() {
@@ -20,6 +21,8 @@ class AiChatLandingScreenController extends GetxController {
     try {
       final list = await ChatService.listChats(range: 'all');
       recentChats = list.take(3).toList();
+      final sug = await ChatService.suggestions();
+      if (sug.isNotEmpty) suggestions = sug;
       update();
     } catch (_) {}
   }

@@ -15,14 +15,27 @@ class DocumentModel {
     this.mimeType,
   });
 
-  factory DocumentModel.fromJson(Map<String, dynamic> j) => DocumentModel(
-        id: (j['id'] ?? j['_id'] ?? '').toString(),
-        name: (j['name'] ?? j['title'] ?? 'Document').toString(),
-        category: (j['category'] ?? 'other').toString(),
-        sizeLabel: (j['sizeLabel'] ?? j['fileSize'] ?? 'PDF').toString(),
-        dateLabel: (j['dateLabel'] ?? j['createdAt'] ?? '').toString(),
-        mimeType: j['mimeType'] as String?,
-      );
+  factory DocumentModel.fromJson(Map<String, dynamic> j) {
+    final rawSize = j['sizeLabel'] ?? j['fileSize'] ?? j['size'];
+    String sizeStr = 'PDF';
+    if (rawSize is num) {
+      sizeStr = rawSize >= 1048576
+          ? '${(rawSize / 1048576).toStringAsFixed(1)} MB'
+          : rawSize >= 1024
+              ? '${(rawSize / 1024).round()} KB'
+              : '$rawSize B';
+    } else if (rawSize != null && rawSize.toString().isNotEmpty) {
+      sizeStr = rawSize.toString();
+    }
+    return DocumentModel(
+      id: (j['id'] ?? j['_id'] ?? '').toString(),
+      name: (j['name'] ?? j['title'] ?? 'Document').toString(),
+      category: (j['category'] ?? 'other').toString(),
+      sizeLabel: sizeStr,
+      dateLabel: (j['dateLabel'] ?? j['createdAt'] ?? '').toString(),
+      mimeType: (j['mimeType'] ?? j['mime']) as String?,
+    );
+  }
 }
 
 class IrsFormModel {

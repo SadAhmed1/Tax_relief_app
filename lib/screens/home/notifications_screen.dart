@@ -84,7 +84,11 @@ class NotificationsScreen extends StatelessWidget {
                             separatorBuilder: (_, _) =>
                                 const SizedBox(height: 10),
                             itemBuilder: (context, index) {
-                              return NotificationCard(item: visible[index]);
+                              final item = visible[index];
+                              return GestureDetector(
+                                onTap: () => c.markOneRead(item),
+                                child: NotificationCard(item: item),
+                              );
                             },
                           ),
                   ),

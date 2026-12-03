@@ -6,19 +6,17 @@ import '../../routes.dart';
 import '../../widgets/common_widgets.dart';
 import '../ai_chat/ai_chat_widgets.dart';
 import 'components/irs_services_parts.dart';
+import 'irs_services_screen_controller.dart';
 
 class IrsServicesScreen extends StatelessWidget {
   const IrsServicesScreen({super.key});
 
-  static const _lines = [
-    ('Individuals', '800-829-1040', 'Mon–Fri, 7 AM – 7 PM local time'),
-    ('Businesses', '800-829-4933', 'Mon–Fri, 7 AM – 7 PM local time'),
-    ('Refund hotline', '800-829-1954', '24/7 automated'),
-  ];
-
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return GetBuilder<IrsServicesController>(
+      init: IrsServicesController(),
+      builder: (c) {
+        return Scaffold(
       body: SkyGradientBackground(
         child: SafeArea(
           child: ListView(
@@ -77,12 +75,12 @@ class IrsServicesScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 18),
-              const IrsDirectoryCard(lines: _lines),
+              IrsDirectoryCard(lines: c.lines),
               const SizedBox(height: 18),
               SizedBox(
                 height: 52,
                 child: ElevatedButton.icon(
-                  onPressed: () => dialPhone(context, '8008291040'),
+                  onPressed: () => dialPhone(context, c.lines.first.$2),
                   style: ElevatedButton.styleFrom(
                     backgroundColor: const Color(0xFF18191E),
                     foregroundColor: Colors.white,
@@ -104,7 +102,7 @@ class IrsServicesScreen extends StatelessWidget {
               IrsOutlineButton(
                 icon: Icons.language_rounded,
                 label: 'Visit IRS.gov',
-                onTap: () => openExternalUrl(context, 'https://www.irs.gov'),
+                onTap: () => openExternalUrl(context, c.website),
               ),
               const SizedBox(height: 14),
               IrsOutlineButton(
@@ -116,6 +114,8 @@ class IrsServicesScreen extends StatelessWidget {
           ),
         ),
       ),
+    );
+      },
     );
   }
 }

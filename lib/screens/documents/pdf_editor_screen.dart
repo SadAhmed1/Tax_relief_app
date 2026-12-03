@@ -40,7 +40,7 @@ class PdfEditorScreen extends StatelessWidget {
                           ),
                         ),
                         GestureDetector(
-                          onTap: () => Get.back(),
+                          onTap: c.isSaving ? null : () => c.saveCopy(context),
                           child: Container(
                             height: 34,
                             padding: const EdgeInsets.symmetric(horizontal: 14),
