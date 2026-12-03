@@ -26,12 +26,9 @@ class SkyGradientBackground extends StatelessWidget {
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
             colors: [
-              Colors.white.withValues(alpha: 0.0),
-              Colors.white.withValues(alpha: 0.15),
               Colors.white.withValues(alpha: 0.55),
-              Colors.white.withValues(alpha: 0.85),
+              Colors.white,
             ],
-            stops: const [0.0, 0.25, 0.55, 0.85],
           ),
         ),
         child: child,

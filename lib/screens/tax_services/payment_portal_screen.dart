@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 import '../../core/external_launcher.dart';
 import '../../widgets/common_widgets.dart';
 import '../ai_chat/ai_chat_widgets.dart';
+import 'components/tax_service_banner_card.dart';
 
 class PaymentPortalScreen extends StatelessWidget {
   const PaymentPortalScreen({super.key});
@@ -38,15 +39,8 @@ class PaymentPortalScreen extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: 28),
-              Center(
-                child: Text(
-                  'IRS',
-                  style: pjs(
-                    size: 32,
-                    weight: FontWeight.w800,
-                    color: const Color(0xFF0F172A),
-                  ),
-                ),
+              const Center(
+                child: IrsBadge(width: 118, height: 42),
               ),
               const SizedBox(height: 8),
               Text(

@@ -9,4 +9,5 @@ class AppAssets {
   static const String subscriptionImage = 'assets/images/subscription image.png';
   static const String successIcon = 'assets/images/success icon image.png';
   static const String profile = 'assets/images/profile image.jpg';
+  static const String irsLogo = 'assets/images/irs logo.png';
 }

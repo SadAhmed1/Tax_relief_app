@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../../core/app_assets.dart';
 import '../../ai_chat/ai_chat_widgets.dart';
 
 class ServiceBannerCard extends StatelessWidget {
@@ -76,16 +77,29 @@ class ServiceBannerCard extends StatelessWidget {
 }
 
 class IrsBadge extends StatelessWidget {
-  const IrsBadge({super.key});
+  final double width;
+  final double height;
+
+  const IrsBadge({
+    super.key,
+    this.width = 56,
+    this.height = 28,
+  });
 
   @override
   Widget build(BuildContext context) {
-    return Text(
-      'IRS',
-      style: pjs(
-        size: 20,
-        weight: FontWeight.w800,
-        color: const Color(0xFF0C4A6E),
+    return Image.asset(
+      AppAssets.irsLogo,
+      width: width,
+      height: height,
+      fit: BoxFit.contain,
+      errorBuilder: (_, _, _) => Text(
+        'IRS',
+        style: pjs(
+          size: 20,
+          weight: FontWeight.w800,
+          color: const Color(0xFF0C4A6E),
+        ),
       ),
     );
   }
